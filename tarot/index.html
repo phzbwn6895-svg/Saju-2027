@@ -1,0 +1,2516 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#120e2b">
+<title>2027 타로 운세</title>
+<style>
+:root{
+  --bg:#120e2b;
+  --bg-2:#1e1646;
+  --bg-3:#14234a;
+  --surface:rgba(29,22,62,.56);
+  --surface-2:rgba(43,32,92,.56);
+  --line:rgba(217,180,108,.2);
+  --line-2:rgba(217,180,108,.34);
+  --gold:#f3cf7a;
+  --gold-hi:#ffe7ad;
+  --gold-soft:rgba(243,207,122,.14);
+  --ivory:#f8f3e9;
+  --muted:#cdc8ea;
+  --faint:#a9a4d4;
+  --violet:#8b5cf6;
+  --cyan:#38bdf8;
+  --teal:#5eead4;
+  --rose:#ec4899;
+  --mok:#5ee0a0;
+  --hwa:#ff8f7e;
+  --to:#f5c163;
+  --geum:#e3e9f5;
+  --su:#6fb7ff;
+  --ok:#7ee2b8;
+  --serif:'Hahmlet','Nanum Myeongjo','Noto Serif KR',Georgia,'Times New Roman',serif;
+  --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --radius:22px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+html,body{margin:0;padding:0;}
+body{
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--ivory);
+  font-family:var(--sans);
+  font-size:15.5px;
+  line-height:1.62;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  overflow-x:clip;
+  -webkit-tap-highlight-color:transparent;
+  -webkit-font-smoothing:antialiased;
+}
+button,input,select,textarea{font:inherit;color:inherit;}
+a{color:inherit;}
+[hidden]{display:none !important;}
+
+/* ---------- mystical cosmos background ---------- */
+.cosmos{
+  position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;isolation:isolate;
+  background:
+    radial-gradient(125% 85% at 50% -20%, #2c1c68 0%, rgba(44,28,104,0) 62%),
+    linear-gradient(168deg, #120e2b 0%, #1a1340 34%, #1e1646 58%, #16274f 84%, #14234a 100%);
+}
+.cosmos-aurora{
+  position:absolute;inset:-8%;
+  background:
+    radial-gradient(44% 36% at 16% 12%, rgba(139,92,246,.46), transparent 68%),
+    radial-gradient(40% 32% at 88% 18%, rgba(56,189,248,.26), transparent 66%),
+    radial-gradient(38% 34% at 8% 82%, rgba(236,72,153,.22), transparent 66%),
+    radial-gradient(42% 34% at 86% 88%, rgba(94,234,212,.2), transparent 66%),
+    radial-gradient(28% 24% at 52% 44%, rgba(243,207,122,.1), transparent 72%);
+  animation:auroraBreath 18s ease-in-out infinite alternate;
+}
+@keyframes auroraBreath{from{opacity:.82;transform:scale(1) translate3d(0,0,0);}to{opacity:1;transform:scale(1.06) translate3d(0,-1.4%,0);}}
+.cosmos-stars{position:absolute;inset:0;}
+.cosmos-stars-a{background-image:radial-gradient(0.94px 0.94px at 75.54% 11.33%, rgba(255,236,190,0.46) 0%, rgba(255,236,190,0.25) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.78px 0.78px at 43.54% 16.14%, rgba(255,247,224,0.65) 0%, rgba(255,247,224,0.36) 45%, rgba(255,247,224,0) 100%),radial-gradient(0.93px 0.93px at 76.94% 67.64%, rgba(214,244,255,0.86) 0%, rgba(214,244,255,0.47) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.17px 1.17px at 99.01% 25.47%, rgba(255,236,190,0.87) 0%, rgba(255,236,190,0.48) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.93px 0.93px at 59.98% 56.98%, rgba(255,247,224,0.91) 0%, rgba(255,247,224,0.5) 45%, rgba(255,247,224,0) 100%),radial-gradient(1.11px 1.11px at 75.21% 30.42%, rgba(214,244,255,0.79) 0%, rgba(214,244,255,0.43) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.11px 1.11px at 46.93% 54.54%, rgba(255,236,190,0.7) 0%, rgba(255,236,190,0.39) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.14px 1.14px at 27.45% 13.32%, rgba(255,255,255,0.58) 0%, rgba(255,255,255,0.32) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.07px 1.07px at 44.73% 41.21%, rgba(255,236,190,0.6) 0%, rgba(255,236,190,0.33) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.15px 1.15px at 48.51% 27.91%, rgba(214,225,255,0.58) 0%, rgba(214,225,255,0.32) 45%, rgba(214,225,255,0) 100%),radial-gradient(0.99px 0.99px at 56.23% 38.66%, rgba(214,225,255,0.85) 0%, rgba(214,225,255,0.47) 45%, rgba(214,225,255,0) 100%),radial-gradient(0.87px 0.87px at 93.84% 35.77%, rgba(255,247,224,0.84) 0%, rgba(255,247,224,0.46) 45%, rgba(255,247,224,0) 100%),radial-gradient(1.19px 1.19px at 92.8% 14.66%, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.44) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.82px 0.82px at 18.56% 42.33%, rgba(214,225,255,0.46) 0%, rgba(214,225,255,0.25) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.19px 1.19px at 19.84% 54.86%, rgba(255,236,190,0.58) 0%, rgba(255,236,190,0.32) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.09px 1.09px at 41.66% 57.76%, rgba(255,247,224,0.84) 0%, rgba(255,247,224,0.46) 45%, rgba(255,247,224,0) 100%),radial-gradient(0.82px 0.82px at 51.48% 91.12%, rgba(214,225,255,0.92) 0%, rgba(214,225,255,0.51) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.21px 1.21px at 82.58% 49.92%, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.36) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.83px 0.83px at 13.71% 50.52%, rgba(214,225,255,0.78) 0%, rgba(214,225,255,0.43) 45%, rgba(214,225,255,0) 100%),radial-gradient(0.95px 0.95px at 94.19% 3.34%, rgba(214,244,255,0.86) 0%, rgba(214,244,255,0.47) 45%, rgba(214,244,255,0) 100%),radial-gradient(0.81px 0.81px at 65.08% 2.83%, rgba(214,225,255,0.67) 0%, rgba(214,225,255,0.37) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.01px 1.01px at 61.68% 56.63%, rgba(214,225,255,0.83) 0%, rgba(214,225,255,0.46) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.06px 1.06px at 48.37% 58.76%, rgba(214,225,255,0.93) 0%, rgba(214,225,255,0.51) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.24px 1.24px at 42.78% 84.14%, rgba(255,236,190,0.43) 0%, rgba(255,236,190,0.24) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.97px 0.97px at 61.39% 89.88%, rgba(255,236,190,0.78) 0%, rgba(255,236,190,0.43) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.13px 1.13px at 84.69% 37.85%, rgba(255,236,190,0.73) 0%, rgba(255,236,190,0.4) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.96px 0.96px at 73.46% 88.24%, rgba(255,236,190,0.9) 0%, rgba(255,236,190,0.5) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.74px 0.74px at 27.49% 45.94%, rgba(255,255,255,0.79) 0%, rgba(255,255,255,0.43) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.78px 0.78px at 52.84% 9.53%, rgba(255,255,255,0.93) 0%, rgba(255,255,255,0.51) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.71px 0.71px at 52.33% 69.89%, rgba(255,247,224,0.92) 0%, rgba(255,247,224,0.51) 45%, rgba(255,247,224,0) 100%),radial-gradient(0.79px 0.79px at 76.96% 80.84%, rgba(255,236,190,0.84) 0%, rgba(255,236,190,0.46) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.22px 1.22px at 27.77% 31.33%, rgba(214,225,255,0.52) 0%, rgba(214,225,255,0.29) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.11px 1.11px at 85.7% 5.77%, rgba(255,236,190,0.88) 0%, rgba(255,236,190,0.48) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.72px 0.72px at 62.11% 50.14%, rgba(255,255,255,0.46) 0%, rgba(255,255,255,0.25) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.93px 0.93px at 93.9% 92.27%, rgba(255,236,190,0.51) 0%, rgba(255,236,190,0.28) 45%, rgba(255,236,190,0) 100%),radial-gradient(0.79px 0.79px at 11.8% 66.15%, rgba(255,255,255,0.53) 0%, rgba(255,255,255,0.29) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.97px 0.97px at 19.68% 65.91%, rgba(214,225,255,0.65) 0%, rgba(214,225,255,0.36) 45%, rgba(214,225,255,0) 100%),radial-gradient(0.85px 0.85px at 34.46% 93.68%, rgba(214,225,255,0.43) 0%, rgba(214,225,255,0.24) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.17px 1.17px at 85.91% 39.78%, rgba(214,244,255,0.6) 0%, rgba(214,244,255,0.33) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.23px 1.23px at 29.75% 54.93%, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.44) 45%, rgba(255,255,255,0) 100%),radial-gradient(0.93px 0.93px at 21.98% 2.13%, rgba(214,225,255,0.53) 0%, rgba(214,225,255,0.29) 45%, rgba(214,225,255,0) 100%),radial-gradient(0.86px 0.86px at 99.28% 88.62%, rgba(214,225,255,0.94) 0%, rgba(214,225,255,0.52) 45%, rgba(214,225,255,0) 100%),radial-gradient(5.8px 5.8px at 93.42% 43.15%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(6.5px 6.5px at 23.01% 43.46%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(5.6px 5.6px at 51.58% 54.1%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(5.8px 5.8px at 43.5% 23.57%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(6.0px 6.0px at 37.07% 43.14%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(7.1px 7.1px at 83.13% 3.39%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(8.3px 8.3px at 71.57% 39.44%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(8.3px 8.3px at 64.17% 22.14%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(8.2px 8.2px at 70.66% 41.18%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%),radial-gradient(7.8px 7.8px at 59.2% 4.9%, rgba(243,207,122,.30) 0%, rgba(196,181,253,.12) 40%, rgba(139,92,246,0) 100%);animation:twinkleA 7.5s ease-in-out infinite;}
+.cosmos-stars-b{background-image:radial-gradient(1.59px 1.59px at 9.05% 21.04%, rgba(255,236,190,0.52) 0%, rgba(255,236,190,0.29) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.16px 1.16px at 34.17% 36.62%, rgba(255,236,190,0.74) 0%, rgba(255,236,190,0.41) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.41px 1.41px at 82.29% 80.4%, rgba(255,255,255,0.71) 0%, rgba(255,255,255,0.39) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.47px 1.47px at 95.94% 93.61%, rgba(214,244,255,0.96) 0%, rgba(214,244,255,0.53) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.01px 1.01px at 61.97% 43.03%, rgba(214,225,255,0.79) 0%, rgba(214,225,255,0.43) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.56px 1.56px at 23.61% 18.99%, rgba(214,225,255,0.83) 0%, rgba(214,225,255,0.46) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.22px 1.22px at 44.08% 75.73%, rgba(214,244,255,0.63) 0%, rgba(214,244,255,0.35) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.36px 1.36px at 18.34% 97.23%, rgba(255,255,255,0.73) 0%, rgba(255,255,255,0.4) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.57px 1.57px at 28.62% 7.01%, rgba(214,244,255,0.6) 0%, rgba(214,244,255,0.33) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.33px 1.33px at 17.57% 25.13%, rgba(214,244,255,1.0) 0%, rgba(214,244,255,0.55) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.1px 1.1px at 82.27% 69.99%, rgba(255,236,190,0.87) 0%, rgba(255,236,190,0.48) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.51px 1.51px at 72.85% 23.47%, rgba(255,255,255,0.81) 0%, rgba(255,255,255,0.45) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.67px 1.67px at 50.24% 46.23%, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.39) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.33px 1.33px at 25.63% 86.53%, rgba(255,247,224,0.61) 0%, rgba(255,247,224,0.34) 45%, rgba(255,247,224,0) 100%),radial-gradient(1.4px 1.4px at 82.85% 21.16%, rgba(214,225,255,0.95) 0%, rgba(214,225,255,0.52) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.44px 1.44px at 39.15% 60.37%, rgba(214,244,255,0.79) 0%, rgba(214,244,255,0.43) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.33px 1.33px at 31.95% 55.07%, rgba(214,244,255,0.69) 0%, rgba(214,244,255,0.38) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.33px 1.33px at 14.22% 37.79%, rgba(214,244,255,0.69) 0%, rgba(214,244,255,0.38) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.43px 1.43px at 39.08% 74.43%, rgba(255,255,255,0.62) 0%, rgba(255,255,255,0.34) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.07px 1.07px at 55.82% 22.21%, rgba(214,244,255,0.79) 0%, rgba(214,244,255,0.43) 45%, rgba(214,244,255,0) 100%),radial-gradient(0.97px 0.97px at 93.48% 96.47%, rgba(255,236,190,1.0) 0%, rgba(255,236,190,0.55) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.13px 1.13px at 96.55% 25.3%, rgba(214,244,255,0.63) 0%, rgba(214,244,255,0.35) 45%, rgba(214,244,255,0) 100%),radial-gradient(1.51px 1.51px at 91.53% 26.51%, rgba(255,236,190,0.65) 0%, rgba(255,236,190,0.36) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.31px 1.31px at 23.25% 72.45%, rgba(214,244,255,0.51) 0%, rgba(214,244,255,0.28) 45%, rgba(214,244,255,0) 100%),radial-gradient(0.95px 0.95px at 35.28% 74.7%, rgba(255,247,224,0.52) 0%, rgba(255,247,224,0.29) 45%, rgba(255,247,224,0) 100%),radial-gradient(1.07px 1.07px at 87.49% 30.82%, rgba(255,236,190,0.7) 0%, rgba(255,236,190,0.39) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.18px 1.18px at 88.12% 35.35%, rgba(214,225,255,0.73) 0%, rgba(214,225,255,0.4) 45%, rgba(214,225,255,0) 100%),radial-gradient(0.99px 0.99px at 92.49% 45.23%, rgba(255,236,190,0.8) 0%, rgba(255,236,190,0.44) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.36px 1.36px at 58.62% 54.08%, rgba(255,247,224,0.85) 0%, rgba(255,247,224,0.47) 45%, rgba(255,247,224,0) 100%),radial-gradient(1.08px 1.08px at 12.05% 49.29%, rgba(255,236,190,0.76) 0%, rgba(255,236,190,0.42) 45%, rgba(255,236,190,0) 100%),radial-gradient(1.33px 1.33px at 77.83% 52.35%, rgba(214,225,255,0.8) 0%, rgba(214,225,255,0.44) 45%, rgba(214,225,255,0) 100%),radial-gradient(1.53px 1.53px at 92.9% 30.99%, rgba(255,255,255,0.56) 0%, rgba(255,255,255,0.31) 45%, rgba(255,255,255,0) 100%),radial-gradient(1.27px 1.27px at 2.62% 40.24%, rgba(255,247,224,0.85) 0%, rgba(255,247,224,0.47) 45%, rgba(255,247,224,0) 100%),radial-gradient(1.55px 1.55px at 72.26% 71.32%, rgba(214,225,255,0.99) 0%, rgba(214,225,255,0.54) 45%, rgba(214,225,255,0) 100%);animation:twinkleB 11s ease-in-out -3.6s infinite;}
+@keyframes twinkleA{0%,100%{opacity:.5;}50%{opacity:1;}}
+@keyframes twinkleB{0%,100%{opacity:1;}50%{opacity:.3;}}
+.cosmos-dust i{
+  position:absolute;display:block;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle, rgba(255,231,173,.5) 0%, rgba(196,181,253,.24) 38%, rgba(139,92,246,0) 70%);
+  will-change:transform,opacity;animation:dustFloat 24s ease-in-out infinite;
+}
+.cosmos-dust i:nth-child(2){background:radial-gradient(circle, rgba(125,211,252,.42) 0%, rgba(94,234,212,.2) 40%, rgba(56,189,248,0) 70%);}
+.cosmos-dust i:nth-child(3){background:radial-gradient(circle, rgba(244,114,182,.34) 0%, rgba(236,72,153,.16) 40%, rgba(236,72,153,0) 70%);}
+.cosmos-dust i:nth-child(1){width:30vmax;height:30vmax;left:-9%;top:4%;animation-duration:27s;}
+.cosmos-dust i:nth-child(2){width:26vmax;height:26vmax;left:72%;top:-6%;animation-duration:23s;animation-delay:-7s;}
+.cosmos-dust i:nth-child(3){width:24vmax;height:24vmax;left:-6%;top:64%;animation-duration:29s;animation-delay:-12s;}
+.cosmos-dust i:nth-child(4){width:28vmax;height:28vmax;left:70%;top:62%;animation-duration:25s;animation-delay:-4s;}
+.cosmos-dust i:nth-child(5){width:16vmax;height:16vmax;left:38%;top:30%;animation-duration:21s;animation-delay:-15s;}
+.cosmos-dust i:nth-child(6){width:14vmax;height:14vmax;left:20%;top:44%;animation-duration:26s;animation-delay:-9s;}
+@keyframes dustFloat{0%,100%{transform:translate3d(0,0,0) scale(1);opacity:.55;}50%{transform:translate3d(4vw,-3vh,0) scale(1.14);opacity:.92;}}
+
+.hero-astro{
+  position:absolute;top:-74px;left:50%;width:min(560px,100vw);aspect-ratio:1/1;
+  transform:translateX(-50%);z-index:0;pointer-events:none;opacity:.56;overflow:hidden;
+  -webkit-mask-image:radial-gradient(closest-side,#000 56%,transparent 100%);
+  mask-image:radial-gradient(closest-side,#000 56%,transparent 100%);
+}
+.hero-astro svg{display:block;width:100%;height:100%;transform-origin:50% 50%;animation:astroSpin 260s linear infinite;}
+@keyframes astroSpin{to{transform:rotate(360deg);}}
+@media (min-width:980px){
+  .hero-astro{left:22%;top:24px;width:min(560px,46vw);opacity:.6;}
+}
+.wrap{
+  position:relative;z-index:1;
+  max-width:1120px;margin:0 auto;
+  padding:14px 16px calc(44px + env(safe-area-inset-bottom));
+}
+
+/* ---------- site head ---------- */
+.site-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 2px 18px;}
+.brand{display:flex;align-items:center;gap:11px;min-width:0;}
+.seal{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;border-radius:12px;
+  border:1.5px solid var(--gold);color:var(--gold);
+  font-family:var(--serif);font-weight:700;font-size:15.5px;letter-spacing:.02em;
+  background:linear-gradient(160deg, rgba(217,180,108,.2), rgba(217,180,108,.04));
+  box-shadow:inset 0 0 0 3px rgba(18,14,43,.7), inset 0 0 0 4px rgba(243,207,122,.3), 0 0 18px -4px rgba(243,207,122,.42);
+}
+.brand-txt{display:flex;flex-direction:column;line-height:1.3;min-width:0;}
+.brand-txt strong{font-family:var(--serif);font-size:16.5px;font-weight:700;letter-spacing:-.01em;}
+.brand-txt span{font-size:11.5px;color:var(--faint);}
+.head-tag{
+  font-size:12px;color:var(--gold);background:var(--gold-soft);
+  border:1px solid rgba(217,180,108,.28);padding:5px 11px;border-radius:999px;white-space:nowrap;
+}
+@media (max-width:460px){.head-tag{display:none;}}
+
+/* ---------- landing ---------- */
+.landing{display:grid;gap:22px;}
+@media (min-width:980px){
+  .landing{grid-template-columns:minmax(0,1.05fr) minmax(0,470px);gap:56px;align-items:center;padding-top:26px;}
+}
+.hero-copy{padding:6px 2px 0;min-width:0;}
+.hero-kicker{margin:0 0 14px;font-size:13px;letter-spacing:.08em;color:var(--gold);font-weight:600;display:flex;align-items:center;gap:9px;}
+.hero-kicker::before{content:"";width:22px;height:1px;background:var(--gold);opacity:.75;}
+.hero-title{
+  font-family:var(--serif);font-weight:700;
+  font-size:clamp(34px,9.2vw,56px);line-height:1.22;letter-spacing:-.02em;
+  margin:0 0 16px;text-wrap:balance;
+}
+.hero-title em{font-style:normal;color:var(--gold);}
+.hero-sub{margin:0 0 20px;color:var(--muted);font-size:15.5px;max-width:33em;}
+.hero-points{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
+.hero-points li{position:relative;padding-left:19px;font-size:14.5px;color:var(--muted);line-height:1.55;}
+.hero-points li::before{
+  content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 3px rgba(217,180,108,.18);
+}
+.hero-points b{color:var(--ivory);font-weight:600;margin-right:7px;}
+.mini-tag{font-size:11px;color:var(--gold);border:1px solid rgba(217,180,108,.42);border-radius:6px;padding:1px 5px;margin-left:4px;vertical-align:1px;white-space:nowrap;}
+
+/* ---------- cards & form ---------- */
+.card{
+  position:relative;
+  background:linear-gradient(160deg, rgba(46,34,98,.58), rgba(26,19,62,.62));
+  border:1px solid rgba(217,180,108,.32);
+  border-radius:var(--radius);
+  padding:20px 18px;
+  box-shadow:0 24px 50px -26px rgba(6,3,26,.85), 0 0 34px -14px rgba(139,92,246,.4), inset 0 1px 0 rgba(255,236,190,.16), inset 0 0 24px rgba(139,92,246,.08);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  min-width:0;
+}
+.form-card{display:grid;gap:14px;}
+.form-title{margin:0;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:-.01em;}
+.field{display:grid;gap:8px;min-width:0;}
+.field-label{font-size:13px;font-weight:600;color:var(--muted);display:flex;align-items:baseline;justify-content:space-between;gap:8px;}
+.field-label span{font-size:11.5px;font-weight:500;color:var(--faint);}
+.text-input{
+  width:100%;min-height:48px;padding:0 14px;border-radius:14px;
+  border:1px solid var(--line);background:rgba(13,9,38,.62);
+  color:var(--ivory);font-size:16px;outline:none;
+  transition:border-color .15s, box-shadow .15s;
+}
+.text-input::placeholder{color:var(--faint);}
+.text-input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,180,108,.18);}
+
+.seg{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;
+  background:rgba(13,9,38,.62);border:1px solid var(--line);border-radius:14px;
+}
+.seg label{position:relative;display:block;cursor:pointer;}
+.seg input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;}
+.seg span{
+  display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;
+  font-weight:600;font-size:15px;color:var(--muted);
+  transition:background .15s, color .15s, box-shadow .15s;
+}
+.seg input:checked + span{
+  background:linear-gradient(180deg, rgba(217,180,108,.28), rgba(217,180,108,.13));
+  color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(217,180,108,.48);
+}
+.seg input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px;}
+
+.select-row{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:8px;min-width:0;}
+select{
+  appearance:none;-webkit-appearance:none;
+  width:100%;min-width:0;min-height:48px;padding:0 32px 0 12px;
+  border-radius:14px;border:1px solid var(--line);
+  background-color:rgba(13,9,38,.62);color:var(--ivory);
+  font-size:16px;font-weight:500;outline:none;text-overflow:ellipsis;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1.5l5 5 5-5' fill='none' stroke='%23d9b46c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+  background-repeat:no-repeat;background-position:right 12px center;
+  transition:border-color .15s, box-shadow .15s;
+}
+select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,180,108,.18);}
+select option{background:#1a1440;color:#f8f3e9;}
+select.is-empty{color:var(--faint);}
+.hint{margin:0;font-size:12.5px;color:var(--faint);line-height:1.5;transition:color .2s;}
+.hint.is-on{color:var(--gold);}
+.form-error{
+  margin:0;padding:10px 12px;border-radius:12px;
+  background:rgba(217,107,89,.14);border:1px solid rgba(217,107,89,.42);
+  color:#f5a999;font-size:13.5px;line-height:1.5;
+}
+.privacy-note{margin:0;font-size:12px;color:var(--faint);text-align:center;line-height:1.5;}
+
+.btn{
+  appearance:none;border:0;cursor:pointer;width:100%;min-height:52px;
+  padding:12px 16px;border-radius:16px;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:16px;font-weight:700;text-align:center;text-decoration:none;line-height:1.35;
+  transition:transform .12s ease, box-shadow .15s ease, opacity .15s ease, background .15s ease;
+}
+.btn:active{transform:scale(.985);}
+.btn-primary{
+  background:linear-gradient(135deg,#fff0c4 0%,#f3cf7a 38%,#e0a94b 76%,#f7cd77 100%);
+  color:#241505;
+  box-shadow:0 14px 34px -12px rgba(243,207,122,.65), 0 0 24px -4px rgba(243,207,122,.4), inset 0 1px 0 rgba(255,255,255,.55), inset 0 -1px 0 rgba(120,70,10,.25);
+}
+.btn-primary:hover{box-shadow:0 16px 40px -10px rgba(243,207,122,.85), 0 0 32px -2px rgba(243,207,122,.55), inset 0 1px 0 rgba(255,255,255,.6);}
+.btn-ghost{
+  background:rgba(255,255,255,.055);color:var(--ivory);
+  border:1px solid rgba(217,180,108,.28);font-weight:600;font-size:14.5px;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.btn-ghost:active{background:rgba(255,255,255,.12);}
+.btn-ghost small{font-weight:500;font-size:12.5px;color:var(--faint);}
+.btn-small{width:auto;min-height:44px;padding:0 14px;font-size:13px;border-radius:12px;}
+
+/* ---------- result ---------- */
+#screen-result{max-width:960px;margin:0 auto;}
+.result-head{display:flex;flex-direction:column;gap:12px;padding:2px 2px 14px;}
+.back-btn{
+  align-self:flex-start;appearance:none;cursor:pointer;
+  border:1px solid var(--line);background:rgba(244,239,230,.04);color:var(--muted);
+  min-height:44px;padding:0 15px;border-radius:999px;font-size:13.5px;font-weight:600;
+}
+.back-btn:active{background:rgba(244,239,230,.1);}
+.result-kicker{margin:0;font-size:12.5px;color:var(--gold);letter-spacing:.06em;font-weight:600;}
+.result-title{margin:2px 0 0;font-family:var(--serif);font-size:clamp(24px,6.4vw,34px);line-height:1.3;letter-spacing:-.015em;}
+.result-meta{margin:0;font-size:13px;color:var(--muted);line-height:1.55;}
+
+.tabs{
+  position:sticky;top:0;z-index:20;
+  display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;
+  margin:4px 0 14px;border-radius:16px;
+  background:rgba(17,12,44,.84);border:1px solid rgba(217,180,108,.3);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:0 12px 30px -18px rgba(6,3,26,.9);
+}
+.tab{
+  appearance:none;border:0;background:transparent;color:var(--muted);
+  min-height:44px;border-radius:11px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-size:14.5px;font-weight:700;padding:0 6px;white-space:nowrap;
+  transition:background .15s, color .15s, box-shadow .15s;
+}
+.tab.is-on{
+  background:linear-gradient(180deg, rgba(217,180,108,.3), rgba(217,180,108,.14));
+  color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(217,180,108,.45);
+}
+.tab-lock{font-size:12px;line-height:1;}
+.tab-lock.is-open{color:var(--ok);font-weight:800;}
+
+.panel{display:grid;gap:14px;min-width:0;}
+.panel > *{min-width:0;}
+
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;}
+.card-head h3{margin:0;font-family:var(--serif);font-size:18.5px;font-weight:700;letter-spacing:-.01em;line-height:1.35;}
+.pill{
+  flex:none;font-size:11.5px;color:var(--muted);background:rgba(244,239,230,.06);
+  border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap;font-weight:600;
+}
+.pill.gold{color:var(--gold);border-color:rgba(217,180,108,.42);background:var(--gold-soft);font-family:var(--serif);font-size:13px;letter-spacing:.06em;}
+.note{margin:10px 0 0;font-size:12.5px;color:var(--faint);line-height:1.55;}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
+.pillar{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:11px 4px 10px;border-radius:16px;
+  background:rgba(244,239,230,.035);border:1px solid var(--line);min-width:0;
+}
+.pillar.is-day{
+  background:linear-gradient(180deg, rgba(217,180,108,.16), rgba(217,180,108,.04));
+  border-color:rgba(217,180,108,.5);
+  box-shadow:0 10px 26px -16px rgba(217,180,108,.55);
+}
+.pillar.is-unknown{border-style:dashed;background:rgba(13,9,38,.4);}
+.pillar-pos{font-size:11.5px;color:var(--faint);letter-spacing:.03em;font-weight:600;}
+.pgod{
+  font-size:11px;font-weight:700;color:var(--gold);background:var(--gold-soft);
+  padding:2px 7px;border-radius:999px;white-space:nowrap;line-height:1.5;
+}
+.pgod.is-day{color:#1a1408;background:linear-gradient(135deg,#fff0c4,#f3cf7a);}
+.pgod.is-none{color:var(--faint);background:transparent;padding:2px 0;}
+.pchar{
+  width:100%;max-width:66px;aspect-ratio:1/1.04;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  border-radius:14px;border:1px solid var(--bd);background:var(--bge);
+}
+.pchar .han{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1;color:var(--e);}
+.pchar .ko{font-size:11px;color:var(--muted);margin-top:3px;line-height:1;}
+.pillar-unknown{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  min-height:96px;width:100%;font-size:12px;color:var(--faint);line-height:1.5;padding:6px 2px;
+}
+
+/* elements */
+.elem-list{display:grid;gap:10px;}
+.elem-row{display:grid;grid-template-columns:30px minmax(0,1fr) 74px;align-items:center;gap:10px;}
+.elem-name{font-family:var(--serif);font-weight:700;font-size:17px;text-align:center;color:var(--e);line-height:1;}
+.elem-track{height:12px;border-radius:999px;background:rgba(244,239,230,.07);overflow:hidden;}
+.elem-fill{height:100%;width:0;border-radius:999px;background:var(--e);transition:width .8s cubic-bezier(.2,.8,.2,1);}
+.elem-val{font-size:12.5px;color:var(--muted);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.elem-val b{color:var(--ivory);font-weight:700;}
+
+.rx{display:grid;gap:8px;margin-top:14px;}
+.rx-row{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;
+  padding:11px 12px;border-radius:14px;background:rgba(13,9,38,.5);border:1px solid var(--line);
+}
+.rx-tag{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:8px;white-space:nowrap;margin-top:2px;line-height:1.4;}
+.rx-tag.lack{background:rgba(88,169,123,.16);color:#8fd4ac;border:1px solid rgba(88,169,123,.36);}
+.rx-tag.excess{background:rgba(217,107,89,.16);color:#f2a696;border:1px solid rgba(217,107,89,.38);}
+.rx-tag.bal{background:rgba(217,180,108,.16);color:var(--gold);border:1px solid rgba(217,180,108,.38);}
+.rx-row p{margin:0;font-size:13.5px;color:var(--ivory);line-height:1.62;}
+
+/* year card */
+.year-top{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;align-items:center;}
+@media (max-width:340px){.year-top{grid-template-columns:1fr;justify-items:center;text-align:center;}}
+.gauge{position:relative;width:118px;height:118px;flex:none;}
+.gauge svg{display:block;width:118px;height:118px;transform:rotate(-90deg);}
+.gauge-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;}
+.gauge-num b{font-family:var(--serif);font-size:36px;font-weight:700;color:var(--ivory);}
+.gauge-num small{font-size:11px;color:var(--faint);margin-top:5px;}
+.year-kw{margin:0 0 5px;font-size:12.5px;color:var(--gold);font-weight:700;letter-spacing:.02em;}
+.year-headline{margin:0 0 6px;font-family:var(--serif);font-size:17.5px;font-weight:700;line-height:1.4;letter-spacing:-.01em;}
+.year-summary{margin:0;font-size:13.5px;color:var(--muted);line-height:1.66;}
+.substats{display:grid;gap:9px;margin-top:16px;}
+.substat{display:grid;grid-template-columns:72px minmax(0,1fr) 32px;align-items:center;gap:10px;font-size:13px;}
+.substat span{color:var(--muted);}
+.substat .track{height:8px;border-radius:999px;background:rgba(244,239,230,.07);overflow:hidden;}
+.substat .fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg, rgba(217,180,108,.5), var(--gold));transition:width .8s cubic-bezier(.2,.8,.2,1);}
+.substat b{font-variant-numeric:tabular-nums;text-align:right;font-size:13.5px;color:var(--ivory);}
+.year-bullets{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px;}
+.year-bullets li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;font-size:13.5px;line-height:1.62;color:var(--ivory);}
+.year-bullets li span{
+  font-weight:700;font-size:12px;color:var(--gold);background:var(--gold-soft);
+  border-radius:8px;text-align:center;padding:2px 0;height:fit-content;margin-top:3px;
+}
+.rel-note{
+  margin:12px 0 0;padding:10px 12px;border-radius:12px;
+  background:rgba(91,143,217,.1);border:1px solid rgba(91,143,217,.3);
+  font-size:13px;color:#bbd3f6;line-height:1.58;
+}
+
+/* archetype */
+.arch-title{margin:0 0 8px;font-family:var(--serif);font-size:19px;font-weight:700;color:var(--gold);line-height:1.4;letter-spacing:-.01em;}
+.arch-summary{margin:0;font-size:14.5px;color:var(--ivory);line-height:1.74;}
+.two-col{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px;}
+@media (min-width:440px){.two-col{grid-template-columns:1fr 1fr;}}
+.sub-h{margin:0 0 8px;font-size:12.5px;font-weight:700;color:var(--ivory);letter-spacing:.02em;}
+.mini-list{margin:0;padding:0;list-style:none;display:grid;gap:6px;}
+.mini-list li{position:relative;padding-left:15px;font-size:13.5px;color:var(--muted);line-height:1.58;}
+.mini-list li::before{content:"";position:absolute;left:1px;top:.64em;width:5px;height:5px;border-radius:50%;background:var(--gold);}
+.mini-list.caution li::before{background:var(--hwa);}
+.arch-advice{
+  margin:14px 0 0;padding:11px 13px;border-radius:13px;
+  background:rgba(217,180,108,.09);border:1px solid rgba(217,180,108,.28);
+  font-size:13.5px;line-height:1.62;
+}
+.arch-advice b{color:var(--gold);}
+
+/* share */
+.share-actions{display:grid;gap:10px;margin-top:12px;}
+@media (min-width:600px){.share-actions{grid-template-columns:1fr 1fr;}}
+.copy-fallback{
+  width:100%;min-height:120px;margin-top:10px;padding:10px 12px;border-radius:12px;
+  border:1px solid var(--line-2);background:rgba(13,9,38,.75);color:var(--ivory);
+  font-size:12.5px;line-height:1.55;
+}
+.prompt-link{cursor:pointer;}
+.prompt-link:active{background:rgba(244,239,230,.1);}
+
+/* ---------- paid ---------- */
+.demo-banner{
+  display:flex;gap:10px;align-items:flex-start;padding:13px 14px;border-radius:16px;
+  background:rgba(217,180,108,.1);border:1px solid rgba(217,180,108,.38);
+  font-size:13px;line-height:1.6;color:#f1e0ba;
+}
+.demo-banner .dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:6px;box-shadow:0 0 0 3px rgba(217,180,108,.2);}
+.demo-banner p{margin:0;}
+.demo-banner b{color:var(--gold);}
+.demo-banner.is-open{background:rgba(88,169,123,.12);border-color:rgba(88,169,123,.42);color:#cdeeda;}
+.demo-banner.is-open .dot{background:var(--ok);box-shadow:0 0 0 3px rgba(124,199,154,.22);}
+.demo-banner.is-open b{color:#e2f8ec;}
+.banner-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+.banner-row .btn-small{flex:none;background:rgba(244,239,230,.08);border:1px solid var(--line-2);color:var(--ivory);font-weight:600;}
+
+.paid-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;}
+@media (min-width:900px){
+  .paid-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .paid-card.span-2{grid-column:1 / -1;}
+}
+.paid-card{position:relative;overflow:hidden;display:flex;flex-direction:column;}
+.paid-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;}
+.paid-head h3{margin:0;font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.35;}
+.paid-state{flex:none;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap;}
+.paid-state.lock{color:var(--gold);background:var(--gold-soft);border:1px solid rgba(217,180,108,.36);}
+.paid-state.open{color:#9fe0b9;background:rgba(88,169,123,.14);border:1px solid rgba(88,169,123,.4);}
+.paid-state.plus{color:#f1e0ba;background:rgba(217,180,108,.14);border:1px solid rgba(217,180,108,.4);}
+
+.blur-body{transition:filter .6s ease, opacity .6s ease;filter:blur(0);opacity:1;min-width:0;}
+.paid-card.locked .blur-body{filter:blur(5.5px);opacity:.5;user-select:none;-webkit-user-select:none;pointer-events:none;max-height:172px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 58%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 58%,transparent 100%);}
+.lock-veil{
+  display:none;position:absolute;inset:0;z-index:2;align-items:flex-end;justify-content:center;
+  padding:16px;text-align:center;pointer-events:none;
+  background:linear-gradient(180deg, rgba(13,9,38,0) 0%, rgba(13,9,38,.22) 46%, rgba(13,9,38,.92) 100%);
+}
+.paid-card.locked .lock-veil{display:flex;}
+.lock-veil-inner{display:flex;flex-direction:column;align-items:center;gap:6px;padding-bottom:4px;}
+.lock-chip{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#241505;
+  background:linear-gradient(135deg,#fff0c4,#f3cf7a 55%,#e0a94b);padding:8px 15px;border-radius:999px;
+  box-shadow:0 8px 24px -8px rgba(243,207,122,.7), 0 0 16px -4px rgba(243,207,122,.45);min-height:36px;
+}
+.lock-sub{font-size:12px;color:var(--muted);line-height:1.5;}
+
+.blur-body p{margin:0 0 10px;font-size:14px;line-height:1.74;color:var(--ivory);}
+.blur-body p:last-child{margin-bottom:0;}
+.blur-body h4{margin:15px 0 7px;font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.02em;display:flex;align-items:center;gap:7px;line-height:1.4;}
+.blur-body h4::before{content:"";width:4px;height:12px;border-radius:2px;background:var(--gold);flex:none;}
+.blur-body h4:first-child{margin-top:0;}
+.paid-list{margin:0 0 2px;padding:0;list-style:none;display:grid;gap:5px;}
+.paid-list li{position:relative;padding-left:14px;font-size:13.5px;color:var(--muted);line-height:1.6;}
+.paid-list li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:var(--gold);}
+.tagline{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;}
+.tagline span{font-size:11.5px;font-weight:600;color:var(--muted);background:rgba(244,239,230,.06);border:1px solid var(--line);border-radius:999px;padding:3px 9px;white-space:nowrap;}
+.tagline span.g{color:var(--gold);border-color:rgba(217,180,108,.36);background:var(--gold-soft);}
+
+/* months */
+.month-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;height:108px;margin:4px 0 16px;padding:0 2px;}
+.mcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;height:100%;min-width:0;}
+.mcol b{font-size:10.5px;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1;}
+.mcol i{display:block;width:100%;max-width:18px;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,#ffe7ad,rgba(243,207,122,.45));}
+.mcol.now i{background:linear-gradient(180deg,#fff3cf,#f3cf7a);box-shadow:0 0 12px rgba(217,180,108,.55);}
+.mcol span{font-size:10.5px;color:var(--faint);line-height:1;}
+.months{display:grid;gap:8px;}
+.mrow{
+  display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;
+  padding:10px 12px;border-radius:14px;background:rgba(13,9,38,.45);border:1px solid var(--line);
+}
+.mrow-m{display:flex;flex-direction:column;align-items:center;line-height:1.25;}
+.mrow-m b{font-family:var(--serif);font-size:15px;font-weight:700;}
+.mrow-m span{font-size:10.5px;color:var(--faint);}
+.mrow-body{min-width:0;}
+.mrow-top{display:flex;align-items:center;gap:7px;margin-bottom:5px;flex-wrap:wrap;}
+.mrow-tag{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:999px;line-height:1.5;}
+.t-jump{color:#1a1408;background:linear-gradient(135deg,#fff0c4,#f3cf7a);}
+.t-steady{color:#0f2419;background:#8fd4ac;}
+.t-balance{color:#132038;background:#9bbcf0;}
+.t-adjust{color:#2b1a08;background:#e4b878;}
+.t-rest{color:#f0dfe0;background:rgba(244,239,230,.16);border:1px solid var(--line-2);}
+.mrow-god{font-size:11px;color:var(--faint);}
+.mrow-bar{height:6px;border-radius:999px;background:rgba(244,239,230,.07);overflow:hidden;margin-bottom:5px;}
+.mrow-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg, rgba(217,180,108,.55), var(--gold));}
+.mrow-line{margin:0;font-size:12.5px;color:var(--muted);line-height:1.55;}
+.mrow-score{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--ivory);text-align:right;min-width:32px;font-variant-numeric:tabular-nums;line-height:1;}
+
+/* daewoon */
+.dw-table{display:grid;gap:8px;}
+.dw-row{
+  display:grid;grid-template-columns:72px 50px minmax(0,1fr);gap:10px;align-items:center;
+  padding:11px 12px;border-radius:14px;background:rgba(13,9,38,.45);border:1px solid var(--line);
+}
+.dw-row.now{border-color:rgba(217,180,108,.55);background:rgba(217,180,108,.1);}
+.dw-age{font-size:11.5px;color:var(--muted);line-height:1.4;}
+.dw-age b{display:block;font-size:12.5px;color:var(--ivory);font-weight:700;}
+.dw-age em{display:inline-block;font-style:normal;font-size:10.5px;font-weight:700;color:#1a1408;background:var(--gold);padding:1px 6px;border-radius:6px;margin-left:4px;}
+.dw-pillar{font-family:var(--serif);font-size:19px;font-weight:700;text-align:center;letter-spacing:.03em;line-height:1.2;}
+.dw-pillar small{display:block;font-family:var(--sans);font-size:10.5px;color:var(--faint);font-weight:500;letter-spacing:0;}
+.dw-info{min-width:0;}
+.dw-god{font-size:11.5px;color:var(--gold);font-weight:700;}
+.dw-line{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.52;}
+
+.gaewoon-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:4px;}
+@media (min-width:700px){.gaewoon-grid{grid-template-columns:repeat(4,minmax(0,1fr));}}
+.gaewoon-item{padding:11px 12px;border-radius:14px;background:rgba(13,9,38,.45);border:1px solid var(--line);min-width:0;}
+.gaewoon-item span{display:block;font-size:11.5px;color:var(--faint);margin-bottom:3px;}
+.gaewoon-item b{font-size:13.5px;font-weight:600;line-height:1.45;display:block;}
+.keep-list{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px;}
+.keep-list li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:9px;font-size:13.5px;line-height:1.6;color:var(--ivory);}
+.keep-list li i{font-style:normal;font-family:var(--serif);font-weight:700;font-size:13px;color:var(--gold);width:24px;height:24px;border-radius:50%;border:1px solid rgba(217,180,108,.5);display:inline-flex;align-items:center;justify-content:center;background:var(--gold-soft);margin-top:1px;}
+
+/* pay zone */
+.pay-zone{display:grid;gap:12px;}
+.zone-title{margin:0;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:-.01em;}
+.zone-sub{margin:0;font-size:13px;color:var(--muted);line-height:1.55;}
+.tier-grid{display:grid;gap:10px;margin-top:2px;}
+@media (min-width:720px){.tier-grid{grid-template-columns:1fr 1fr;}}
+.tier{position:relative;display:block;cursor:pointer;}
+.tier input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;}
+.tier-box{
+  display:grid;gap:5px;padding:16px 15px;border-radius:18px;
+  border:1px solid var(--line);background:rgba(13,9,38,.5);
+  transition:border-color .15s, background .15s, box-shadow .15s;
+}
+.tier input:checked + .tier-box{
+  border-color:var(--gold);background:linear-gradient(180deg, rgba(217,180,108,.18), rgba(217,180,108,.05));
+  box-shadow:0 0 0 1px rgba(217,180,108,.4), 0 16px 32px -22px rgba(217,180,108,.6);
+}
+.tier input:focus-visible + .tier-box{outline:2px solid var(--gold);outline-offset:2px;}
+.tier-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px;}
+.tier-name{flex:1 1 auto;min-width:0;}
+.tier-radio{flex:none;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--faint);position:relative;}
+.tier input:checked + .tier-box .tier-radio{border-color:var(--gold);}
+.tier input:checked + .tier-box .tier-radio::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--gold);}
+.tier-name{font-size:14.5px;font-weight:700;line-height:1.4;}
+.tier-price{margin-left:auto;font-family:var(--serif);font-size:19px;font-weight:700;color:var(--gold);white-space:nowrap;}
+.tier-desc{font-size:12.5px;color:var(--muted);line-height:1.55;padding-left:27px;}
+.tier-badge{
+  position:absolute;top:-9px;right:14px;font-size:11px;font-weight:700;color:#1a1408;
+  background:linear-gradient(135deg,#fff0c4,#f3cf7a);padding:2px 10px;border-radius:999px;
+  box-shadow:0 6px 16px -6px rgba(217,180,108,.6);pointer-events:none;
+}
+.selected-line{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--muted);padding:0 2px;}
+.selected-line b{color:var(--ivory);font-weight:600;}
+.unlock-box{display:grid;gap:10px;}
+
+/* footer / devguide */
+.site-foot{margin-top:30px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;}
+.devguide{border:1px solid var(--line);border-radius:18px;background:rgba(20,14,52,.6);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);overflow:hidden;min-width:0;}
+.devguide summary{
+  cursor:pointer;list-style:none;min-height:48px;padding:14px 16px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  font-size:13.5px;font-weight:600;color:var(--muted);
+}
+.devguide summary::-webkit-details-marker{display:none;}
+.devguide summary::after{content:"+";font-size:19px;color:var(--gold);line-height:1;font-weight:400;}
+.devguide[open] summary::after{content:"−";}
+.devguide-body{
+  padding:0 16px 16px;border-top:1px solid var(--line);
+  display:grid;gap:10px;font-size:13px;color:var(--muted);line-height:1.66;min-width:0;
+}
+.devguide-body h4{margin:8px 0 0;font-size:13px;color:var(--ivory);font-weight:700;}
+.devguide-body p{margin:0;}
+.devguide-body ol,.devguide-body ul{margin:0;padding-left:20px;display:grid;gap:5px;}
+.devguide-body code{font-family:var(--mono);font-size:12px;color:var(--gold);background:rgba(13,9,38,.75);padding:1px 5px;border-radius:5px;}
+.devguide-body pre{margin:0;padding:12px 13px;border-radius:12px;background:#0d0926;border:1px solid var(--line);overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;}
+.devguide-body pre code{background:none;padding:0;color:#e8e3f8;font-size:11.5px;line-height:1.62;white-space:pre;}
+.foot-note{margin:0;font-size:11.5px;color:var(--faint);text-align:center;line-height:1.55;padding:0 8px;}
+
+.toast{
+  position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));z-index:60;
+  transform:translate(-50%, 14px);max-width:calc(100vw - 40px);
+  padding:11px 18px;border-radius:999px;background:linear-gradient(135deg,#fff0c4,#f3cf7a);color:#241505;
+  font-size:13.5px;font-weight:600;text-align:center;line-height:1.4;
+  opacity:0;pointer-events:none;box-shadow:0 14px 34px -10px rgba(8,4,30,.8), 0 0 24px -6px rgba(243,207,122,.5);
+  transition:opacity .22s ease, transform .22s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- language toggle & EN helpers ---------- */
+.head-right{display:flex;align-items:center;gap:8px;flex:none;}
+.lang-btn{
+  appearance:none;cursor:pointer;flex:none;min-height:44px;min-width:48px;padding:0 13px;
+  border-radius:999px;border:1px solid var(--line-2);background:rgba(244,239,230,.05);
+  color:var(--ivory);font-size:12.5px;font-weight:700;letter-spacing:.03em;line-height:1;
+  transition:background .15s, border-color .15s, transform .12s;
+}
+.lang-btn:active{transform:scale(.96);background:rgba(244,239,230,.12);}
+.lang-btn[aria-pressed="true"]{border-color:rgba(217,180,108,.55);color:var(--gold);}
+.elem-row.en{grid-template-columns:56px minmax(0,1fr) 80px;}
+.elem-row.en .elem-name{font-size:14.5px;letter-spacing:-.01em;}
+.ko-keep{margin:8px 0 0;font-size:12.5px;color:var(--faint);line-height:1.6;}
+.ko-keep b{color:var(--muted);font-weight:600;margin-right:4px;}
+.tier-price small{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);margin-left:3px;letter-spacing:0;}
+.paypal-slot{display:grid;gap:8px;}
+.paypal-note{
+  margin:0;padding:10px 12px;border-radius:12px;font-size:12.5px;line-height:1.55;
+  background:rgba(91,143,217,.12);border:1px solid rgba(91,143,217,.36);color:#c3d8f8;
+}
+.paypal-note a{color:#e7f0ff;font-weight:700;}
+.btn-paypal{border-color:rgba(0,112,224,.55) !important;background:rgba(0,112,224,.12) !important;}
+.btn-paypal:active{background:rgba(0,112,224,.22) !important;}
+.dw-hint{margin:10px 0 0;font-size:12.5px;color:var(--faint);line-height:1.55;}
+.pillars.en .pgod{white-space:normal;line-height:1.25;text-align:center;max-width:100%;}
+.pillars.en .pillar-pos{font-size:10.5px;}
+.pillars.en .pchar .ko{font-size:10px;}
+.pillars.en .pchar .han{font-size:28px;}
+
+/* ---------- free result: highlighted strengths (장점) ---------- */
+.strength-panel{
+  position:relative;margin:16px 0 2px;padding:15px 15px 14px;border-radius:20px;
+  background:linear-gradient(150deg, rgba(243,207,122,.17), rgba(94,224,160,.09) 55%, rgba(139,92,246,.13));
+  border:1px solid rgba(243,207,122,.46);
+  box-shadow:0 0 34px -14px rgba(243,207,122,.55), 0 16px 34px -24px rgba(6,3,26,.9), inset 0 1px 0 rgba(255,240,200,.24), inset 0 0 26px rgba(243,207,122,.09);
+}
+.strength-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:12px;}
+.strength-badge{
+  display:inline-flex;align-items:center;gap:6px;font-family:var(--serif);font-size:14px;font-weight:700;letter-spacing:.01em;
+  color:#241505;background:linear-gradient(135deg,#fff0c4,#f3cf7a 60%,#e6b355);padding:5px 13px;border-radius:999px;
+  box-shadow:0 6px 18px -6px rgba(243,207,122,.75), 0 0 16px -3px rgba(243,207,122,.55);
+}
+.strength-sub{font-size:12px;color:var(--gold-hi);font-weight:600;opacity:.92;}
+.strength-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+.strength-list li{
+  display:grid;grid-template-columns:27px minmax(0,1fr);gap:11px;align-items:start;
+  font-family:var(--serif);font-size:1.08rem;font-weight:700;line-height:1.5;letter-spacing:-.01em;
+  color:#fff9ea;text-shadow:0 0 20px rgba(243,207,122,.4);
+}
+@media (min-width:440px){.strength-list li{font-size:1.16rem;}}
+.strength-list li i{
+  font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;margin-top:2px;border-radius:50%;
+  font-family:var(--serif);font-size:13px;font-weight:700;color:#241505;
+  background:linear-gradient(135deg,#fff0c4,#f3cf7a);box-shadow:0 0 14px -2px rgba(243,207,122,.8);
+}
+.caution-block{margin-top:14px;}
+
+/* ---------- free result: curiosity-hook teaser cards ---------- */
+.teaser-card{
+  background:linear-gradient(160deg, rgba(46,34,98,.64), rgba(26,19,62,.7));
+  border-color:rgba(243,207,122,.44);
+  box-shadow:0 24px 50px -26px rgba(6,3,26,.85), 0 0 46px -16px rgba(243,207,122,.45), inset 0 1px 0 rgba(255,236,190,.2), inset 0 0 28px rgba(139,92,246,.1);
+}
+.teaser-lead{margin:-4px 0 12px;font-size:13px;color:var(--muted);line-height:1.56;}
+.teaser-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;}
+@media (min-width:680px){.teaser-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.teaser-tile{
+  position:relative;padding:13px 13px 12px;border-radius:16px;min-width:0;
+  background:linear-gradient(160deg, rgba(255,255,255,.07), rgba(139,92,246,.09));
+  border:1px solid rgba(217,180,108,.26);
+  box-shadow:inset 0 1px 0 rgba(255,236,190,.1);
+}
+.teaser-top{display:flex;align-items:center;gap:7px;margin-bottom:6px;}
+.teaser-ico{font-size:17px;line-height:1;}
+.teaser-name{font-family:var(--serif);font-size:14px;font-weight:700;color:var(--gold-hi);letter-spacing:.01em;}
+.teaser-lock{margin-left:auto;font-size:12px;line-height:1;opacity:.9;}
+.teaser-headline{margin:0 0 5px;font-size:15px;font-weight:700;line-height:1.45;color:var(--ivory);}
+.teaser-headline b{font-family:var(--serif);font-size:16.5px;color:var(--gold-hi);}
+.teaser-hook{margin:0 0 6px;font-size:13px;line-height:1.6;color:var(--muted);}
+.teaser-cliff{margin:0;font-size:12.5px;line-height:1.5;color:#ffd9a0;font-weight:600;}
+.teaser-cta{margin-top:14px;animation:ctaGlow 2.8s ease-in-out infinite;}
+@keyframes ctaGlow{
+  0%,100%{box-shadow:0 14px 34px -12px rgba(243,207,122,.6), 0 0 22px -4px rgba(243,207,122,.38), inset 0 1px 0 rgba(255,255,255,.55);}
+  50%{box-shadow:0 16px 40px -10px rgba(243,207,122,.9), 0 0 36px 0 rgba(243,207,122,.62), inset 0 1px 0 rgba(255,255,255,.6);}
+}
+.teaser-foot{margin:9px 0 0;text-align:center;font-size:12px;color:var(--faint);line-height:1.5;}
+
+@keyframes rise{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+.rise{animation:rise .42s cubic-bezier(.2,.8,.2,1) both;}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important;}
+  .cosmos-aurora,.cosmos-stars,.cosmos-dust i,.hero-astro svg,.teaser-cta{animation:none !important;}
+}
+
+
+/* ================= TAROT 2027 — additions on top of the saju design system ================= */
+/* cross-link pill back to Saju */
+.cross-link{
+  display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;
+  font-size:12.5px;font-weight:700;color:var(--gold);text-decoration:none;white-space:nowrap;
+  background:var(--gold-soft);border:1px solid rgba(217,180,108,.36);
+  transition:background .15s ease;
+}
+.cross-link:active{background:rgba(243,207,122,.22);}
+.hero-copy .cross-link{margin:0 0 14px;}
+.site-foot .cross-link{justify-self:center;}
+
+/* topic glass pills */
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.topic{position:relative;display:block;cursor:pointer;min-width:0;}
+.topic input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;}
+.topic-pill{
+  display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;
+  padding:7px 6px;border-radius:14px;border:1px solid var(--line);
+  background:rgba(13,9,38,.55);color:var(--muted);
+  font-size:13.5px;font-weight:700;text-align:center;line-height:1.3;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  transition:background .15s, border-color .15s, box-shadow .15s, color .15s;
+}
+.topic-pill .t-ico{font-size:15px;line-height:1;}
+.topic input:checked + .topic-pill{
+  background:linear-gradient(180deg, rgba(243,207,122,.26), rgba(243,207,122,.1));
+  border-color:rgba(243,207,122,.8);color:var(--ivory);
+  box-shadow:0 0 0 1px rgba(243,207,122,.32), 0 10px 24px -16px rgba(243,207,122,.75);
+}
+.topic input:focus-visible + .topic-pill{outline:2px solid var(--gold);outline-offset:2px;}
+
+/* ---------- 3D tarot card ---------- */
+.tcard{
+  position:relative;display:block;width:100%;aspect-ratio:5/8;perspective:900px;
+  background:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit;
+  -webkit-tap-highlight-color:transparent;
+}
+.tcard-inner{
+  position:relative;display:block;width:100%;height:100%;
+  transform-style:preserve-3d;transition:transform .82s cubic-bezier(.2,.8,.2,1);
+}
+.tcard.is-flipped .tcard-inner{transform:rotateY(180deg);}
+.tface{
+  position:absolute;inset:0;display:block;border-radius:12px;overflow:hidden;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  border:1.5px solid rgba(243,207,122,.62);
+  box-shadow:0 12px 26px -16px rgba(6,3,26,.95), 0 0 22px -12px rgba(243,207,122,.55);
+}
+.tface-back{background:radial-gradient(120% 90% at 50% 18%, #3a2880 0%, #1e1650 52%, #171040 100%);}
+.tface-back svg{display:block;width:100%;height:100%;}
+.tface-front{
+  transform:rotateY(180deg);
+  background:radial-gradient(110% 80% at 50% 0%, #33225f 0%, #1c1348 55%, #1a1242 100%);
+  display:flex;flex-direction:column;align-items:center;padding:8% 8% 7%;
+}
+.tcard.is-flipped::after{
+  content:"";position:absolute;inset:0;border-radius:12px;pointer-events:none;
+  background:radial-gradient(80% 60% at 50% 42%, rgba(255,231,173,.5), rgba(255,231,173,0) 70%);
+  animation:revealShimmer 1.25s ease-out both;
+}
+@keyframes revealShimmer{0%{opacity:0;transform:scale(.9);}30%{opacity:1;}100%{opacity:0;transform:scale(1.08);}}
+
+.tf-num{font-family:var(--serif);font-size:10px;font-weight:700;letter-spacing:.12em;color:var(--gold);line-height:1;opacity:.95;}
+.tf-art{flex:1;display:flex;align-items:center;justify-content:center;width:100%;min-height:0;padding:3% 0;}
+.tf-art svg{display:block;width:86%;height:100%;max-height:100%;}
+.tf-name{font-family:var(--serif);font-size:10px;font-weight:700;color:var(--ivory);text-align:center;line-height:1.25;letter-spacing:-.01em;}
+.tface-front.is-rev .tf-art svg{transform:rotate(180deg);}
+
+/* deck screen */
+.spread-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:2px auto 14px;max-width:900px;}
+.slot{
+  padding:9px 6px;border-radius:14px;border:1px dashed var(--line-2);
+  background:rgba(13,9,38,.4);text-align:center;min-width:0;
+  transition:border-color .2s, background .2s;
+}
+.slot small{display:block;font-size:10.5px;color:var(--faint);font-weight:600;line-height:1.3;}
+.slot b{display:block;margin-top:2px;font-size:12.5px;color:var(--muted);font-weight:700;line-height:1.35;}
+.slot.is-filled{border-style:solid;border-color:rgba(243,207,122,.65);background:var(--gold-soft);box-shadow:0 0 18px -8px rgba(243,207,122,.6);}
+.slot.is-filled b{color:var(--ivory);}
+.slot-or{display:inline-block;margin-top:3px;font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:999px;}
+.slot-or.up{color:#9fe0b9;background:rgba(88,169,123,.16);border:1px solid rgba(88,169,123,.4);}
+.slot-or.rev{color:#f5b0a0;background:rgba(217,107,89,.16);border:1px solid rgba(217,107,89,.42);}
+
+.deck-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:900px;margin:0 auto;justify-items:center;}
+@media (min-width:720px){.deck-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;}}
+.deck-card{max-width:132px;}
+.deck-card.is-picked{cursor:default;}
+.deck-card.is-picked .tface{box-shadow:0 14px 30px -14px rgba(6,3,26,.95), 0 0 32px -6px rgba(243,207,122,.75);}
+.deck-card.is-dim{opacity:.55;pointer-events:none;}
+.deck-actions{display:grid;gap:10px;max-width:520px;margin:18px auto 0;}
+@media (max-width:359px){.deck-card .tf-name{font-size:8px;} .deck-card .tf-num{font-size:8px;}}
+
+/* ---------- free result: 3-card spread row ---------- */
+.spread-row{display:grid;grid-template-columns:1fr;gap:10px;}
+@media (min-width:360px){.spread-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}}
+.rcard{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;
+  padding:11px;border-radius:18px;min-width:0;
+  background:linear-gradient(160deg, rgba(46,34,98,.55), rgba(26,19,62,.62));
+  border:1px solid rgba(217,180,108,.28);
+  box-shadow:0 18px 40px -28px rgba(6,3,26,.9), inset 0 1px 0 rgba(255,236,190,.12);
+}
+@media (min-width:360px){
+  .rcard{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:10px 9px 12px;}
+}
+@media (min-width:980px){.rcard{padding:14px;}}
+.rcard-art{
+  position:relative;width:100%;aspect-ratio:5/8;border-radius:13px;overflow:hidden;flex:none;
+  border:1.5px solid rgba(243,207,122,.62);
+  background:radial-gradient(110% 80% at 50% 0%, #33225f 0%, #1c1348 55%, #1a1242 100%);
+  box-shadow:0 14px 30px -16px rgba(6,3,26,.95), 0 0 26px -10px rgba(243,207,122,.5);
+  display:flex;flex-direction:column;align-items:center;padding:8% 8% 7%;
+}
+@media (min-width:980px){.rcard-art{max-width:220px;margin:0 auto;}}
+.rcard-art .tf-num{font-size:12px;}
+.rcard-art .tf-art svg{width:88%;}
+.rcard-art.is-rev .tf-art svg{transform:rotate(180deg);}
+.rcard-info{min-width:0;display:flex;flex-direction:column;gap:5px;align-items:flex-start;}
+@media (min-width:360px){.rcard-info{align-items:center;text-align:center;}}
+.rcard-pos{font-size:10.5px;font-weight:700;letter-spacing:.02em;color:var(--gold);background:var(--gold-soft);border:1px solid rgba(217,180,108,.32);padding:2px 8px;border-radius:999px;white-space:nowrap;}
+.rcard-name{font-family:var(--serif);font-size:15px;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ivory);}
+@media (min-width:360px) and (max-width:459px){.rcard-name{font-size:13px;}}
+.rcard-or{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap;}
+.rcard-or.up{color:#9fe0b9;background:rgba(88,169,123,.16);border:1px solid rgba(88,169,123,.4);}
+.rcard-or.rev{color:#f5b0a0;background:rgba(217,107,89,.16);border:1px solid rgba(217,107,89,.42);}
+.rcard-kw{display:flex;flex-wrap:wrap;gap:4px;}
+@media (min-width:360px){.rcard-kw{justify-content:center;}}
+.rcard-kw span{font-size:10.5px;font-weight:600;color:var(--muted);background:rgba(244,239,230,.06);border:1px solid var(--line);border-radius:999px;padding:1px 7px;white-space:nowrap;}
+
+.str-src{display:block;margin-top:3px;font-family:var(--sans);font-size:11px;font-weight:600;color:var(--gold);opacity:.85;text-shadow:none;letter-spacing:.01em;}
+
+/* core message card */
+.core-title{margin:0 0 10px;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:-.01em;line-height:1.35;}
+.core-lead{margin:0 0 8px;font-family:var(--serif);font-size:1.12rem;font-weight:700;line-height:1.5;color:#fff9ea;text-shadow:0 0 20px rgba(243,207,122,.35);}
+.core-lead b{color:var(--gold-hi);}
+.core-text{margin:0;font-size:14.5px;line-height:1.74;color:var(--ivory);}
+.core-advice{margin:14px 0 0;padding:11px 13px;border-radius:13px;background:rgba(217,180,108,.09);border:1px solid rgba(217,180,108,.28);font-size:13.5px;line-height:1.62;}
+.core-advice b{color:var(--gold);margin-right:4px;}
+
+/* one-by-one card reading */
+.one-row{display:grid;gap:5px;padding:12px 13px;border-radius:15px;background:rgba(13,9,38,.45);border:1px solid var(--line);min-width:0;}
+.one-row + .one-row{margin-top:9px;}
+.one-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;}
+.one-pos{font-size:11px;font-weight:700;color:var(--gold);}
+.one-name{font-family:var(--serif);font-size:15px;font-weight:700;line-height:1.3;}
+.one-msg{margin:0;font-size:13.5px;color:var(--muted);line-height:1.66;}
+
+/* ---------- paid: hidden 4th card & monthly keywords ---------- */
+.world-top{display:grid;grid-template-columns:84px minmax(0,1fr);gap:13px;align-items:center;}
+@media (max-width:339px){.world-top{grid-template-columns:1fr;justify-items:center;text-align:center;}}
+.world-art{
+  width:84px;aspect-ratio:5/8;border-radius:11px;overflow:hidden;flex:none;
+  border:1.5px solid rgba(243,207,122,.68);
+  background:radial-gradient(110% 80% at 50% 0%, #33225f 0%, #1c1348 55%, #1a1242 100%);
+  box-shadow:0 12px 26px -14px rgba(6,3,26,.95), 0 0 24px -8px rgba(243,207,122,.6);
+  display:flex;flex-direction:column;align-items:center;padding:7%;
+}
+.world-art.is-rev .tf-art svg{transform:rotate(180deg);}
+.world-art .tf-num{font-size:11px;}
+.world-art .tf-art svg{width:92%;}
+.world-kw{margin:0 0 4px;font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.02em;}
+.world-name{margin:0 0 4px;font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.35;}
+.world-msg{margin:0;font-size:13.5px;color:var(--muted);line-height:1.62;}
+.mtable{display:grid;gap:7px;}
+.mrow2{display:grid;grid-template-columns:50px minmax(0,1fr);gap:10px;align-items:start;padding:9px 11px;border-radius:12px;background:rgba(13,9,38,.45);border:1px solid var(--line);}
+.mrow2 b{font-family:var(--serif);font-size:13.5px;color:var(--gold);line-height:1.5;}
+.mrow2 span{font-size:12.5px;color:var(--muted);line-height:1.55;}
+.mrow2 span em{font-style:normal;color:var(--ivory);font-weight:700;}
+
+/* unlocked bar */
+.unlocked-bar{padding:12px 14px;border-radius:14px;background:rgba(88,169,123,.12);border:1px solid rgba(88,169,123,.4);font-size:13.5px;line-height:1.62;color:#cdeeda;}
+.unlocked-bar b{color:#e2f8ec;}
+
+@media (max-width:359px){
+  .rcard-name{font-size:14px;}
+  .core-lead{font-size:1.04rem;}
+}
+
+</style>
+</head>
+<body>
+<div class="cosmos" aria-hidden="true">
+  <div class="cosmos-aurora"></div>
+  <div class="cosmos-stars cosmos-stars-a"></div>
+  <div class="cosmos-stars cosmos-stars-b"></div>
+  <div class="cosmos-dust"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="hero-astro" aria-hidden="true"><svg viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><radialGradient id="astroCore" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f3cf7a" stop-opacity=".16"/><stop offset=".55" stop-color="#8b5cf6" stop-opacity=".11"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient><linearGradient id="astroLine" x1="40" y1="30" x2="560" y2="570" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe7ad"/><stop offset=".45" stop-color="#f3cf7a"/><stop offset=".8" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient><linearGradient id="astroMoon" x1="370" y1="100" x2="450" y2="190" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff3cf"/><stop offset="1" stop-color="#f3cf7a"/></linearGradient><mask id="astroMoonMask"><rect width="600" height="600" fill="#000"/><circle cx="410" cy="138" r="42" fill="#fff"/><circle cx="428" cy="124" r="36" fill="#000"/></mask></defs><circle cx="300" cy="300" r="292" fill="url(#astroCore)"/><g stroke="url(#astroLine)" stroke-linecap="round"><circle cx="300" cy="300" r="262" stroke-width="1.2"/><circle cx="300" cy="300" r="232" stroke-width="1" stroke-dasharray="1.5 9"/><circle cx="300" cy="300" r="204" stroke-width=".9"/><circle cx="300" cy="300" r="158" stroke-width=".9" stroke-dasharray="2 7"/><circle cx="300" cy="300" r="96" stroke-width=".9"/><circle cx="300" cy="300" r="46" stroke-width=".8" opacity=".8"/><path d="M300.0 64.0L300.0 42.0M321.6 52.9L322.5 43.0M343.1 55.8L344.8 45.9M362.6 66.2L366.8 50.8M384.8 67.0L388.2 57.6M404.8 75.2L409.0 66.2M418.0 95.6L429.0 76.6M442.2 96.9L448.0 88.7M459.4 110.0L465.8 102.4M471.1 128.9L482.4 117.6M490.0 140.6L497.6 134.2M503.1 157.8L511.3 152.0M504.4 182.0L523.4 171.0M524.8 195.2L533.8 191.0M533.0 215.2L542.4 211.8M533.8 237.4L549.2 233.2M544.2 256.9L554.1 255.2M547.1 278.4L557.0 277.5M536.0 300.0L558.0 300.0M547.1 321.6L557.0 322.5M544.2 343.1L554.1 344.8M533.8 362.6L549.2 366.8M533.0 384.8L542.4 388.2M524.8 404.8L533.8 409.0M504.4 418.0L523.4 429.0M503.1 442.2L511.3 448.0M490.0 459.4L497.6 465.8M471.1 471.1L482.4 482.4M459.4 490.0L465.8 497.6M442.2 503.1L448.0 511.3M418.0 504.4L429.0 523.4M404.8 524.8L409.0 533.8M384.8 533.0L388.2 542.4M362.6 533.8L366.8 549.2M343.1 544.2L344.8 554.1M321.6 547.1L322.5 557.0M300.0 536.0L300.0 558.0M278.4 547.1L277.5 557.0M256.9 544.2L255.2 554.1M237.4 533.8L233.2 549.2M215.2 533.0L211.8 542.4M195.2 524.8L191.0 533.8M182.0 504.4L171.0 523.4M157.8 503.1L152.0 511.3M140.6 490.0L134.2 497.6M128.9 471.1L117.6 482.4M110.0 459.4L102.4 465.8M96.9 442.2L88.7 448.0M95.6 418.0L76.6 429.0M75.2 404.8L66.2 409.0M67.0 384.8L57.6 388.2M66.2 362.6L50.8 366.8M55.8 343.1L45.9 344.8M52.9 321.6L43.0 322.5M64.0 300.0L42.0 300.0M52.9 278.4L43.0 277.5M55.8 256.9L45.9 255.2M66.2 237.4L50.8 233.2M67.0 215.2L57.6 211.8M75.2 195.2L66.2 191.0M95.6 182.0L76.6 171.0M96.9 157.8L88.7 152.0M110.0 140.6L102.4 134.2M128.9 128.9L117.6 117.6M140.6 110.0L134.2 102.4M157.8 96.9L152.0 88.7M182.0 95.6L171.0 76.6M195.2 75.2L191.0 66.2M215.2 67.0L211.8 57.6M237.4 66.2L233.2 50.8M256.9 55.8L255.2 45.9M278.4 52.9L277.5 43.0" stroke-width="1"/><path d="M300.0 204.0L313.0 268.6L367.9 232.1L331.4 287.0L396.0 300.0L331.4 313.0L367.9 367.9L313.0 331.4L300.0 396.0L287.0 331.4L232.1 367.9L268.6 313.0L204.0 300.0L268.6 287.0L232.1 232.1L287.0 268.6Z" stroke-width=".9" opacity=".85"/></g><g fill="#ffe7ad"><circle cx="352.8" cy="103.0" r="2"/><circle cx="444.2" cy="155.8" r="2"/><circle cx="497.0" cy="247.2" r="2"/><circle cx="497.0" cy="352.8" r="2"/><circle cx="444.2" cy="444.2" r="2"/><circle cx="352.8" cy="497.0" r="2"/><circle cx="247.2" cy="497.0" r="2"/><circle cx="155.8" cy="444.2" r="2"/><circle cx="103.0" cy="352.8" r="2"/><circle cx="103.0" cy="247.2" r="2"/><circle cx="155.8" cy="155.8" r="2"/><circle cx="247.2" cy="103.0" r="2"/><circle cx="485.3" cy="114.7" r="2.6"/><circle cx="485.3" cy="485.3" r="2.6"/><circle cx="114.7" cy="485.3" r="2.6"/><circle cx="114.7" cy="114.7" r="2.6"/></g><circle cx="410" cy="138" r="42" fill="url(#astroMoon)" mask="url(#astroMoonMask)" opacity=".92"/><path d="M118 236L168 196L152 142L214 128L254 178L214 236M254 178L318 150M152 142L120 96" stroke="url(#astroLine)" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3 5"/><g fill="#fff3cf"><circle cx="118" cy="236" r="2.4"/><circle cx="168" cy="196" r="2.4"/><circle cx="152" cy="142" r="2.4"/><circle cx="214" cy="128" r="2.4"/><circle cx="254" cy="178" r="2.4"/><circle cx="214" cy="236" r="2.4"/><circle cx="318" cy="150" r="2.4"/><circle cx="120" cy="96" r="2.4"/></g><path d="M300 264Q303.5 296.5 336 300Q303.5 303.5 300 336Q296.5 303.5 264 300Q296.5 296.5 300 264Z" fill="url(#astroMoon)"/></svg></div>
+<div class="wrap">
+  <header class="site-head">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">塔羅</span>
+      <div class="brand-txt">
+        <strong>🔮 2027 타로 운세</strong>
+        <span data-en="Constellation · 22 Major Arcana">별자리 · 메이저 아르카나 22장</span>
+      </div>
+    </div>
+    <div class="head-right">
+      <span class="head-tag" data-en="Free draw → Deep reading">무료 뽑기 → 심층 리딩</span>
+      <button type="button" class="lang-btn" id="btnLang" aria-label="Switch to English" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <!-- ==================== 랜딩 · 주제 선택 ==================== -->
+  <main id="screen-input" class="screen">
+    <div class="landing">
+      <section class="hero-copy">
+        <a class="cross-link" href="../" data-en="← 2027 Saju reading">← 2027 사주 보러가기</a>
+        <p class="hero-kicker" data-en="2027 Tarot · Major Arcana">2027 신년 타로 · 메이저 아르카나</p>
+        <h1 class="hero-title" data-en-html="Three cards reveal<br>your <em>2027 destiny</em>">세 장의 카드가<br>2027년의 <em>운명</em>을<br>펼칩니다</h1>
+        <p class="hero-sub" data-en="Pick a topic, leave your question, and draw three cards from the 22 Major Arcana. Past, present and the near future — read for free, then go deeper.">주제를 고르고 질문을 적은 뒤, 22장의 메이저 아르카나에서 카드 세 장을 뽑아 보세요. 과거·현재·가까운 미래의 흐름을 무료로 읽어 드립니다.</p>
+        <ul class="hero-points">
+          <li data-en-html="<b>22 Major Arcana</b>Rich meanings for upright and reversed"><b>메이저 아르카나 22장</b>정방향·역방향 해석까지</li>
+          <li data-en-html="<b>3-card spread</b>Past root · present flow · near-future advice"><b>3장 스프레드</b>과거·뿌리 · 현재·흐름 · 가까운 미래·조언</li>
+          <li data-en-html="<b>Free reading</b>Core message and the strengths the cards reveal"><b>무료 리딩</b>핵심 메시지와 카드가 말해 주는 강점</li>
+          <li data-en-html="<b>Deep reading</b>Wealth, love, career &amp; hidden 4th card <span class='mini-tag'>Paid</span>"><b>심층 리딩</b>금전·연애·진로·숨겨진 4번째 카드 <span class="mini-tag">유료</span></li>
+        </ul>
+      </section>
+
+      <section class="card form-card" aria-label="타로 주제 선택">
+        <h2 class="form-title" data-en="Choose your topic">어떤 운을 볼까요?</h2>
+
+        <div class="field">
+          <span class="field-label" id="lblTopic"><span data-en="Topic">주제</span> <span data-en="sets the focus of the reading">리딩의 방향을 정해요</span></span>
+          <div class="topic-grid" role="radiogroup" aria-labelledby="lblTopic">
+            <label class="topic"><input type="radio" name="topic" value="general" checked><span class="topic-pill"><span class="t-ico" aria-hidden="true">✨</span><span data-en="2027 Overview">2027 종합운</span></span></label>
+            <label class="topic"><input type="radio" name="topic" value="love"><span class="topic-pill"><span class="t-ico" aria-hidden="true">❤️</span><span data-en="Love &amp; Fate">연애·인연</span></span></label>
+            <label class="topic"><input type="radio" name="topic" value="money"><span class="topic-pill"><span class="t-ico" aria-hidden="true">💰</span><span data-en="Money &amp; Investing">금전·투자</span></span></label>
+            <label class="topic"><input type="radio" name="topic" value="career"><span class="topic-pill"><span class="t-ico" aria-hidden="true">💼</span><span data-en="Career &amp; Path">직장·진로</span></span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="fQuestion"><span data-en="Your question">질문</span> <span data-en="optional">선택</span></label>
+          <input id="fQuestion" type="text" class="text-input" maxlength="80" placeholder="예: 올해 이직해도 될까요?" data-en-ph="e.g. Should I change jobs this year?" autocomplete="off" enterkeyhint="done">
+        </div>
+
+        <button type="button" class="btn btn-primary" id="btnStart" data-en="Draw 3 cards">카드 3장 뽑기</button>
+        <p class="privacy-note" data-en="Cards are drawn and read only on this device. Nothing is sent to a server.">카드 뽑기와 해석은 이 기기 안에서만 이뤄져요. 외부 서버로 보내지 않아요.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- ==================== 카드 뽑기 화면 ==================== -->
+  <main id="screen-deck" class="screen" hidden>
+    <div class="result-head">
+      <button type="button" class="back-btn" id="btnDeckBack" data-en="← Change topic">← 주제 다시 고르기</button>
+      <div class="result-title-wrap">
+        <p class="result-kicker" data-en="Shuffled · Now choose your cards">카드를 섞었어요 · 이제 카드를 고르세요</p>
+        <h1 class="result-title" data-en="Choose 3 cards">운명의 카드 3장을 고르세요</h1>
+        <p class="result-meta" id="deckMeta"></p>
+      </div>
+    </div>
+    <div class="spread-slots" id="spreadSlots"></div>
+    <div class="deck-grid" id="deckGrid"></div>
+    <div class="deck-actions">
+      <button type="button" class="btn btn-primary" id="btnReveal" hidden data-en="Reveal my free reading →">무료 리딩 확인하기 →</button>
+      <button type="button" class="btn btn-ghost" id="btnAuto"><span data-en="Let fate decide">운명에 맡기기</span> <small data-en="(auto-draw 3 cards)">(자동 3장 뽑기)</small></button>
+    </div>
+  </main>
+
+  <!-- ==================== 결과 화면 ==================== -->
+  <main id="screen-result" class="screen" hidden>
+    <div class="result-head">
+      <button type="button" class="back-btn" id="btnRedraw" data-en="← Draw again">← 다시 뽑기</button>
+      <div class="result-title-wrap">
+        <p class="result-kicker" id="resKicker"></p>
+        <h1 class="result-title" id="resTitle">나의 2027 타로</h1>
+        <p class="result-meta" id="resMeta"></p>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="결과 구분">
+      <button type="button" class="tab is-on" id="tabFree" role="tab" aria-selected="true" aria-controls="panel-free"><span class="tab-label" data-en="Free reading">무료 결과</span></button>
+      <button type="button" class="tab" id="tabPaid" role="tab" aria-selected="false" aria-controls="panel-paid"><span class="tab-label" data-en="Deep reading">심층 타로 리딩</span> <span class="tab-lock" id="tabLock" aria-hidden="true">🔒</span></button>
+    </div>
+
+    <div id="panel-free" class="panel" role="tabpanel" aria-labelledby="tabFree"></div>
+    <div id="panel-paid" class="panel" role="tabpanel" aria-labelledby="tabPaid" hidden></div>
+  </main>
+
+  <footer class="site-foot">
+    <a class="cross-link" href="../" data-en="← 2027 Saju reading">← 2027 사주 보러가기</a>
+    <details class="devguide" id="devGuide">
+      <summary data-en="Developer · launch guide — live payments &amp; deployment">개발자 · 런치 가이드 — 실제 결제 연동과 배포</summary>
+      <div class="devguide-body">
+        <p>이 페이지 맨 위 <code>&lt;script&gt;</code>의 <code>CONFIG</code> 객체가 결제·가격·상품 이름을 한곳에서 관리합니다. 지금은 <code>PAYMENT_MODE: 'demo'</code>라서 결제 없이 화면만 열어 보는 테스트 모드예요.</p>
+        <pre><code>const CONFIG = {
+  SERVICE_NAME: '2027 타로 운세',
+  PAYMENT_MODE: 'demo',                 // 'demo' → 'live' 로 바꾸면 실제 결제 모드
+  TOSS_CLIENT_KEY: '',                  // 토스페이먼츠 클라이언트 키
+  TOSS_CONFIRM_ENDPOINT: '/api/confirm',// 서버(서버리스 함수)에서 시크릿 키로 최종 승인
+  PORTONE_STORE_ID: '',                 // 포트원(구 아임포트) 사용 시
+  PORTONE_CHANNEL_KEY: '',              // 예: 'TC0ONETIME' (카카오페이 채널)
+  PAYPAL_URL_BASIC: 'https://paypal.me/saju2027/0.99USD', // 해외 결제: PayPal.me (3장 심층 타로 리딩 · $0.99)
+  PAYPAL_URL_FULL: 'https://paypal.me/saju2027/1.99USD',  // 해외 결제: PayPal.me (연간 12개월 + 히든 조언 풀리딩 · $1.99)
+  KRW_PRICE_BASIC: 990,                 // 국내 가격: 3장 심층 타로 리딩
+  KRW_PRICE_FULL: 2900,                 // 국내 가격: 연간 12개월 + 히든 조언 풀리딩
+  USD_PRICE_BASIC: '$0.99',             // 해외(USD) 표시 가격
+  USD_PRICE_FULL: '$1.99',
+  PRICES: { report2027: 990, fullPackage: 2900 },
+  PRODUCTS: {
+    report2027: '3장 심층 타로 리딩',
+    fullPackage: '연간 12개월 + 히든 조언 풀리딩'
+  },
+  SUCCESS_URL: '',
+  FAIL_URL: ''
+};</code></pre>
+
+        <h4>1. 외부 배포 (파일 하나로 끝)</h4>
+        <p>이 HTML 파일은 외부 요청이 0건인 단일 파일이라 Vercel·Cloudflare Pages·Netlify에 그대로 올리면 됩니다. 사주 앱(<code>../</code>)과 같은 루트에 두면 두 운세 앱이 서로를 링크합니다.</p>
+
+        <h4>2. PayPal 해외 결제 (Global · USD)</h4>
+        <p><code>PAYPAL_URL_BASIC</code>은 990원 상품, <code>PAYPAL_URL_FULL</code>은 2,900원 풀패키지용 링크입니다. 결제 영역의 <code>PayPal로 결제 (Global / USD)</code> 버튼이 선택한 상품에 맞는 금액(<code>0.99USD</code> / <code>1.99USD</code>)으로 새 창에서 열립니다. PayPal.me는 자동 잠금 해제가 되지 않으므로, 잠금 해제는 결제 확인(이메일·캡처) 또는 PayPal IPN·웹훅을 받는 서버리스 함수로 처리하세요.</p>
+
+        <h4>3. 저장 키 (localStorage)</h4>
+        <p><code>tarot2027_lang</code>(ko|en) · <code>tarot2027_topic</code>(general|love|money|career) · <code>tarot2027_drawn</code>(뽑은 카드 3장 JSON) · <code>tarot2027_demo_tier</code>(basic|full). 페이지를 열 때는 읽기만 하고, 값은 사용자가 선택·뽑기·해제할 때만 저장합니다.</p>
+      </div>
+    </details>
+    <p class="foot-note" data-en="This tarot reading is for entertainment and self-reflection only. Please do not use it as a basis for medical, legal or investment decisions.">이 타로 풀이는 오락과 자기 성찰을 돕는 참고용 콘텐츠입니다. 의료·법률·투자 결정의 근거로 삼지 마세요.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =====================================================================
+   2027 타로 운세 — 메이저 아르카나 22장 데이터 (KO / EN)
+   각 카드: n, roman, ko, en, kw[[ko,en]...], art(SVG 시길),
+            up / rev: msg, str, wealth, love, career, caution, advice — 모두 [ko, en]
+   ===================================================================== */
+const TOPICS = [
+  { key: 'general', ico: '✨', ko: '2027 종합운', en: '2027 Overview' },
+  { key: 'love',    ico: '❤️', ko: '연애·인연',   en: 'Love & Fate' },
+  { key: 'money',   ico: '💰', ko: '금전·투자',   en: 'Money & Investing' },
+  { key: 'career',  ico: '💼', ko: '직장·진로',   en: 'Career & Path' }
+];
+
+const POSITIONS = [
+  ['과거 · 뿌리', 'Past · Root'],
+  ['현재 · 흐름', 'Present · Flow'],
+  ['가까운 미래 · 조언', 'Near future · Advice']
+];
+
+const ORIENT = [['정방향', 'Upright'], ['역방향', 'Reversed']];
+
+const MONTH_LINES = [
+  ['새해의 문을 여는 달 — {kw}의 기운으로 한 해 계획을 세우세요.', 'The month that opens the year — set your plans on the energy of {kw}.'],
+  ['관계와 자금의 흐름을 점검하는 달 — {kw}을 의식하세요.', 'Check the flow of relationships and money — stay mindful of {kw}.'],
+  ['움직이기 시작하는 달 — {kw}이 첫 성과를 엽니다.', 'Things begin to move — {kw} opens your first result.'],
+  ['속도를 조절하는 달 — {kw}에 기대어 균형을 잡으세요.', 'A month to adjust pace — lean on {kw} to find balance.'],
+  ['기회가 문을 두드리는 달 — {kw}을 놓치지 마세요.', 'Opportunity knocks — do not miss {kw}.'],
+  ['중간 점검의 달 — {kw}의 관점으로 방향을 확인하세요.', 'A mid-year check — verify your direction through {kw}.'],
+  ['열정이 타오르는 달 — {kw}의 힘으로 밀어붙이세요.', 'Passion rises — push forward with the force of {kw}.'],
+  ['수확의 달 — {kw}이 결실로 돌아옵니다.', 'A harvest month — {kw} returns to you as fruit.'],
+  ['정리의 달 — {kw}의 지혜로 불필요한 것을 덜어내세요.', 'A month to declutter — let {kw} help you set down what is unneeded.'],
+  ['전환의 달 — {kw}의 기운이 새 문을 엽니다.', 'A turning point — the energy of {kw} opens a new door.'],
+  ['관계와 감사의 달 — {kw}을 나누세요.', 'A month of bonds and gratitude — share {kw}.'],
+  ['마무리와 준비의 달 — {kw}이 다음 해를 이끕니다.', 'A month to finish and prepare — {kw} leads you into next year.']
+];
+
+const CARD_BACK_SVG = `<svg viewBox="0 0 100 160" fill="none" stroke="#f3cf7a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="4" y="4" width="92" height="152" rx="8" stroke-opacity=".85"/>
+<rect x="8.5" y="8.5" width="83" height="143" rx="5" stroke-opacity=".45" stroke-dasharray="2 4"/>
+<circle cx="50" cy="80" r="24" stroke-opacity=".9"/>
+<circle cx="50" cy="80" r="18" stroke-opacity=".5" stroke-dasharray="1.5 4"/>
+<circle cx="50" cy="80" r="11" stroke-opacity=".8"/>
+<path d="M50 56v48M26 80h48" stroke-opacity=".3"/>
+<path d="M50 58l4.2 17.8L72 80l-17.8 4.2L50 102l-4.2-17.8L28 80l17.8-4.2z" fill="rgba(255,231,173,.16)" stroke-opacity=".95"/>
+<circle cx="50" cy="80" r="2.6" fill="#ffe7ad" stroke="none"/>
+<path d="M50 26a10 10 0 1 0 0 18a8 8 0 1 1 0-18z" fill="#ffe7ad" stroke="none" opacity=".9"/>
+<path d="M50 124l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z" fill="#ffe7ad" stroke="none" opacity=".9"/>
+<path d="M18 22l1.6 3.4L23 27l-3.4 1.6L18 32l-1.6-3.4L13 27l3.4-1.6zM82 22l1.6 3.4L87 27l-3.4 1.6L82 32l-1.6-3.4L77 27l3.4-1.6zM18 132l1.6 3.4L23 137l-3.4 1.6L18 142l-1.6-3.4L13 137l3.4-1.6zM82 132l1.6 3.4L87 137l-3.4 1.6L82 142l-1.6-3.4L77 137l3.4-1.6z" fill="#ffe7ad" stroke="none" opacity=".8"/>
+<path d="M14 46l2 2M86 46l-2 2M14 114l2-2M86 114l-2-2M14 80h6M80 80h6M50 12v8M50 140v8" stroke-opacity=".5"/>
+</svg>`;
+
+const SIGIL_OPEN = '<svg viewBox="0 0 100 100" fill="none" stroke="#f3cf7a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+const SIGIL_CLOSE = '</svg>';
+
+const CARDS = [
+/* 0 — 바보 */
+{
+  n: 0, roman: '0', ko: '바보', en: 'The Fool',
+  kw: [['시작', 'Beginnings'], ['모험', 'Adventure'], ['순수', 'Innocence']],
+  art: SIGIL_OPEN + '<circle cx="30" cy="28" r="9"/><path d="M30 10v6M30 40v6M12 28h6M42 28h6M17.5 15.5l4 4M38.5 36.5l4 4M42.5 15.5l-4 4M21.5 36.5l-4 4"/><path d="M50 86L64 68L74 76L88 58" stroke-dasharray="3 4"/><path d="M14 84h30l6-8"/><path d="M70 28l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#ffe7ad" stroke="none"/><circle cx="52" cy="52" r="2" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['새로운 출발의 문이 활짝 열려 있어요. 완벽한 준비를 기다리기보다 가벼운 마음으로 첫 발을 내디딜 때 운이 따라옵니다.', 'A door to a new beginning is wide open. Luck follows the light first step taken before everything is “perfect”.'],
+    str: ['두려움 없이 첫걸음을 떼는 순수한 용기', 'The pure courage to take the first step without fear'],
+    wealth: ['작게 시작하는 새 수입원에 기회가 있어요. 큰돈보다 첫 도전이 재물의 씨앗이 됩니다.', 'A small new income stream holds opportunity. The first try, not a big stake, is the seed of your wealth.'],
+    love: ['설레는 첫 만남이나 관계의 새 장이 열려요. 계산 없는 솔직함이 매력으로 보입니다.', 'A fluttering first meeting or a new chapter in love opens. Uncalculated honesty reads as charm.'],
+    career: ['새 직무·새 프로젝트 제안이 들어오기 좋은 시기예요. 경험은 가면서 쌓이면 됩니다.', 'A good time for a new role or project offer. Experience can be built as you go.'],
+    caution: ['준비를 핑계로 미루거나, 즉흥적인 과속은 금물이에요.', 'Do not hide behind “preparing”, and avoid reckless speed.'],
+    advice: ['작은 실험 하나를 이번 주 안에 시작해 보세요.', 'Start one small experiment before this week ends.']
+  },
+  rev: {
+    msg: ['한 발이 떨어지지 않아 망설임이 길어지고 있어요. 시작이 무서운 게 아니라, 준비만 하다 지치는 상태입니다.', 'You hesitate to take the first step and the pause grows long. It is not fear of starting — it is exhaustion from preparing forever.'],
+    str: ['멈칫하는 순간에도 가능성을 놓지 않는 감각', 'The sense that keeps possibility alive even while hesitating'],
+    wealth: ['충동 지출과 준비 없는 투자를 조심하세요. 들어오는 돈보다 새는 돈을 먼저 막아야 해요.', 'Beware of impulse spending and unprepared investing. Stop the leaks before chasing new income.'],
+    love: ['가벼운 만남이 흐지부지되거나, 약속을 미루는 태도에 서운함이 쌓일 수 있어요.', 'A light connection may fizzle, and delayed plans can pile up hurt.'],
+    career: ['이직이나 새 시도에서 기초를 건너뛰면 발목 잡혀요. 첫 단추를 다시 확인하세요.', 'Skipping the basics in a job change will trip you up. Re-check the first button.'],
+    caution: ['책임을 회피하거나 우유부단하게 굴면 기회가 지나갑니다.', 'Avoiding responsibility or dithering lets the chance pass.'],
+    advice: ['가장 작은 단계 하나만 정해, 오늘 끝내세요.', 'Pick the smallest possible step and finish it today.']
+  }
+},
+/* 1 — 마법사 */
+{
+  n: 1, roman: 'I', ko: '마법사', en: 'The Magician',
+  kw: [['창조', 'Manifestation'], ['실행', 'Skill'], ['재능', 'Will']],
+  art: SIGIL_OPEN + '<path d="M50 20c-5-8-16-5-16 2 0 6 11 9 16-2 5 11 16 8 16 2 0-7-11-10-16-2z"/><path d="M50 32v50"/><path d="M43 40h14"/><circle cx="50" cy="30" r="2.2" fill="#ffe7ad" stroke="none"/><circle cx="24" cy="64" r="5"/><path d="M24 61v6M21 64h6"/><circle cx="76" cy="64" r="5"/><path d="M76 61v6M73 64h6"/><path d="M20 86l8-7M24 79v11"/><path d="M72 86l8-7M76 79v11"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['필요한 도구와 재능이 이미 당신 손안에 있어요. 뜻을 정하고 행동으로 옮기면 현실이 따라옵니다.', 'The tools and talents you need are already in your hands. Decide, act, and reality follows.'],
+    str: ['가진 것으로 판을 만드는 뛰어난 실행력', 'Brilliant execution that builds the game from what you already hold'],
+    wealth: ['재능을 수익으로 바꾸는 통로가 열려요. 부업·기술 자산화에 유리한 시기입니다.', 'A channel opens to turn talent into income. Good for side work and monetising skills.'],
+    love: ['표현력과 설득력이 빛나요. 마음을 말로 잘 전하면 관계가 빠르게 가까워집니다.', 'Expression and persuasion shine. Say your feelings well and closeness comes fast.'],
+    career: ['기획·발표·협상에서 능력을 인정받아요. 주도권을 쥐고 밀어붙이세요.', 'You are recognised in planning, presenting and negotiating. Take the lead and push.'],
+    caution: ['말만 앞서거나 요령을 부리면 신뢰를 잃어요.', 'Talk without action or slick tricks will cost you trust.'],
+    advice: ['오늘 바로 첫 행동을 시작하고, 결과는 기록으로 남기세요.', 'Begin the first action today and keep a record of results.']
+  },
+  rev: {
+    msg: ['재능은 있는데 방향이 흩어져 힘이 새고 있어요. 하고 싶은 것을 하나로 좁혀야 합니다.', 'Talent is there, but scattered direction leaks your power. Narrow your wants down to one.'],
+    str: ['흩어진 재능 가운데 진짜를 골라내는 안목', 'The eye that picks the real talent out of scattered gifts'],
+    wealth: ['능력을 과신한 투자, 설명할 수 없는 상품은 피하세요. 수수료와 중복 지출을 점검하세요.', 'Avoid investments that flatter your skill or products you cannot explain. Check fees and duplicate charges.'],
+    love: ['말재주로 덮거나 계산된 모습만 보이면 속마음이 보이지 않아요.', 'Covering with wit or showing only a calculated face hides your true heart.'],
+    career: ['능력은 있으나 집중하지 못해 성과가 묻혀요. 우선순위를 하나로 정하세요.', 'You are able but unfocused, so results stay buried. Set a single priority.'],
+    caution: ['과장·꼼수·자기기만을 경계하세요.', 'Beware of exaggeration, shortcuts and self-deception.'],
+    advice: ['하는 일을 절반으로 줄이고, 남은 하나에 집중하세요.', 'Cut your tasks in half and focus on the one that remains.']
+  }
+},
+/* 2 — 여사제 */
+{
+  n: 2, roman: 'II', ko: '여사제', en: 'The High Priestess',
+  kw: [['직관', 'Intuition'], ['비밀', 'Mystery'], ['내면', 'Stillness']],
+  art: SIGIL_OPEN + '<path d="M20 22v62M80 22v62"/><path d="M20 22h12M68 22h12M20 84h12M68 84h12"/><path d="M50 18a18 18 0 1 1 0 36a14 14 0 1 0 0-36z" fill="#ffe7ad" stroke="none" opacity=".92"/><circle cx="51" cy="36" r="5"/><path d="M38 64h24v16H38z"/><path d="M44 69h12M44 74h8"/><path d="M50 54v10"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['답은 밖이 아니라 당신 안에 있어요. 조용히 흐름을 관찰할 때 숨은 진실이 보입니다.', 'The answer is not outside but within you. Watch quietly and the hidden truth surfaces.'],
+    str: ['말보다 깊게 읽어내는 섬세한 직관', 'Delicate intuition that reads deeper than words'],
+    wealth: ['급하게 움직이기보다 정보를 모으며 기다릴 때 유리해요. 조용한 저축이 힘이 됩니다.', 'Better to gather information and wait than to rush. Quiet saving is your strength.'],
+    love: ['말하지 않아도 통하는 깊은 유대가 흐르는 시기예요. 속도를 늦추면 진심이 보입니다.', 'A deep bond that needs no words flows now. Slow down and sincerity shows.'],
+    career: ['공부·자격·연구처럼 깊이 파고드는 일에서 두각을 보여요.', 'You stand out in deep work like study, certification or research.'],
+    caution: ['의심만 쌓고 확인하지 않으면 오해가 깊어져요.', 'Doubts left unverified deepen into misunderstanding.'],
+    advice: ['중요한 결정은 하루 재우고, 직관의 메모를 남겨 보세요.', 'Let big decisions rest a day and keep notes on your intuition.']
+  },
+  rev: {
+    msg: ['속마음을 너무 감춰 주변과 사이가 벌어지고 있어요. 비밀과 침묵이 고립으로 바뀌지 않게 하세요.', 'Hiding your heart is widening the distance around you. Do not let secrecy turn into isolation.'],
+    str: ['깊이 감춰 둔 감정도 알아채는 예민함', 'Sensitivity that notices even deeply hidden feelings'],
+    wealth: ['정보가 부족한 상태의 결정은 미루세요. 혼자만 아는 지출이 새고 있는지 점검해야 해요.', 'Postpone decisions made without enough information. Check for spending only you know about.'],
+    love: ['표현하지 않은 서운함이 쌓여 오해로 번질 수 있어요. 작은 감정도 말로 꺼내세요.', 'Unspoken hurt piles up into misunderstanding. Put even small feelings into words.'],
+    career: ['정보를 나누지 않으면 협업이 막혀요. 투명하게 공유하는 것이 힘입니다.', 'Withholding information blocks teamwork. Transparent sharing is power.'],
+    caution: ['남의 말을 확대 해석하거나 비밀스러운 태도로 의심을 사지 마세요.', 'Do not over-read others’ words or invite suspicion with secrecy.'],
+    advice: ['신뢰하는 한 사람에게 지금 마음을 꺼내 놓으세요.', 'Open your heart to one person you trust.']
+  }
+},
+/* 3 — 황후 */
+{
+  n: 3, roman: 'III', ko: '황후', en: 'The Empress',
+  kw: [['풍요', 'Abundance'], ['사랑', 'Nurture'], ['결실', 'Creation']],
+  art: SIGIL_OPEN + '<path d="M34 26l4-12 6 8 6-10 6 10 6-8 4 12z"/><circle cx="50" cy="56" r="13"/><path d="M50 69v17M43 77h14"/><path d="M24 58c0-9 6-15 12-16M76 58c0-9-6-15-12-16"/><circle cx="30" cy="22" r="1.8" fill="#ffe7ad" stroke="none"/><circle cx="70" cy="22" r="1.8" fill="#ffe7ad" stroke="none"/><path d="M50 30l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['뿌린 씨앗이 풍성한 열매로 맺히는 결실의 흐름이에요. 주는 만큼 채워지는 한 해입니다.', 'Seeds sown ripen into rich fruit. What you give returns to fill you this year.'],
+    str: ['사람과 상황을 키워내는 따뜻한 포용력', 'Warm embrace that grows people and situations'],
+    wealth: ['수입이 늘고 살림이 안정돼요. 집·가족·생활과 연결된 지출이 좋은 투자가 됩니다.', 'Income grows and the household steadies. Spending on home, family and daily life becomes a good investment.'],
+    love: ['애정이 넘치고 관계가 깊어져요. 결혼·임신·동거 같은 구체적인 결실을 기대할 수 있습니다.', 'Affection overflows and bonds deepen. Expect concrete fruit like marriage, a child or moving in.'],
+    career: ['창작·교육·서비스 분야에서 능력이 꽃피어요. 사람을 살리는 일이 성과로 돌아옵니다.', 'Strengths blossom in creative, teaching and service work. Work that nurtures people returns as results.'],
+    caution: ['과한 배려로 나를 뒷전으로 두지 마세요.', 'Do not put yourself last behind excessive care for others.'],
+    advice: ['지금 가진 것에 감사를 적고, 가장 소중한 사람에게 마음을 표현하세요.', 'Write down thanks for what you have and tell your dearest person how you feel.']
+  },
+  rev: {
+    msg: ['베풀기만 하다 정작 자신이 메마르고 있어요. 돌봄의 방향을 나에게도 돌려야 합니다.', 'Giving to everyone has left you dry. Turn some of that care back toward yourself.'],
+    str: ['지친 마음도 알아채고 돌보는 다정함', 'The tenderness that notices and tends even a weary heart'],
+    wealth: ['과소비나 정서적 소비로 새는 돈이 있어요. 기분 전환용 지출을 살펴보세요.', 'Money leaks through overspending and emotional purchases. Review the mood-boosting buys.'],
+    love: ['과잉 보호나 집착이 상대를 지치게 할 수 있어요. 한 발 물러서는 것도 사랑입니다.', 'Over-protection or possessiveness can tire your partner. Stepping back is also love.'],
+    career: ['일이 과중해 번아웃 위험이 있어요. 혼자 다 하려 하지 말고 나누세요.', 'The load risks burnout. Do not carry it all — share it.'],
+    caution: ['창작의 정체나 게으름을 핑계로 미루지 마세요.', 'Do not hide creative blocks or laziness behind excuses.'],
+    advice: ['나를 위한 시간 한 시간을 이번 주에 확보하세요.', 'Set aside one hour for yourself this week.']
+  }
+},
+/* 4 — 황제 */
+{
+  n: 4, roman: 'IV', ko: '황제', en: 'The Emperor',
+  kw: [['질서', 'Structure'], ['권위', 'Authority'], ['기반', 'Discipline']],
+  art: SIGIL_OPEN + '<circle cx="50" cy="32" r="10"/><path d="M50 14v6M28 32h8M64 32h8M36 17l4 5M64 17l-4 5"/><path d="M30 88V56h40v32"/><path d="M22 60c-4-10 6-16 10-8M78 60c4-10-6-16-10-8"/><path d="M39 88V70h22v18"/><path d="M50 56v-4"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['체계를 세우고 규칙을 만들 때 가장 큰 성과가 나요. 리더십이 빛을 발하는 해입니다.', 'Your best results come when you build systems and rules. A year where leadership shines.'],
+    str: ['원칙을 지키며 판을 정리하는 단단한 리더십', 'Firm leadership that steadies the board by keeping principles'],
+    wealth: ['장기 계획과 자산 배분이 빛나요. 규칙적인 적립·예산 관리가 큰 힘이 됩니다.', 'Long-term plans and asset allocation shine. Regular saving and budgeting are your strength.'],
+    love: ['책임감 있는 태도가 신뢰를 쌓아요. 약속을 지키는 모습이 매력으로 보입니다.', 'A responsible attitude builds trust. Keeping promises looks attractive.'],
+    career: ['관리·조직·승진의 기회가 있어요. 구조를 잡는 역할을 맡게 됩니다.', 'Chances in management, organisation and promotion. You take the role that builds structure.'],
+    caution: ['고집과 통제로 주변을 답답하게 만들지 마세요.', 'Do not smother those around you with stubbornness and control.'],
+    advice: ['올해의 목표를 숫자와 마감일로 쪼개 적으세요.', 'Break this year’s goals into numbers and deadlines.']
+  },
+  rev: {
+    msg: ['규칙만 앞세우면 숨이 막히고, 규칙이 없으면 흔들려요. 유연한 원칙을 다시 세워야 합니다.', 'Rules alone suffocate and no rules leave you swaying. Rebuild principles that can flex.'],
+    str: ['흔들릴 때도 중심을 지키려는 책임감', 'The sense of duty that holds the centre even when things shake'],
+    wealth: ['통제 욕심에 무리하게 자금을 묶지 마세요. 유동성과 안전마진을 남겨 두세요.', 'Do not lock up funds just to feel in control. Keep liquidity and a safety margin.'],
+    love: ['고집과 잔소리가 관계를 지치게 해요. 상대를 내 방식대로만 맞추려 하지 마세요.', 'Stubbornness and nagging wear the bond down. Do not force your partner into your way.'],
+    career: ['권위적 태도나 윗사람과의 마찰에 주의하세요. 소통으로 신뢰를 회복해야 합니다.', 'Watch for authoritarian tone or friction with seniors. Rebuild trust through communication.'],
+    caution: ['권한을 내려놓지 못하는 문제, 의사결정 지연을 경계하세요.', 'Beware of clinging to control and of delayed decisions.'],
+    advice: ['지킬 원칙 3개만 남기고 나머지는 팀에게 맡기세요.', 'Keep three principles and hand the rest to the team.']
+  }
+},
+/* 5 — 교황 */
+{
+  n: 5, roman: 'V', ko: '교황', en: 'The Hierophant',
+  kw: [['전통', 'Tradition'], ['가르침', 'Guidance'], ['신뢰', 'Faith']],
+  art: SIGIL_OPEN + '<path d="M50 14v72M34 28h32M38 42h24M42 56h16"/><path d="M42 14h16"/><circle cx="27" cy="74" r="5"/><circle cx="73" cy="74" r="5"/><path d="M27 79v9M32 84H22M73 79v9M78 84H68"/><circle cx="50" cy="14" r="2.2" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['검증된 길과 스승, 배움을 따를 때 더 빠르게 성장해요. 정통과 신뢰가 무기가 됩니다.', 'You grow faster following proven paths, teachers and study. Orthodoxy and trust become your weapons.'],
+    str: ['배움을 흡수해 사람에게 전하는 힘', 'The power to absorb learning and pass it on to others'],
+    wealth: ['안정된 소득과 저축 습관이 빛나요. 검증된 상품과 원칙이 재물을 지켜 줍니다.', 'Steady income and saving habits shine. Proven products and principles protect your money.'],
+    love: ['관계가 더 깊고 공식적인 단계로 나아가요. 소개·중매 같은 연결도 좋습니다.', 'The bond deepens toward an official stage. Introductions through others work well too.'],
+    career: ['자격·교육·멘토의 도움이 큰 시기예요. 공인된 과정이 경력을 단단하게 합니다.', 'Qualifications, training and mentors help greatly. Certified paths make your career solid.'],
+    caution: ['옛 방식에 갇혀 필요한 변화를 놓치지 마세요.', 'Do not stay locked in old ways and miss needed change.'],
+    advice: ['한 분야의 스승이나 멘토에게 조언을 구하세요.', 'Ask a teacher or mentor in your field for advice.']
+  },
+  rev: {
+    msg: ['남의 기준에 맞추느라 내 목소리를 잃고 있어요. 관습이 맞지 않으면 새 길을 찾아야 합니다.', 'Chasing others’ standards has muted your own voice. If the custom does not fit, find a new path.'],
+    str: ['틀을 의심하며 진짜 신념을 찾는 용기', 'The courage to question the frame and find true conviction'],
+    wealth: ['주변 권유만 믿고 따라 하지 마세요. 조건을 직접 확인해야 손실을 막습니다.', 'Do not follow recommendations blindly. Verify the terms yourself to prevent loss.'],
+    love: ['남의 시선이나 가족의 기준이 관계를 압박할 수 있어요. 둘의 기준을 세우세요.', 'Others’ eyes or family standards may press on the bond. Set your own two-person standard.'],
+    career: ['형식적인 절차에 얽매여 시간을 낭비하지 마세요. 꼭 필요한 것만 지키세요.', 'Do not waste time tangled in formalities. Keep only what truly matters.'],
+    caution: ['편견과 고정관념으로 판단하지 마세요.', 'Do not judge through prejudice and fixed ideas.'],
+    advice: ['그래도 옳다고 믿는 기준 하나를 다시 확인해 보세요.', 'Re-check the one standard you still believe is right.']
+  }
+},
+/* 6 — 연인 */
+{
+  n: 6, roman: 'VI', ko: '연인', en: 'The Lovers',
+  kw: [['선택', 'Choice'], ['사랑', 'Love'], ['조화', 'Union']],
+  art: SIGIL_OPEN + '<circle cx="40" cy="54" r="17"/><circle cx="60" cy="54" r="17"/><path d="M50 86V30M42 40l8-12 8 12"/><circle cx="36" cy="20" r="1.8" fill="#ffe7ad" stroke="none"/><circle cx="64" cy="20" r="1.8" fill="#ffe7ad" stroke="none"/><path d="M50 50l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['마음이 정하는 선택의 시간이에요. 사랑과 가치관에 따라 고르면 좋은 결실이 따라옵니다.', 'A time to choose with your heart. Pick by love and values and good fruit follows.'],
+    str: ['마음과 사람을 진심으로 잇는 힘', 'The power that truly joins hearts and people'],
+    wealth: ['선택은 하나로! 두 갈래 사이에서 망설이면 기회를 놓쳐요. 마음이 가는 쪽을 택하세요.', 'Choose one. Hesitating between two paths loses the chance — take the one your heart leans to.'],
+    love: ['서로를 닮아 가는 깊은 사랑과 유대가 흐르는 시기예요. 소울메이트를 만날 수도 있습니다.', 'Deep love and closeness flow as you grow alike. You may meet a soulmate.'],
+    career: ['둘 중 하나를 고르는 결정에 유리해요. 좋은 파트너와의 협업이 성과를 냅니다.', 'A good time for a clear either-or decision. Partnership with the right person brings results.'],
+    caution: ['이리저리 재다가 결정을 미루지 마세요.', 'Do not weigh options endlessly and delay the decision.'],
+    advice: ['선택의 기준을 가치관 세 가지로 적어 보고 결정하세요.', 'Write three value-based criteria and decide with them.']
+  },
+  rev: {
+    msg: ['마음이 흔들려 선택을 미루고 있어요. 서로 다른 두 마음을 합치려는 노력이 필요합니다.', 'A wavering heart keeps the choice waiting. Effort is needed to reconcile two different desires.'],
+    str: ['흔들리는 마음까지 솔직하게 들여다보는 용기', 'The honesty to look straight at a wavering heart'],
+    wealth: ['여러 갈래에 돈을 나눠 놓으면 어디서도 수익이 나지 않아요. 하나를 고르세요.', 'Money split across too many branches yields nothing anywhere. Pick one.'],
+    love: ['연락이 뜸하거나 생각이 엇갈려 불안이 커질 수 있어요. 솔직한 대화가 열쇠입니다.', 'Sparse contact or clashing views may grow anxiety. Honest talk is the key.'],
+    career: ['팀 내 의견 충돌이나 우유부단한 결정으로 흐름이 끊기지 않게 하세요.', 'Do not let clashing opinions or indecision break the momentum.'],
+    caution: ['유혹에 흔들리거나 약속을 미루지 마세요.', 'Do not sway to temptation or put promises off.'],
+    advice: ['가장 미뤄 둔 선택을 이번 주에 결론 내리세요.', 'Settle your most delayed choice this week.']
+  }
+},
+/* 7 — 전차 */
+{
+  n: 7, roman: 'VII', ko: '전차', en: 'The Chariot',
+  kw: [['승리', 'Victory'], ['추진', 'Drive'], ['돌파', 'Breakthrough']],
+  art: SIGIL_OPEN + '<circle cx="50" cy="56" r="20"/><circle cx="50" cy="56" r="5"/><path d="M50 38v36M32 56h36M37.4 43.4l25.2 25.2M62.6 43.4L37.4 68.6"/><path d="M20 26c14-8 21-2 23 9-11-2-17-3-23-9zM80 26c-14-8-21-2-23 9 11-2 17-3 23-9z"/><path d="M38 86h24"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['한 방향으로 몰아치면 어려움도 뚫고 나갑니다. 목표를 정하고 속도를 붙일 때 승리가 따라옵니다.', 'Charge in one direction and even obstacles give way. Set the goal, build speed, and victory follows.'],
+    str: ['목표를 향해 끝까지 속도를 내는 추진력', 'Drive that keeps accelerating toward the goal to the end'],
+    wealth: ['적극적인 행동으로 재물이 늘어요. 계획한 목표를 향해 과감하게 움직이세요.', 'Bold action grows your wealth. Move decisively toward the goal you planned.'],
+    love: ['주저하지 않는 고백과 적극적인 표현이 통합니다. 멀리서라도 관계가 빨리 가까워져요.', 'A fearless confession and active expression work now. Distance closes quickly.'],
+    career: ['이직·이동·새 프로젝트 도전에 승운이 있어요. 밀어붙이면 성과가 따라옵니다.', 'Luck favours a move, transfer or new project. Push and results follow.'],
+    caution: ['지나친 속도로 주변을 치거나 균형을 잃지 마세요.', 'Do not knock others over or lose balance at top speed.'],
+    advice: ['목표를 한 문장으로 적고, 이번 주 첫 고비를 넘기세요.', 'Write the goal in one line and clear the first hurdle this week.']
+  },
+  rev: {
+    msg: ['의욕은 있지만 방향이 엇박자라 제자리걸음이에요. 잠시 멈춰 방향을 재정비해야 합니다.', 'Will is there but the direction is off, so you spin in place. Pause and realign.'],
+    str: ['쉽게 물러서지 않고 다시 일어서는 끈기', 'Endurance that gets back up without backing down'],
+    wealth: ['조급한 추진이 손실을 키울 수 있어요. 속도보다 안전을 챙기세요.', 'Hasty pushing can widen losses. Choose safety over speed.'],
+    love: ['밀어붙이는 태도가 상대를 지치게 해요. 상대 속도에 맞춰 주세요.', 'Pushing too hard tires your partner. Match their pace.'],
+    career: ['경쟁에 지치거나 계획이 어긋날 수 있어요. 우선순위를 다시 정하세요.', 'Competition drains you or plans slip. Reset your priorities.'],
+    caution: ['조급함과 무리한 추진, 연료 없는 폭주를 경계하세요.', 'Beware of impatience, forced effort and running on empty.'],
+    advice: ['잠깐 멈춰 연료를 채우고, 한 걸음 후퇴해 방향을 다시 잡으세요.', 'Stop to refuel, step back, and set the direction again.']
+  }
+},
+/* 8 — 힘 */
+{
+  n: 8, roman: 'VIII', ko: '힘', en: 'Strength',
+  kw: [['용기', 'Courage'], ['인내', 'Patience'], ['내면의 힘', 'Inner Power']],
+  art: SIGIL_OPEN + '<path d="M50 20c-5-8-16-5-16 2 0 6 11 9 16-2 5 11 16 8 16 2 0-7-11-10-16-2z"/><circle cx="50" cy="62" r="14"/><path d="M64 62h6M36 62h-6M50 76v6M59.9 71.9L66 78M40.1 71.9L34 78M59.9 52.1L66 46M40.1 52.1L34 46"/><path d="M50 55l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['부드러운 힘이 거친 힘을 이깁니다. 인내와 자기 절제로 큰 어려움도 길들일 수 있어요.', 'Gentle power beats brute force. Patience and self-control can tame even great difficulty.'],
+    str: ['차분히 버티며 상황을 길들이는 강인함', 'Quiet strength that endures and tames the situation'],
+    wealth: ['서두르지 않고 지키는 재물이 쌓여요. 꾸준함이 가장 큰 수익률입니다.', 'Money kept without haste accumulates. Consistency is the highest return.'],
+    love: ['신뢰와 이해로 관계를 다잡아요. 인내와 다정함이 상대의 마음을 엽니다.', 'Trust and understanding steady the bond. Patience and gentleness open their heart.'],
+    career: ['어려운 업무를 끈기로 해내며 신뢰를 얻어요. 리더의 자질이 드러납니다.', 'You earn trust by finishing hard tasks with persistence. Leadership qualities show.'],
+    caution: ['스스로에게 너무 가혹하게 굴지 마세요.', 'Do not be too harsh on yourself.'],
+    advice: ['화가 나는 순간에 세 번 숨 쉬고 말하세요.', 'When anger rises, breathe three times before speaking.']
+  },
+  rev: {
+    msg: ['자신감이 흔들려 작은 일에도 지치고 있어요. 스스로를 몰아세우지 말고 회복의 시간이 필요합니다.', 'Confidence wavers and small things exhaust you. Stop pushing yourself and make room to recover.'],
+    str: ['약한 순간도 인정하며 다시 일어서는 회복력', 'Resilience that admits the weak moment and rises again'],
+    wealth: ['불안해서 급한 결정을 내리지 마세요. 충동 소비와 무리한 베팅을 멈추세요.', 'Do not make rushed decisions out of fear. Stop impulse spending and reckless bets.'],
+    love: ['자존심이나 서운함을 참다 폭발할 수 있어요. 작게 표현해 풀어야 합니다.', 'Swallowed pride or hurt may erupt. Express it in small doses.'],
+    career: ['의욕이 떨어지고 자책이 커질 수 있어요. 작은 성공을 쌓아 자신감을 회복하세요.', 'Motivation dips and self-blame grows. Stack small wins to restore confidence.'],
+    caution: ['감정 조절 실패와 자기 의심을 경계하세요.', 'Beware of emotional outbursts and self-doubt.'],
+    advice: ['오늘 해낸 작은 일 세 가지를 적어 스스로를 다독이세요.', 'Write three small things you did today and give yourself credit.']
+  }
+},
+/* 9 — 은둔자 */
+{
+  n: 9, roman: 'IX', ko: '은둔자', en: 'The Hermit',
+  kw: [['성찰', 'Introspection'], ['지혜', 'Wisdom'], ['탐구', 'Solitude']],
+  art: SIGIL_OPEN + '<path d="M50 30l12 7v14l-12 7-12-7V37z"/><path d="M50 38l2.5 5 5 2.5-5 2.5L50 53l-2.5-5-5-2.5 5-2.5z" fill="#ffe7ad" stroke="none"/><path d="M50 30v-8M43 22h14"/><path d="M74 88l-10-30-12 24"/><path d="M26 88l14-44"/><path d="M14 88h72"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['잠시 멈춰 안을 들여다볼 때 진짜 답이 보여요. 고요함 속에 지혜가 빛납니다.', 'Pause and look within — there the real answer shows. Wisdom glows in quiet.'],
+    str: ['혼자만의 고요 속에서 답을 찾는 깊은 지혜', 'Deep wisdom that finds answers in quiet solitude'],
+    wealth: ['지출을 점검하고 조용히 모을 때 이득이에요. 큰 지출은 잠시 보류하세요.', 'Gain comes from reviewing spending and saving quietly. Hold big purchases for now.'],
+    love: ['거리를 두고 상대를 더 깊이 이해하는 시간이에요. 혼자만의 시간도 필요합니다.', 'A time to step back and understand your partner more deeply. Solo time matters too.'],
+    career: ['전문성·연구·재교육으로 실력을 다지는 시기예요. 깊이가 경력으로 이어집니다.', 'Build skill through expertise, research and retraining. Depth becomes your career.'],
+    caution: ['너무 오래 혼자 있으면 기회가 멀어져요.', 'Stay alone too long and opportunity drifts away.'],
+    advice: ['하루 20분 혼자 조용히 생각하는 시간을 정하세요.', 'Set aside 20 quiet minutes alone each day.']
+  },
+  rev: {
+    msg: ['고립이 길어져 사람과 일에서 멀어지고 있어요. 혼자만의 시간이 도피가 되지 않게 하세요.', 'Isolation has grown long and pulled you from people and work. Do not let solitude become escape.'],
+    str: ['혼자 있는 시간을 의미 있게 바꾸는 성찰', 'Reflection that turns time alone into something meaningful'],
+    wealth: ['혼자 판단하다 투자에 실수가 생길 수 있어요. 전문가나 가족과 상의하세요.', 'Deciding alone may cause investment mistakes. Talk it over with an expert or family.'],
+    love: ['무뚝뚝하거나 닫힌 태도가 상대를 지치게 해요. 조금만 마음을 여세요.', 'A closed, blunt manner tires your partner. Open up just a little.'],
+    career: ['협업을 피하고 몰두하다 고립될 수 있어요. 팀과 소통하세요.', 'Avoiding teamwork to brood can isolate you. Keep talking with the team.'],
+    caution: ['편견과 고독을 스스로 키우지 마세요.', 'Do not grow your own prejudice and loneliness.'],
+    advice: ['신뢰하는 사람에게 먼저 연락해 보세요.', 'Reach out first to someone you trust.']
+  }
+},
+/* 10 — 운명의 수레바퀴 */
+{
+  n: 10, roman: 'X', ko: '운명의 수레바퀴', en: 'Wheel of Fortune',
+  kw: [['전환', 'Destiny'], ['기회', 'Turning Point'], ['운', 'Luck']],
+  art: SIGIL_OPEN + '<circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="20" stroke-dasharray="2 5"/><circle cx="50" cy="50" r="6"/><path d="M50 22v56M22 50h56M30.2 30.2l39.6 39.6M69.8 30.2L30.2 69.8"/><circle cx="50" cy="50" r="2.6" fill="#ffe7ad" stroke="none"/><circle cx="50" cy="14" r="2" fill="#ffe7ad" stroke="none"/><circle cx="50" cy="86" r="2" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['운명의 수레바퀴가 당신 편으로 돌아가고 있어요. 흐름이 바뀌는 지금, 기회를 잡으세요.', 'The wheel turns in your favour. The current is shifting — seize the moment.'],
+    str: ['돌아오는 흐름을 읽고 올라타는 순발력', 'Quick instinct to read the turning tide and ride it'],
+    wealth: ['뜻밖의 수입이나 자산이 불어나는 기회가 와요. 흐름이 좋을 때 실속을 챙기세요.', 'An unexpected income or a chance to grow assets arrives. Take the real gain while the tide is high.'],
+    love: ['인연이 크게 전환되는 시기예요. 예상 못 한 곳에서 운명적인 만남이 이어질 수 있습니다.', 'A major turn in fate. A destined meeting may come from an unexpected place.'],
+    career: ['전환점과 기회가 찾아와요. 새로운 제안을 열린 마음으로 받아들이세요.', 'A turning point and chance arrive. Accept the new proposal with an open mind.'],
+    caution: ['좋을 때일수록 기고만장하지 마세요.', 'Do not grow arrogant when things go well.'],
+    advice: ['변화의 신호를 놓치지 말고, 지금 잡을 수 있는 기회 하나를 잡으세요.', 'Do not miss the signal of change — grab the one chance you can take now.']
+  },
+  rev: {
+    msg: ['흐름이 잠시 내리막을 지나고 있어요. 억지로 돌리려 하기보다 때를 기다려야 합니다.', 'The tide dips for a while. Rather than forcing the wheel, wait for the turn.'],
+    str: ['흔들리는 흐름 속에서도 중심을 지키는 힘', 'The strength to hold your centre in a shifting tide'],
+    wealth: ['뜻밖의 지출과 손실이 겹칠 수 있어요. 무리한 확장은 미루고 현금을 지키세요.', 'Unexpected costs and losses may stack. Delay expansion and hold cash.'],
+    love: ['관계의 타이밍이 엇갈리거나 오래된 문제가 반복될 수 있어요.', 'Timing may misalign or an old issue may repeat.'],
+    career: ['뜻대로 흘러가지 않는 일이 생겨요. 기회를 놓쳤다 좌절하지 말고 실력을 쌓으며 기다리세요.', 'Things may not go your way. Do not despair over a missed chance — build skill and wait.'],
+    caution: ['운이 나쁜 탓으로 돌리지 말고, 같은 실수를 반복하지 마세요.', 'Do not blame bad luck, and do not repeat the same mistake.'],
+    advice: ['변화를 거부하지 말고, 내가 바꿀 수 있는 것 하나부터 고치세요.', 'Do not refuse change — fix the one thing you can change first.']
+  }
+},
+/* 11 — 정의 */
+{
+  n: 11, roman: 'XI', ko: '정의', en: 'Justice',
+  kw: [['균형', 'Balance'], ['공정', 'Fairness'], ['결과', 'Karma']],
+  art: SIGIL_OPEN + '<path d="M50 16v68M40 84h20"/><path d="M22 30h56"/><path d="M22 30l-8 18h16zM78 30l-8 18h16z"/><path d="M14 48a8 8 0 0 0 16 0M70 48a8 8 0 0 0 16 0"/><path d="M50 14l4 6-4 6-4-6z" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['공정과 원칙이 당신 편이 되어 결과로 돌아와요. 정직하게 행동할수록 이득이 커집니다.', 'Fairness and principle side with you and return as results. The more honest your action, the bigger the gain.'],
+    str: ['옳고 그름을 가려내는 냉정한 균형 감각', 'A cool sense of balance that tells right from wrong'],
+    wealth: ['계약·세금·정산처럼 따질 것은 확실히 해 두세요. 공정한 거래가 재물을 지켜 줍니다.', 'Settle contracts, taxes and accounts clearly. Fair dealing protects your money.'],
+    love: ['서로 공평한 관계가 안정돼요. 솔직한 대화와 약속이 신뢰를 키웁니다.', 'A fair give-and-take steadies the bond. Honest talk and promises build trust.'],
+    career: ['평가·승진·계약에서 공정한 결과가 나와요. 실력을 정당하게 인정받습니다.', 'Fair outcomes in reviews, promotions and contracts. Your skill is rightly recognised.'],
+    caution: ['남을 판단하기 전에 스스로를 먼저 돌아보세요.', 'Look at yourself before judging others.'],
+    advice: ['미뤄 둔 계약서, 정산, 확인해야 할 문서를 정리하세요.', 'Tidy up the contracts, accounts and documents you have put off.']
+  },
+  rev: {
+    msg: ['형평이 기울거나 부당한 상황에 마음이 상할 수 있어요. 감정이 아닌 사실과 원칙으로 대응하세요.', 'Unfairness may wound you. Respond with facts and principle, not emotion.'],
+    str: ['불공정함 앞에서도 사실을 구분하는 침착함', 'Composure that separates fact from feeling even in unfairness'],
+    wealth: ['계약서의 작은 조항, 숨은 수수료를 놓치지 마세요. 분쟁이 생기면 증거를 남기세요.', 'Do not miss small clauses or hidden fees. Keep evidence if a dispute arises.'],
+    love: ['일방적인 관계나 서운함이 불만으로 쌓일 수 있어요. 요구할 것은 정중히 밝히세요.', 'One-sided giving may pile into resentment. State what you need politely.'],
+    career: ['성과를 인정받지 못하거나 보상이 불균형할 수 있어요. 근거를 남기고 당당하게 요청하세요.', 'Your work may go unrecognised or pay uneven. Keep records and ask confidently.'],
+    caution: ['편견·감정적 판단·무책임한 태도를 경계하세요.', 'Beware of bias, emotional judgement and irresponsibility.'],
+    advice: ['서류와 약속을 다시 확인하고, 감정과 사실을 갈라서 말하세요.', 'Re-check papers and promises, and speak facts apart from feelings.']
+  }
+},
+/* 12 — 매달린 사람 */
+{
+  n: 12, roman: 'XII', ko: '매달린 사람', en: 'The Hanged Man',
+  kw: [['전환', 'New Perspective'], ['멈춤', 'Pause'], ['헌신', 'Surrender']],
+  art: SIGIL_OPEN + '<path d="M26 16h48"/><path d="M50 16v24"/><path d="M40 40h20l-10 16z"/><path d="M50 56v12"/><path d="M42 68l8 8 8-8"/><circle cx="50" cy="80" r="7"/><path d="M33 26c-3 3-3 8 0 11M67 26c3 3 3 8 0 11"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['잠시 멈추고 다른 각도에서 보면 답이 보여요. 내려놓는 순간 오히려 길이 열립니다.', 'Pause and look from another angle and the answer appears. Letting go is what opens the way.'],
+    str: ['다른 시각으로 세상을 뒤집어 보는 유연함', 'Flexibility to turn the world upside down and see it anew'],
+    wealth: ['당장의 이익보다 먼 미래를 위해 참는 시기예요. 불필요한 지출을 내려놓으세요.', 'A time to wait for the long game over quick gain. Let go of unneeded spending.'],
+    love: ['상대 입장에서 생각할 때 관계가 풀려요. 기다림이 깊은 신뢰로 돌아옵니다.', 'Thinking from your partner’s side untangles things. Waiting returns as deep trust.'],
+    career: ['역할이 바뀌거나 잠시 멈추게 될 수 있지만, 이 경험이 큰 전환점이 됩니다.', 'A role may shift or pause, but this experience becomes a major turning point.'],
+    caution: ['참는 것과 무기력하게 있는 것을 혼동하지 마세요.', 'Do not confuse patience with helplessness.'],
+    advice: ['지금의 문제를 반대편에서 다시 읽어 보고, 내려놓을 것을 정하세요.', 'Re-read the problem from the other side and decide what to let go.']
+  },
+  rev: {
+    msg: ['그만 내려놓아야 할 것을 붙들고 버티고 있어요. 멈춰야 할 때는 멈추는 용기도 필요합니다.', 'You keep holding on to what needs to be released. When it is time to stop, stopping takes courage too.'],
+    str: ['버티는 중에도 더 나은 길을 고민하는 끈기', 'Persistence that still looks for a better road while holding on'],
+    wealth: ['미련 때문에 자금이 묶일 수 있어요. 손절과 정리를 결정하세요.', 'Lingering attachment can tie up your funds. Decide to cut and clear.'],
+    love: ['일방적인 희생이나 참기만 하는 관계는 지칩니다. 표현과 균형이 필요해요.', 'One-sided sacrifice or endless endurance drains you. Expression and balance are needed.'],
+    career: ['떠나야 할 자리에 미련이 남아 있어요. 다음 스텝을 준비하세요.', 'You linger where it is time to leave. Prepare the next step.'],
+    caution: ['우유부단과 자기 희생을 미덕으로 착각하지 마세요.', 'Do not mistake indecision and self-sacrifice for virtue.'],
+    advice: ['더 이상 미룰 수 없는 결단 하나를 이번 주에 내리세요.', 'Make the one decision you can no longer delay this week.']
+  }
+},
+/* 13 — 죽음 */
+{
+  n: 13, roman: 'XIII', ko: '죽음', en: 'Death',
+  kw: [['끝맺음', 'Endings'], ['재생', 'Rebirth'], ['변혁', 'Transformation']],
+  art: SIGIL_OPEN + '<path d="M70 14C46 16 30 32 28 52c10-10 26-14 42-10"/><path d="M70 14L34 86"/><circle cx="34" cy="28" r="7"/><circle cx="34" cy="28" r="2.4" fill="#ffe7ad" stroke="none"/><path d="M27 37c-5 4-5 10 0 14M41 37c5 4 5 10 0 14"/><path d="M12 88h76"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['하나가 끝나야 새것이 시작돼요. 오래된 습관과 관계를 정리하면 재생의 문이 열립니다.', 'One thing must end for the new to begin. Clear old habits and ties and the door of rebirth opens.'],
+    str: ['끝을 깔끔히 정리하고 새로 태어나는 결단력', 'Resolve that closes cleanly and is born again'],
+    wealth: ['낡은 지출 구조와 부실 자산을 정리할 때예요. 손절이 새 재물의 시작입니다.', 'Time to clear old spending structures and weak assets. Cutting losses starts new wealth.'],
+    love: ['관계가 한 단계 변하거나 오래된 인연이 정리돼요. 새로운 사랑을 맞을 자리를 비우세요.', 'A bond transforms or an old tie ends. Empty the space for new love.'],
+    career: ['직업의 전환기예요. 끝내야 할 일을 정리하고 새로운 길을 준비하세요.', 'A career transition. Close what must end and prepare a new road.'],
+    caution: ['변화를 두려워해 매달리지 마세요.', 'Do not cling on out of fear of change.'],
+    advice: ['더 이상 필요 없는 것 한 가지를 오늘 정리하세요.', 'Clear one thing you no longer need today.']
+  },
+  rev: {
+    msg: ['끝났어야 할 일이 계속 끌고 가며 당신을 붙잡고 있어요. 미련을 놓아야 숨이 쉬어집니다.', 'What should have ended keeps dragging on and holding you. Let go of the attachment and you can breathe.'],
+    str: ['끝난 것을 인정하고 다시 일어서는 담대함', 'Boldness to accept an ending and stand up again'],
+    wealth: ['잘못된 투자나 빚을 미루지 마세요. 정리하지 않으면 더 커집니다.', 'Do not postpone bad investments or debt. Unsettled, they only grow.'],
+    love: ['헤어져야 할 관계에 미련을 두거나, 지난 상처에 머물러 있어요.', 'You linger on a bond that should end, or stay in an old wound.'],
+    career: ['이미 끝난 프로젝트나 역할에 집착하지 마세요. 다음 장을 펼쳐야 합니다.', 'Do not cling to a finished project or role. Open the next chapter.'],
+    caution: ['변화 거부와 미련이 흐름을 막고 있어요.', 'Resisting change and clinging to the past block your flow.'],
+    advice: ['끝낼 일을 적어 보고, 하나씩 마무리하세요.', 'List what needs to end and close them one by one.']
+  }
+},
+/* 14 — 절제 */
+{
+  n: 14, roman: 'XIV', ko: '절제', en: 'Temperance',
+  kw: [['조화', 'Balance'], ['절제', 'Moderation'], ['치유', 'Healing']],
+  art: SIGIL_OPEN + '<path d="M50 16l-18 30h36z"/><path d="M50 84l18-30H32z"/><circle cx="50" cy="50" r="4" fill="#ffe7ad" stroke="none"/><path d="M50 16v-6M50 84v6M14 50h8M78 50h8"/><path d="M24 26c4-5 8-5 12 0M64 74c4-5 8-5 12 0"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['서두르지 않고 알맞게 섞을 때 모든 것이 조화로워져요. 균형 잡힌 하루가 승리를 만듭니다.', 'Blend things in the right measure without rushing and all falls into harmony. A balanced day builds the win.'],
+    str: ['극단 없이 알맞게 조율하는 절제의 지혜', 'The wisdom of moderation that tunes things without extremes'],
+    wealth: ['수입과 지출의 균형이 재물을 키워요. 분산 투자와 꾸준한 저축이 답입니다.', 'Balance of income and spending grows wealth. Diversify and save steadily.'],
+    love: ['서로 다른 점을 이해하며 관계가 치유돼요. 편안한 조화가 오래갑니다.', 'Understanding differences heals the bond. Easy harmony lasts.'],
+    career: ['여러 일을 조율하는 역할에서 빛나요. 꾸준한 루틴이 성과를 만듭니다.', 'You shine in roles that coordinate many things. Steady routines produce results.'],
+    caution: ['미루거나 어정쩡하게 굴지 말고 알맞은 때를 지키세요.', 'Do not stall or stay vague — keep to the right timing.'],
+    advice: ['오늘의 생활 리듬을 일정하게 맞추고, 늘어난 것 하나를 덜어 내세요.', 'Steady today’s rhythm and take away one thing that has grown too big.']
+  },
+  rev: {
+    msg: ['생활의 균형이 무너져 한쪽으로 쏠려 있어요. 과한 것은 줄이고 부족한 것은 채워야 합니다.', 'Balance has tipped to one side. Trim the excess and fill what is lacking.'],
+    str: ['흐트러진 균형을 알아채는 섬세한 감각', 'Fine sensitivity that notices when balance is off'],
+    wealth: ['과소비와 과욕이 겹칠 수 있어요. 지출 항목을 다시 점검하세요.', 'Overspending and greed may collide. Review your spending lines again.'],
+    love: ['감정의 기복이나 과한 기대가 관계를 피곤하게 해요. 한 걸음씩 맞춰 가세요.', 'Mood swings or too-high expectations tire the bond. Match pace one step at a time.'],
+    career: ['일과 휴식의 경계가 무너져 집중이 흐려질 수 있어요. 균형을 회복하세요.', 'The line between work and rest blurs, clouding focus. Restore balance.'],
+    caution: ['극단으로 치닫는 선택과 충동을 경계하세요.', 'Beware of extreme choices and impulses.'],
+    advice: ['하나만 줄이고, 하나만 더하세요. 작은 균형부터 회복하세요.', 'Take one away and add one. Restore a small balance first.']
+  }
+},
+/* 15 — 악마 */
+{
+  n: 15, roman: 'XV', ko: '악마', en: 'The Devil',
+  kw: [['집착', 'Attachment'], ['유혹', 'Temptation'], ['속박', 'Shadow']],
+  art: SIGIL_OPEN + '<circle cx="50" cy="52" r="29" stroke-dasharray="2 5"/><path d="M50 76L35.9 32.6L72.8 59.4L27.2 59.4L64.1 32.6Z"/><path d="M30 22c-4-8 4-12 8-4M70 22c4-8-4-12-8-4"/><circle cx="20" cy="86" r="4.5"/><circle cx="32" cy="89" r="4.5"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['집착과 유혹의 사슬이 보이고 있어요. 그 사슬이 스스로 건 것임을 알면 풀 수 있습니다.', 'The chains of attachment and temptation are showing. Know that you fastened them yourself — then you can undo them.'],
+    str: ['유혹을 알아보고 끊어 낼 단단한 의지', 'Firm will that recognises temptation and cuts it off'],
+    wealth: ['충동 구매·과소비·고위험 투자 유혹에 주의하세요. 쇼핑과 대출을 멈춰야 합니다.', 'Watch for impulse buying, overspending and high-risk investments. Stop the shopping and borrowing.'],
+    love: ['집착과 질투가 사랑을 옥죄지 않게 하세요. 의존 대신 신뢰를 택하세요.', 'Do not let possessiveness and jealousy strangle love. Choose trust over dependency.'],
+    career: ['돈이나 조건에 끌려 가고 싶은 유혹이 있어요. 장기적으로 나를 해칠 약속은 거절하세요.', 'A tempting offer may pull you by money or terms. Refuse any promise that hurts you in the long run.'],
+    caution: ['숏컷·중독·집착에 빠지지 않도록 경계하세요.', 'Beware of shortcuts, addiction and obsession.'],
+    advice: ['나를 옥죄는 습관 하나를 목록에 올리고, 오늘 끊어 보세요.', 'Put one habit that binds you on a list and break it today.']
+  },
+  rev: {
+    msg: ['사슬을 끊고 빠져나오려는 힘이 자라고 있어요. 유혹에서 벗어나 자유를 되찾는 시기입니다.', 'The power to break the chain is growing. A time to slip free of temptation and reclaim your freedom.'],
+    str: ['스스로 사슬을 끊어 내는 해방의 용기', 'The courage of liberation that breaks your own chains'],
+    wealth: ['빚과 충동 소비를 정리할 기회예요. 새는 돈을 막으면 재물이 돌아옵니다.', 'A chance to clear debt and impulse spending. Stop the leak and wealth returns.'],
+    love: ['집착하는 관계에서 벗어나 주도권을 되찾아요. 건강한 사랑을 선택합니다.', 'Step out of a clinging bond and take back your ground. Choose a healthy love.'],
+    career: ['나를 힘들게 하던 조건이나 관계에서 벗어나요. 자존감을 회복하세요.', 'You break free from a difficult condition or relationship. Rebuild your self-respect.'],
+    caution: ['완전히 끊지 못하면 같은 유혹이 다시 찾아옵니다.', 'If not cut fully, the same temptation returns.'],
+    advice: ['끊어야 할 것과 연결된 환경을 먼저 정리하세요.', 'First change the environment tied to what you must quit.']
+  }
+},
+/* 16 — 탑 */
+{
+  n: 16, roman: 'XVI', ko: '탑', en: 'The Tower',
+  kw: [['급변', 'Upheaval'], ['각성', 'Awakening'], ['정화', 'Release']],
+  art: SIGIL_OPEN + '<path d="M36 86V40h28v46"/><path d="M32 40h36l-6-10H38z"/><path d="M46 86V68h8v18"/><path d="M50 18l6 12-5 2 7 14"/><path d="M26 26l6 6M74 26l-6 6M50 8v6"/><path d="M64 20l9-4M36 20l-9-4"/><path d="M14 88h72"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['예고 없이 무너진 것처럼 보여도, 오래된 거짓이 허물어지는 정화의 시간이에요. 그 위에 진짜를 세우세요.', 'Even if it seems to collapse without warning, this is the cleansing of an old falsehood. Build the real thing on top.'],
+    str: ['무너진 자리에서 곧바로 다시 세우는 재건력', 'Rebuilding power that rises right where things fell'],
+    wealth: ['뜻밖의 지출이나 변화가 생길 수 있어요. 비상금과 보험을 미리 점검하세요.', 'Unexpected costs or changes may come. Check your emergency fund and insurance now.'],
+    love: ['갈등이 드러나며 관계가 시험대에 올라요. 정직하게 말하면 오히려 단단해집니다.', 'Conflict surfaces and the bond is tested. Honest words make it stronger instead.'],
+    career: ['조직이나 계획의 변화가 갑작스러워요. 유연하게 대응하면 기회가 됩니다.', 'Sudden change in organisation or plans. Respond with flexibility and it becomes opportunity.'],
+    caution: ['충격에 감정적으로 반응해 큰 결정을 내리지 마세요.', 'Do not make big decisions in an emotional reaction to shock.'],
+    advice: ['무너진 부분을 다시 세우기 전에, 무엇이 진짜 필요한지 먼저 확인하세요.', 'Before rebuilding, check what is truly needed.']
+  },
+  rev: {
+    msg: ['위기를 피하려고 버티고 있어요. 하지만 이미 금이 간 곳을 덮으면 더 크게 무너집니다.', 'You hold on to avoid the crisis, but covering a cracked wall makes the fall bigger.'],
+    str: ['위험을 미리 감지하고 피해를 줄이는 감각', 'A sense that detects danger early and limits the damage'],
+    wealth: ['손실을 키우기 전에 정리하세요. 위험한 투자와 보증을 거두세요.', 'Clean up before losses grow. Withdraw from risky bets and guarantees.'],
+    love: ['쌓인 감정을 방치하면 언젠가 크게 터져요. 지금 작게 풀어 보세요.', 'Left alone, piled-up feelings burst later. Let them out in small doses now.'],
+    career: ['변화를 두려워해 문제를 덮으면 더 커집니다. 선제적으로 대응하세요.', 'Covering trouble out of fear only enlarges it. Act preemptively.'],
+    caution: ['공포와 회피가 더 큰 위기를 부릅니다.', 'Fear and avoidance invite a bigger crisis.'],
+    advice: ['작은 균열부터 점검하고, 꼭 필요한 변화를 먼저 시작하세요.', 'Start with the small cracks and begin the change that is truly needed.']
+  }
+},
+/* 17 — 별 */
+{
+  n: 17, roman: 'XVII', ko: '별', en: 'The Star',
+  kw: [['희망', 'Hope'], ['치유', 'Renewal'], ['영감', 'Inspiration']],
+  art: SIGIL_OPEN + '<path d="M50 28L53.4 41.7L65.6 34.4L58.3 46.6L72 50L58.3 53.4L65.6 65.6L53.4 58.3L50 72L46.6 58.3L34.4 65.6L41.7 53.4L28 50L41.7 46.6L34.4 34.4L46.6 41.7Z" fill="rgba(255,231,173,.2)"/><path d="M22 20l1.6 3.4L27 25l-3.4 1.6L22 30l-1.6-3.4L17 25l3.4-1.6zM78 22l1.6 3.4L83 27l-3.4 1.6L78 32l-1.6-3.4L73 27l3.4-1.6zM22 76l1.6 3.4L27 81l-3.4 1.6L22 86l-1.6-3.4L17 81l3.4-1.6zM78 74l1.6 3.4L83 79l-3.4 1.6L78 84l-1.6-3.4L73 79l3.4-1.6z" fill="#ffe7ad" stroke="none"/><path d="M50 14v6M50 80v6"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['어둠이 지나고 희망의 별이 떠올라요. 상처가 아물고 다시 빛날 준비가 됩니다.', 'Darkness passes and the star of hope rises. Wounds heal and you are ready to shine again.'],
+    str: ['어려운 순간에도 희망을 잃지 않는 빛나는 마음', 'A luminous heart that keeps hope even in hard moments'],
+    wealth: ['꾸준히 쌓아 온 것들이 서서히 빛을 봐요. 장기적인 목표를 지속하세요.', 'What you built steadily begins to show. Keep to the long-term goal.'],
+    love: ['순수하고 이상적인 사랑이 흐르는 시기예요. 진심이 통하는 인연이 다가옵니다.', 'Pure, ideal love flows. A sincere match draws near.'],
+    career: ['재능과 가능성이 인정받아요. 오래 꿈꿔 온 일을 시작하기 좋습니다.', 'Talent and potential are recognised. A good time to start the work you long dreamed of.'],
+    caution: ['이상만 좇아 현실 점검을 소홀히 하지 마세요.', 'Do not chase ideals while neglecting practical checks.'],
+    advice: ['가장 바라는 일을 적고, 오늘 할 작은 준비 하나를 정하세요.', 'Write your dearest wish and pick one small preparation for today.']
+  },
+  rev: {
+    msg: ['희망이 흐려지고 지쳐 보여요. 별은 여전히 있지만 구름이 잠시 가린 것뿐입니다.', 'Hope dims and you look worn. The star is still there — a cloud only hides it for a while.'],
+    str: ['지친 마음도 포기하지 않고 빛을 찾는 힘', 'The strength to seek light even from a tired heart'],
+    wealth: ['장기 목표를 포기하거나 조급한 투자로 흔들리지 마세요.', 'Do not give up long-term goals or shake into hasty investments.'],
+    love: ['이상과 현실의 차이에 실망할 수 있어요. 있는 그대로를 바라보세요.', 'The gap between ideal and real may disappoint. See things as they are.'],
+    career: ['자신감이 떨어져 꿈을 접으려 해요. 작은 성과로 다시 시작하세요.', 'Confidence dips and you think of giving up the dream. Restart with a small win.'],
+    caution: ['절망감과 자기 의심을 키우지 마세요.', 'Do not feed despair or self-doubt.'],
+    advice: ['예전에 나를 빛나게 했던 일 하나를 다시 시작하세요.', 'Restart one thing that once made you shine.']
+  }
+},
+/* 18 — 달 */
+{
+  n: 18, roman: 'XVIII', ko: '달', en: 'The Moon',
+  kw: [['불안', 'Illusion'], ['환상', 'Fear'], ['잠재의식', 'Subconscious']],
+  art: SIGIL_OPEN + '<path d="M60 16a24 24 0 1 0 0 44a19 19 0 1 1 0-44z" fill="#ffe7ad" stroke="none" opacity=".92"/><path d="M50 34l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#2a1c64" stroke="none"/><path d="M26 86V64l6-8 6 8v22M62 86V64l6-8 6 8v22"/><path d="M44 52v6M38 46v5M50 46v5"/><path d="M18 88h64"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['안갯속에서 흐릿하게 보여도, 직관의 소리에 귀 기울이세요. 불안은 지나가고 진실이 드러납니다.', 'Even through the fog, listen to your intuition. Anxiety passes and the truth shows itself.'],
+    str: ['흐릿한 상황에서도 직관으로 길을 찾는 감각', 'An instinct that finds the way through fog by intuition'],
+    wealth: ['정보가 불투명한 투자·도박성 거래는 피하세요. 서두르지 말고 확인하세요.', 'Avoid opaque investments and gambles. Do not rush — verify.'],
+    love: ['상대의 속마음이 흐릿하게 느껴질 수 있어요. 추측 대신 대화로 확인하세요.', 'Your partner’s heart may feel unclear. Ask through conversation instead of guessing.'],
+    career: ['상황이 불확실하니 큰 결정은 미루고, 준비하며 때를 기다리세요.', 'Things are uncertain — hold big decisions, prepare and wait.'],
+    caution: ['불안에 속아 오해하지 않도록 경계하세요.', 'Do not let anxiety trick you into misunderstanding.'],
+    advice: ['지금 느끼는 감정을 메모로 적고, 확인된 사실과 구분하세요.', 'Note what you feel and separate it from confirmed facts.']
+  },
+  rev: {
+    msg: ['안개가 걷히며 숨겨졌던 진실이 드러나요. 혼란에서 벗어나 명확해지는 시기입니다.', 'The fog lifts and the hidden truth surfaces. A time to leave confusion for clarity.'],
+    str: ['혼란을 뚫고 진실을 마주하는 침착함', 'Calm that looks straight at truth through confusion'],
+    wealth: ['숨겨진 지출이나 조건이 드러나요. 이를 계기로 재정을 정리하세요.', 'Hidden costs or terms come to light. Use it to tidy your finances.'],
+    love: ['오해가 풀리고 상대의 진심이 보여요. 진실을 받아들이는 용기가 필요합니다.', 'Misunderstandings clear and you see their true heart. It takes courage to accept it.'],
+    career: ['불확실하던 상황이 정리돼요. 이제 실질적인 결정을 내리세요.', 'The uncertain situation resolves. Now make the practical decision.'],
+    caution: ['드러난 진실을 회피하거나 외면하지 마세요.', 'Do not avoid or look away from the truth revealed.'],
+    advice: ['확인된 사실을 바탕으로 다음 단계를 정하세요.', 'Set the next step on confirmed facts.']
+  }
+},
+/* 19 — 태양 */
+{
+  n: 19, roman: 'XIX', ko: '태양', en: 'The Sun',
+  kw: [['성공', 'Success'], ['기쁨', 'Joy'], ['활력', 'Vitality']],
+  art: SIGIL_OPEN + '<circle cx="50" cy="50" r="17"/><path d="M50 20v8M50 72v8M20 50h8M72 50h8M28.8 28.8l5.6 5.6M65.6 65.6l5.6 5.6M71.2 28.8l-5.6 5.6M34.4 65.6l-5.6 5.6M50 10v4M50 86v4M10 50h4M86 50h4"/><path d="M50 38l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['가장 밝은 빛이 당신을 비추고 있어요. 자신감과 활력으로 나아가면 모든 일이 술술 풀립니다.', 'The brightest light shines on you. Move with confidence and vitality and things flow.'],
+    str: ['어디서든 빛나는 긍정의 에너지', 'Positive energy that shines wherever it goes'],
+    wealth: ['수입이 늘고 성과가 돈으로 이어져요. 기회가 왔을 때 과감히 챙기세요.', 'Income rises and results turn into money. Take the chance boldly when it comes.'],
+    love: ['따뜻하고 즐거운 사랑이 흘러요. 자신감 있는 표현이 매력으로 보입니다.', 'Warm, joyful love flows. Confident expression reads as charm.'],
+    career: ['승진·성공·인정의 기회가 있어요. 앞에 나서서 빛을 발하세요.', 'Chances for promotion, success and recognition. Step forward and shine.'],
+    caution: ['자만과 과한 확신만 경계하세요.', 'Just beware of arrogance and overconfidence.'],
+    advice: ['기회를 두려워하지 말고, 오늘 바로 첫 단계를 밟으세요.', 'Do not fear the chance — take the first step today.']
+  },
+  rev: {
+    msg: ['낙관이 흐려지고 자신감이 가려져 있어요. 안에는 아직 태양이 있으니 기운을 되찾아야 합니다.', 'Optimism dims and confidence is clouded. The sun is still inside — you need to reclaim your energy.'],
+    str: ['흐린 날에도 빛을 잃지 않는 내면의 온기', 'An inner warmth that keeps its light on cloudy days'],
+    wealth: ['확신이 지나치면 과시하거나 낭비할 수 있어요. 지출을 점검하세요.', 'Too much confidence can make you show off or waste. Review spending.'],
+    love: ['자신감 부족이나 과한 기대가 관계를 가려요. 솔직한 기쁨을 회복하세요.', 'Low confidence or high expectations cloud the bond. Recover simple joy.'],
+    career: ['성과가 잠시 가려지거나 자존감이 떨어질 수 있어요. 칭찬을 기억하세요.', 'Results may be hidden for a while or self-esteem dips. Remember the praise you got.'],
+    caution: ['무기력과 짜증을 주변에 쏟지 마세요.', 'Do not spill apathy and irritation on those around you.'],
+    advice: ['나를 웃게 하는 일 하나를 오늘 찾아 즐기세요.', 'Find one thing that makes you smile and enjoy it today.']
+  }
+},
+/* 20 — 심판 */
+{
+  n: 20, roman: 'XX', ko: '심판', en: 'Judgement',
+  kw: [['각성', 'Awakening'], ['부름', 'Calling'], ['재평가', 'Reckoning']],
+  art: SIGIL_OPEN + '<rect x="24" y="20" width="32" height="20" rx="2"/><path d="M40 20v20M24 30h32"/><path d="M22 82L60 62"/><path d="M60 62l16-8v22l-16-6z"/><path d="M80 46l7-5M82 53h8M80 60l7 5"/><path d="M24 90c4-7 12-7 16 0M54 90c4-7 12-7 16 0"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['지나간 시간을 정리하고 새로운 부름에 응할 때예요. 진짜 하고 싶은 일이 당신을 부릅니다.', 'Time to settle the past and answer a new calling. What you truly want is calling you.'],
+    str: ['지난 삶을 정확히 돌아보고 다시 일어서는 결단', 'Resolve that reviews the past honestly and rises again'],
+    wealth: ['그동안의 노력이 결실로 돌아와요. 미뤄 둔 재정 점검을 지금 하세요.', 'Past effort returns as fruit. Do the financial review you postponed now.'],
+    love: ['오래된 인연과 재회하거나 관계가 새로워져요. 지난 과오를 정리하면 용서가 옵니다.', 'An old tie reunites or a bond renews. Clear past faults and forgiveness comes.'],
+    career: ['새로운 소명이나 기회가 찾아와요. 내면의 목소리에 귀 기울이세요.', 'A new calling or chance arrives. Listen to the voice within.'],
+    caution: ['과거의 실수를 탓하며 자책하지 마세요.', 'Do not blame yourself for past mistakes.'],
+    advice: ['지난 1년을 돌아보고, 다시 하고 싶은 일 하나를 정하세요.', 'Look back on the past year and name one thing you want to do again.']
+  },
+  rev: {
+    msg: ['스스로의 부름을 외면하거나 과거에 붙들려 있어요. 용서와 재평가가 필요합니다.', 'You turn from your own calling or stay caught in the past. Forgiveness and a fresh review are needed.'],
+    str: ['자신을 용서하고 다시 시작하는 유연함', 'Flexibility to forgive yourself and begin again'],
+    wealth: ['지난 투자나 실패를 되씹지 말고, 지금 다시 점검하세요. 같은 실수를 반복하지 마세요.', 'Stop re-chewing old losses and review now. Do not repeat the same mistake.'],
+    love: ['과거의 상처나 후회가 현재 관계를 방해할 수 있어요. 용서가 관계를 엽니다.', 'Old wounds or regret can block the present bond. Forgiveness opens it.'],
+    career: ['불만을 안고 미루기만 하면 성장이 멈춰요. 솔직하게 재평가하세요.', 'Carrying complaints and stalling halts growth. Reassess honestly.'],
+    caution: ['부정적 자기 평가와 결정 회피를 경계하세요.', 'Beware of negative self-judgement and avoiding decisions.'],
+    advice: ['용서할 일을 적고, 미뤄 둔 부름에 대답하세요.', 'Write what you need to forgive and answer the call you postponed.']
+  }
+},
+/* 21 — 세계 */
+{
+  n: 21, roman: 'XXI', ko: '세계', en: 'The World',
+  kw: [['완성', 'Completion'], ['성취', 'Fulfillment'], ['순환', 'Wholeness']],
+  art: SIGIL_OPEN + '<ellipse cx="50" cy="50" rx="26" ry="34"/><ellipse cx="50" cy="50" rx="20" ry="28" stroke-dasharray="3 5"/><circle cx="50" cy="50" r="9"/><path d="M44 46l6 9 6-9"/><path d="M16 16l1.5 3.5L21 21l-3.5 1.5L16 26l-1.5-3.5L11 21l3.5-1.5zM84 16l1.5 3.5L89 21l-3.5 1.5L84 26l-1.5-3.5L79 21l3.5-1.5zM16 74l1.5 3.5L21 79l-3.5 1.5L16 84l-1.5-3.5L11 79l3.5-1.5zM84 74l1.5 3.5L89 79l-3.5 1.5L84 84l-1.5-3.5L79 79l3.5-1.5z" fill="#ffe7ad" stroke="none"/>' + SIGIL_CLOSE,
+  up: {
+    msg: ['하나의 여정이 완성되고 더 큰 세계로 나아갈 때예요. 그동안의 노력이 온전한 결실로 돌아옵니다.', 'One journey completes and a wider world opens. All your effort returns as a whole fruit.'],
+    str: ['여정을 끝까지 완성하는 대단원의 마무리력', 'The power to carry a journey all the way to its finale'],
+    wealth: ['목표 자산이 완성되거나 성과가 결실을 맺어요. 큰 계획이 완성되는 시기입니다.', 'A savings goal completes or results bear fruit. A time when a big plan is finished.'],
+    love: ['관계가 완성의 단계에 들어요. 결혼·가정·동반자로 이어질 수 있습니다.', 'The bond enters its completion stage. It can lead to marriage, family or lasting partnership.'],
+    career: ['프로젝트 완성·승진·해외 진출 등 큰 성취가 기다려요.', 'Big achievements await — finishing a project, promotion or going abroad.'],
+    caution: ['완성에 안주해 다음 도전을 미루지 마세요.', 'Do not settle on the finish and postpone the next challenge.'],
+    advice: ['끝맺음할 일을 마무리하고, 다음 세계의 첫 문을 두드리세요.', 'Finish what needs closing and knock on the first door of the next world.']
+  },
+  rev: {
+    msg: ['거의 다 왔으나 마지막 한 걸음이 부족해요. 마무리를 서두르지 말고 끝까지 확인하세요.', 'Almost there, but the last step is missing. Do not rush the close — check it to the end.'],
+    str: ['미완성의 부분을 끝까지 다듬는 집요함', 'Persistence that polishes the unfinished part to the end'],
+    wealth: ['계획이 지연되거나 수익 마무리가 미흡할 수 있어요. 마지막 점검을 소홀히 하지 마세요.', 'Plans may delay or returns fall short at the close. Do not skip the final check.'],
+    love: ['관계의 다음 단계로 나아가지 못하고 제자리에 머물 수 있어요. 대화로 방향을 정하세요.', 'You may stall short of the next stage. Set the direction together through talk.'],
+    career: ['완성 직전에 흐름이 멈추거나 지연돼요. 마지막 디테일을 챙기세요.', 'Near the finish the flow stalls or delays. Mind the last details.'],
+    caution: ['조급하게 마무리하거나 미완성인 채로 넘기지 마세요.', 'Do not rush the end or hand over something unfinished.'],
+    advice: ['남은 한 가지를 끝까지 마무리하세요.', 'Finish the one thing that remains.']
+  }
+}
+];
+
+/* =====================================================================
+   2027 타로 운세 — 앱 로직 (단일 파일 · 오프라인 · 외부 요청 0)
+   ===================================================================== */
+(function(){
+'use strict';
+
+/* ============================ 결제·상품 설정 ============================ */
+const CONFIG = {
+  SERVICE_NAME: '2027 타로 운세',
+  PAYMENT_MODE: 'demo',                 // 'demo' → 'live' 로 바꾸면 실제 결제 모드
+  TOSS_CLIENT_KEY: '',                  // 토스페이먼츠 클라이언트 키
+  TOSS_CONFIRM_ENDPOINT: '/api/confirm',// 서버(서버리스 함수)에서 시크릿 키로 최종 승인
+  PORTONE_STORE_ID: '',                 // 포트원(구 아임포트) 사용 시
+  PORTONE_CHANNEL_KEY: '',              // 예: 'TC0ONETIME' (카카오페이 채널)
+  PAYPAL_URL_BASIC: 'https://paypal.me/saju2027/0.99USD', // 해외 결제: PayPal.me (3장 심층 타로 리딩 · $0.99)
+  PAYPAL_URL_FULL: 'https://paypal.me/saju2027/1.99USD',  // 해외 결제: PayPal.me (연간 12개월 + 히든 조언 풀리딩 · $1.99)
+  KRW_PRICE_BASIC: 990,                 // 국내 가격: 3장 심층 타로 리딩
+  KRW_PRICE_FULL: 2900,                 // 국내 가격: 연간 12개월 + 히든 조언 풀리딩
+  USD_PRICE_BASIC: '$0.99',             // 해외(USD) 표시 가격
+  USD_PRICE_FULL: '$1.99',
+  PRICES: { report2027: 990, fullPackage: 2900 },
+  PRODUCTS: {
+    report2027: '3장 심층 타로 리딩',
+    fullPackage: '연간 12개월 + 히든 조언 풀리딩'
+  },
+  SUCCESS_URL: '',                      // 예: 'https://my-tarot.vercel.app/?paid=1'
+  FAIL_URL: ''                          // 예: 'https://my-tarot.vercel.app/?paid=0'
+};
+
+const KEYS = {
+  lang: 'tarot2027_lang',
+  topic: 'tarot2027_topic',
+  drawn: 'tarot2027_drawn',
+  tier: 'tarot2027_demo_tier'
+};
+
+const MONTH_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+const state = {
+  lang: 'ko',
+  topic: 'general',
+  question: '',
+  screen: 'input',
+  tab: 'free',
+  chosenTier: 'basic',
+  unlocked: null,      // null | 'basic' | 'full'
+  deck: null,          // 7 card indices (shuffled)
+  picks: [],           // [{ pos, i, rev }]
+  result: null,
+  autoBusy: false
+};
+
+/* ============================ helpers ============================ */
+function storeGet(k){ try{ return window.localStorage.getItem(k); }catch(e){ return null; } }
+function storeSet(k, v){ try{ window.localStorage.setItem(k, v); }catch(e){} }
+function storeDel(k){ try{ window.localStorage.removeItem(k); }catch(e){} }
+function $(id){ return document.getElementById(id); }
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function(ch){
+    return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch];
+  });
+}
+function T(ko, en){ return state.lang === 'en' ? en : ko; }
+function tx(tuple){ return state.lang === 'en' ? tuple[1] : tuple[0]; }
+function cardName(c){ return state.lang === 'en' ? c.en : c.ko; }
+function kwList(c){ return c.kw.map(function(k){ return tx(k); }); }
+function orientTxt(rev){ return T(rev ? '역방향' : '정방향', rev ? 'Reversed' : 'Upright'); }
+function currentTopic(){
+  for (let i = 0; i < TOPICS.length; i++) if (TOPICS[i].key === state.topic) return TOPICS[i];
+  return TOPICS[0];
+}
+function rnd(){
+  try{
+    if (window.crypto && window.crypto.getRandomValues){
+      const a = new Uint32Array(1);
+      window.crypto.getRandomValues(a);
+      return a[0] / 4294967296;
+    }
+  }catch(e){}
+  return Math.random();
+}
+function shuffleArr(a){
+  for (let i = a.length - 1; i > 0; i--){
+    const j = Math.floor(rnd() * (i + 1));
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+/* ============================ reading computation ============================ */
+function normalizeDrawn(d){
+  if (!d || typeof d !== 'object') return null;
+  const topicOk = TOPICS.some(function(t){ return t.key === d.topic; });
+  const topic = topicOk ? d.topic : 'general';
+  const question = (typeof d.question === 'string') ? d.question.slice(0, 80) : '';
+  if (!Array.isArray(d.cards) || d.cards.length !== 3) return null;
+  const seen = {};
+  const cards = [];
+  for (let i = 0; i < 3; i++){
+    const c = d.cards[i];
+    if (!c || typeof c !== 'object') return null;
+    const idx = Number(c.i);
+    if (!(idx >= 0 && idx < CARDS.length && Math.floor(idx) === idx)) return null;
+    if (seen[idx]) return null;
+    seen[idx] = true;
+    cards.push({ i: idx, rev: !!c.rev });
+  }
+  return { topic: topic, question: question, cards: cards };
+}
+
+function computeReading(inp){
+  const norm = normalizeDrawn(inp);
+  if (!norm) return null;
+  const cards = norm.cards;
+  const sum = cards[0].i + cards[1].i * 2 + cards[2].i * 3;
+  let h = (sum + 7) % CARDS.length;
+  while (cards.some(function(c){ return c.i === h; })) h = (h + 1) % CARDS.length;
+  const hrev = ((cards[0].i + cards[1].i + cards[2].i) % 5) === 0;
+  return {
+    topic: norm.topic,
+    question: norm.question,
+    cards: cards,
+    hidden: { i: h, rev: hrev }
+  };
+}
+
+function josa(kw, kind){
+  const code = kw.charCodeAt(kw.length - 1);
+  const batchim = (code >= 0xAC00 && code <= 0xD7A3) ? ((code - 0xAC00) % 28 !== 0) : true;
+  if (kind === 'i') return kw + (batchim ? '이' : '가');
+  return kw + (batchim ? '을' : '를');
+}
+
+function buildMonthly(cards){
+  const out = [];
+  for (let m = 1; m <= 12; m++){
+    const t = cards[(m - 1) % 3];
+    const c = CARDS[t.i];
+    const kws = kwList(c);
+    const kw = kws[(m + Math.floor((m - 1) / 3)) % kws.length];
+    const tpl = MONTH_LINES[m - 1];
+    let line = T(tpl[0], tpl[1]);
+    if (state.lang === 'en'){
+      line = line.replace(/\{kw\}/g, kw);
+    } else {
+      line = line.replace('{kw}을', josa(kw, 'eul')).replace('{kw}이', josa(kw, 'i')).replace(/\{kw\}/g, kw);
+    }
+    out.push({ m: m, kw: kw, line: line });
+  }
+  return out;
+}
+
+function locOrient(o){
+  return { msg: tx(o.msg), str: tx(o.str), wealth: tx(o.wealth), love: tx(o.love), career: tx(o.career), caution: tx(o.caution), advice: tx(o.advice) };
+}
+function activeOf(t){ const c = CARDS[t.i]; return locOrient(t.rev ? c.rev : c.up); }
+
+/* ============================ deck ============================ */
+function newDeck(){
+  const pool = [];
+  for (let i = 0; i < CARDS.length; i++) pool.push(i);
+  shuffleArr(pool);
+  state.deck = pool.slice(0, 7);
+  state.picks = [];
+  state.autoBusy = false;
+}
+
+function deckCardHTML(k, idx, pick){
+  const c = CARDS[idx];
+  const rev = !!(pick && pick.rev);
+  const picked = !!pick;
+  return '<button type="button" class="tcard deck-card' + (picked ? ' is-flipped is-picked' : '') + '" data-pos="' + k + '"' +
+    ' aria-label="' + esc(T('운명의 카드 ' + (k + 1), 'Card ' + (k + 1))) + '"' + (picked ? ' aria-pressed="true"' : '') + '>' +
+    '<span class="tcard-inner">' +
+      '<span class="tface tface-back">' + CARD_BACK_SVG + '</span>' +
+      '<span class="tface tface-front' + (rev ? ' is-rev' : '') + '">' +
+        '<span class="tf-num">' + c.roman + '</span>' +
+        '<span class="tf-art">' + c.art + '</span>' +
+        '<span class="tf-name">' + esc(cardName(c)) + '</span>' +
+      '</span>' +
+    '</span>' +
+  '</button>';
+}
+
+function updateSlots(){
+  let html = '';
+  for (let p = 0; p < 3; p++){
+    const posTxt = T(POSITIONS[p][0], POSITIONS[p][1]);
+    const pick = state.picks[p];
+    if (pick){
+      const c = CARDS[pick.i];
+      html += '<div class="slot is-filled"><small>' + esc(posTxt) + '</small><b>' + esc(cardName(c)) + '</b>' +
+        '<span class="slot-or ' + (pick.rev ? 'rev' : 'up') + '">' + (pick.rev ? '▼ ' : '▲ ') + orientTxt(pick.rev) + '</span></div>';
+    } else {
+      html += '<div class="slot"><small>' + esc(posTxt) + '</small><b>' + esc(T('카드를 고르세요', 'Pick a card')) + '</b></div>';
+    }
+  }
+  $('spreadSlots').innerHTML = html;
+}
+
+function updateDeckMeta(){
+  const topic = currentTopic();
+  const q = state.question.trim();
+  $('deckMeta').textContent = topic.ico + ' ' + T(topic.ko, topic.en) +
+    (q ? T(' · 질문: “' + q + '”', ' · Question: “' + q + '”') : '');
+}
+
+function updateDeckActions(){
+  const done = state.picks.length >= 3;
+  $('btnReveal').hidden = !done;
+  $('btnAuto').hidden = done;
+  $('btnAuto').disabled = state.autoBusy;
+}
+
+function renderDeck(){
+  updateDeckMeta();
+  const grid = $('deckGrid');
+  let html = '';
+  for (let k = 0; k < 7; k++){
+    const pick = null;
+    for (let p = 0; p < state.picks.length; p++) if (state.picks[p].pos === k) pick = state.picks[p];
+    html += deckCardHTML(k, state.deck[k], pick);
+  }
+  grid.innerHTML = html;
+  grid.querySelectorAll('.deck-card').forEach(function(btn){
+    btn.addEventListener('click', function(){ if (!state.autoBusy) onPickCard(Number(btn.dataset.pos)); });
+  });
+  updateSlots();
+  updateDeckActions();
+}
+
+function onPickCard(k, fromAuto){
+  if (state.picks.length >= 3) return;
+  if (state.autoBusy && !fromAuto) return;
+  for (let p = 0; p < state.picks.length; p++) if (state.picks[p].pos === k) return;
+  const idx = state.deck ? state.deck[k] : -1;
+  if (idx === undefined || idx < 0) return;
+  const rev = rnd() < 0.3;
+  state.picks.push({ pos: k, i: idx, rev: rev });
+  const btn = document.querySelector('.deck-card[data-pos="' + k + '"]');
+  if (btn){
+    btn.classList.add('is-flipped', 'is-picked');
+    btn.setAttribute('aria-pressed', 'true');
+    const front = btn.querySelector('.tface-front');
+    if (front && rev) front.classList.add('is-rev');
+  }
+  updateSlots();
+  updateDeckActions();
+  if (state.picks.length === 3 && !state.autoBusy){
+    setTimeout(function(){
+      const b = $('btnReveal');
+      if (b && !b.hidden){
+        try{ b.scrollIntoView({ behavior: 'smooth', block: 'center' }); }catch(e){}
+      }
+    }, 900);
+  }
+}
+
+function autoDraw(){
+  if (state.autoBusy || state.picks.length >= 3) return;
+  const remaining = [];
+  for (let k = 0; k < 7; k++){
+    let used = false;
+    for (let p = 0; p < state.picks.length; p++) if (state.picks[p].pos === k) used = true;
+    if (!used) remaining.push(k);
+  }
+  shuffleArr(remaining);
+  const take = remaining.slice(0, 3 - state.picks.length);
+  if (!take.length) return;
+  state.autoBusy = true;
+  $('btnAuto').disabled = true;
+  take.forEach(function(k, n){
+    setTimeout(function(){
+      onPickCard(k, true);
+      if (n === take.length - 1){
+        setTimeout(function(){
+          state.autoBusy = false;
+          finishDraw();
+        }, 1250);
+      }
+    }, 180 + n * 380);
+  });
+}
+
+function finishDraw(){
+  if (state.picks.length < 3) return;
+  const cards = state.picks.slice(0, 3).map(function(p){ return { i: p.i, rev: p.rev }; });
+  const drawn = { topic: state.topic, question: state.question.trim().slice(0, 80), cards: cards };
+  state.result = computeReading(drawn);
+  saveDrawn();
+  state.tab = 'free';
+  renderResult({ scrollTop: true, tab: 'free' });
+}
+
+function saveDrawn(){
+  if (!state.result) return;
+  storeSet(KEYS.drawn, JSON.stringify({
+    topic: state.result.topic,
+    question: state.result.question,
+    cards: state.result.cards
+  }));
+}
+
+/* ============================ free result ============================ */
+function rcardHTML(t, posKey){
+  const c = CARDS[t.i];
+  const kws = kwList(c).slice(0, 3);
+  return '<article class="rcard">' +
+    '<div class="rcard-art' + (t.rev ? ' is-rev' : '') + '">' +
+      '<span class="tf-num">' + c.roman + '</span>' +
+      '<span class="tf-art">' + c.art + '</span>' +
+    '</div>' +
+    '<div class="rcard-info">' +
+      '<span class="rcard-pos">' + esc(T(POSITIONS[posKey][0], POSITIONS[posKey][1])) + '</span>' +
+      '<h3 class="rcard-name">' + esc(cardName(c)) + '</h3>' +
+      '<span class="rcard-or ' + (t.rev ? 'rev' : 'up') + '">' + (t.rev ? '▼ ' : '▲ ') + orientTxt(t.rev) + '</span>' +
+      '<div class="rcard-kw">' + kws.map(function(k){ return '<span>' + esc(k) + '</span>'; }).join('') + '</div>' +
+    '</div>' +
+  '</article>';
+}
+
+function topicLine(o, t){
+  switch (state.topic){
+    case 'love': return o.love;
+    case 'money': return o.wealth;
+    case 'career': return o.career;
+    default: return o.msg;
+  }
+}
+
+function teaserHTML(R){
+  const t = R.cards;
+  const c0 = CARDS[t[0].i], c1 = CARDS[t[1].i], c2 = CARDS[t[2].i];
+  const o0 = activeOf(t[0]), o1 = activeOf(t[1]), o2 = activeOf(t[2]);
+  let trap = null;
+  for (let i = 0; i < 3; i++) if (t[i].rev){ trap = t[i]; break; }
+  if (!trap) trap = t[1];
+  const ct = CARDS[trap.i], ot = activeOf(trap);
+  const k0 = kwList(c0)[0], k1 = kwList(c1)[0], k2 = kwList(c2)[0], kt = kwList(ct)[trap.rev ? 1 : 2] || kwList(ct)[0];
+
+  const tiles = [
+    {
+      ico: '💰',
+      name: T('금전·재물 메시지', 'Money & wealth message'),
+      head: '<b>' + esc(cardName(c0)) + '</b> — ' + T(esc(k0) + '의 문이 열리는 시점', 'when the door of ' + esc(k0) + ' opens'),
+      hook: o0.wealth,
+      cliff: T('잠금 해제 후 — 3장이 겹치는 결정적 재물 타이밍과 피해야 할 지출 2가지가 이어집니다.',
+               'Unlock to see — the decisive wealth timing where all three cards overlap, and 2 spending traps to avoid.')
+    },
+    {
+      ico: '❤️',
+      name: T('연애·인연 시그널', 'Love & fate signal'),
+      head: '<b>' + esc(cardName(c1)) + '</b> — ' + T(esc(k1) + ' 시그널이 비치는 순간', 'the moment the ' + esc(k1) + ' signal shines'),
+      hook: o1.love,
+      cliff: T('잠금 해제 후 — 인연이 다가오는 시기와 그 사람의 속마음이 열립니다.',
+               'Unlock to see — when your person draws near and what their heart really holds.')
+    },
+    {
+      ico: '💼',
+      name: T('진로·선택의 갈림길', 'Career & the fork in the road'),
+      head: '<b>' + esc(cardName(c2)) + '</b> — ' + T('갈림길에서 남는 선택', 'the choice that remains at the fork'),
+      hook: o2.career,
+      cliff: T('잠금 해제 후 — 지금 움직여야 할 타이밍과 남길 선택, 버릴 선택이 갈립니다.',
+               'Unlock to see — the timing to move, and which option to keep and which to drop.')
+    },
+    {
+      ico: '⚡',
+      name: T('반드시 피할 역방향 함정', 'The reversed trap to avoid'),
+      head: '<b>' + esc(cardName(ct)) + '</b> · ' + T(esc(kt) + '의 그늘', 'the shadow of ' + esc(kt)),
+      hook: ot.caution,
+      cliff: T('잠금 해제 후 — 이 함정을 피하는 구체적인 행동 수칙이 나옵니다.',
+               'Unlock to see — concrete rules of action to step around this trap.')
+    }
+  ];
+
+  return '<section class="card teaser-card" id="teaserCard" aria-label="' + esc(T('심층 리딩 미리보기', 'Deep reading preview')) + '">' +
+    '<h3 class="card-head" style="margin-bottom:8px"><span style="font-family:var(--serif);font-size:18.5px;font-weight:700">' +
+      T('🔒 아직 열지 않은 이야기', '🔒 The story still sealed') + '</span></h3>' +
+    '<p class="teaser-lead">' + T('세 장의 카드가 이미 말해 준 것 너머에, 당신의 2027년을 가른 결정적인 세부가 남아 있습니다.',
+      'Beyond what your three cards already told you, the decisive details that shape your 2027 remain.') + '</p>' +
+    '<div class="teaser-grid">' +
+      tiles.map(function(tl){
+        return '<div class="teaser-tile">' +
+          '<div class="teaser-top"><span class="teaser-ico" aria-hidden="true">' + tl.ico + '</span>' +
+            '<span class="teaser-name">' + tl.name + '</span><span class="teaser-lock" aria-hidden="true">🔒</span></div>' +
+          '<p class="teaser-headline">' + tl.head + '</p>' +
+          '<p class="teaser-hook">' + tl.hook + '</p>' +
+          '<p class="teaser-cliff">' + tl.cliff + '</p>' +
+        '</div>';
+      }).join('') +
+    '</div>' +
+    '<button type="button" class="btn btn-primary teaser-cta js-go-paid">' +
+      T('990원으로 심층 타로 리딩 전체 확인 →', 'Unlock full Deep Tarot Reading ($0.99) →') + '</button>' +
+    '<p class="teaser-foot">' + T('한 번 결제, 구독 없음 · 실제 결제는 청구되지 않는 데모 모드입니다', 'One-time payment, no subscription · Demo mode: no real charge') + '</p>' +
+  '</section>';
+}
+
+function renderFree(){
+  const R = state.result;
+  if (!R) return;
+  const t = R.cards;
+  const c0 = CARDS[t[0].i], c1 = CARDS[t[1].i], c2 = CARDS[t[2].i];
+  const o0 = activeOf(t[0]), o1 = activeOf(t[1]), o2 = activeOf(t[2]);
+  const k1 = kwList(c1)[0];
+
+  const lead = T(
+    '2027년의 중심 키워드는 <b>' + esc(k1) + '</b> — ' + esc(josa(c1.ko, 'i')) + ' 지금의 흐름을 이끕니다.',
+    'The core keyword for 2027 is <b>' + esc(k1) + '</b> — ' + esc(c1.en) + ' leads your present flow.'
+  );
+
+  const oneRows = [
+    '<div class="one-row"><div class="one-head"><span class="one-pos">' + esc(T(POSITIONS[0][0], POSITIONS[0][1])) + '</span>' +
+      '<span class="one-name">' + esc(cardName(c0)) + '</span>' +
+      '<span class="rcard-or ' + (t[0].rev ? 'rev' : 'up') + '">' + (t[0].rev ? '▼ ' : '▲ ') + orientTxt(t[0].rev) + '</span></div>' +
+      '<p class="one-msg">' + o0.msg + '</p></div>',
+    '<div class="one-row"><div class="one-head"><span class="one-pos">' + esc(T(POSITIONS[1][0], POSITIONS[1][1])) + '</span>' +
+      '<span class="one-name">' + esc(cardName(c1)) + '</span>' +
+      '<span class="rcard-or ' + (t[1].rev ? 'rev' : 'up') + '">' + (t[1].rev ? '▼ ' : '▲ ') + orientTxt(t[1].rev) + '</span></div>' +
+      '<p class="one-msg">' + o1.msg + '</p></div>',
+    '<div class="one-row"><div class="one-head"><span class="one-pos">' + esc(T(POSITIONS[2][0], POSITIONS[2][1])) + '</span>' +
+      '<span class="one-name">' + esc(cardName(c2)) + '</span>' +
+      '<span class="rcard-or ' + (t[2].rev ? 'rev' : 'up') + '">' + (t[2].rev ? '▼ ' : '▲ ') + orientTxt(t[2].rev) + '</span></div>' +
+      '<p class="one-msg">' + o2.msg + '</p></div>'
+  ].join('');
+
+  const strengths = [
+    { txt: o0.str, src: cardName(c0) + ' · ' + orientTxt(t[0].rev) },
+    { txt: o1.str, src: cardName(c1) + ' · ' + orientTxt(t[1].rev) },
+    { txt: o2.str, src: cardName(c2) + ' · ' + orientTxt(t[2].rev) }
+  ];
+
+  const html =
+    '<div class="spread-row">' + rcardHTML(t[0], 0) + rcardHTML(t[1], 1) + rcardHTML(t[2], 2) + '</div>' +
+
+    '<section class="card core-card">' +
+      '<h3 class="core-title">' + T('세 장의 카드가 그리는 2027', '2027 as drawn by your three cards') + '</h3>' +
+      '<p class="core-lead">' + lead + '</p>' +
+      '<p class="core-text">' + topicLine(o1, t[1]) + '</p>' +
+      '<p class="core-advice"><b>' + T('오늘의 조언', 'Today’s advice') + '</b> ' + o2.advice + '</p>' +
+    '</section>' +
+
+    '<section class="strength-panel" aria-label="' + esc(T('카드가 말해 주는 당신의 강점', 'Your strengths, as the cards reveal')) + '">' +
+      '<div class="strength-head">' +
+        '<span class="strength-badge">✨ ' + T('이 카드가 말해 주는 당신의 강점', 'The strengths these cards reveal') + '</span>' +
+        '<span class="strength-sub">' + T('세 장의 카드가 비춘 타고난 무기', 'Three natural weapons your cards brought to light') + '</span>' +
+      '</div>' +
+      '<ol class="strength-list">' +
+        strengths.map(function(s, i){
+          return '<li><i>' + (i + 1) + '</i><div><span>' + s.txt + '</span><small class="str-src">' + esc(s.src) + '</small></div></li>';
+        }).join('') +
+      '</ol>' +
+    '</section>' +
+
+    '<section class="card">' +
+      '<div class="card-head"><h3>' + T('카드 한 장씩 읽기', 'Card by card') + '</h3>' +
+        '<span class="pill gold">' + T('무료', 'Free') + '</span></div>' +
+      oneRows +
+      '<div class="arch-advice"><b>⚡ ' + T('흐름을 흔드는 주의 신호', 'A caution signal in the flow') + '</b> ' + o1.caution + '</div>' +
+    '</section>' +
+
+    teaserHTML(R) +
+
+    '<a class="btn btn-ghost prompt-link" href="prompt:2027 타로 미니앱에서 뽑은 카드 결과를 바탕으로 현실적인 조언을 정리해 줘">' +
+      T('2027 타로 조언 더 묻기 →', 'Ask for deeper 2027 tarot advice →') + '</a>';
+
+  const panel = $('panel-free');
+  panel.innerHTML = html;
+  const goPaid = panel.querySelector('.js-go-paid');
+  if (goPaid) goPaid.addEventListener('click', openPaywallBasic);
+}
+
+/* ============================ paid deep reading ============================ */
+function tierKrw(tier){ return tier === 'full' ? CONFIG.KRW_PRICE_FULL : CONFIG.KRW_PRICE_BASIC; }
+function tierUsd(tier){ return tier === 'full' ? CONFIG.USD_PRICE_FULL : CONFIG.USD_PRICE_BASIC; }
+function tierName(tier){
+  return tier === 'full'
+    ? T(CONFIG.PRODUCTS.fullPackage, '12-Month + Hidden Advice Full Reading')
+    : T(CONFIG.PRODUCTS.report2027, '3-Card Deep Tarot Reading');
+}
+function tierPrice(tier){
+  const krw = tierKrw(tier).toLocaleString('ko-KR');
+  const usd = tierUsd(tier);
+  return state.lang === 'en'
+    ? (usd + ' <small>/ ' + krw + ' KRW</small>')
+    : (krw + '원 <small>/ ' + usd + '</small>');
+}
+function tierSummary(tier){
+  return state.lang === 'en'
+    ? (tierName(tier) + ' · ' + tierPrice(tier))
+    : (tierName(tier) + ' · ' + tierKrw(tier).toLocaleString('ko-KR') + '원 (' + tierUsd(tier) + ')');
+}
+
+function lockVeil(subText){
+  return '<div class="lock-veil" aria-hidden="true"><div class="lock-veil-inner">' +
+    '<span class="lock-chip">🔒 ' + T('잠긴 미리보기', 'Blurred preview') + '</span>' +
+    '<span class="lock-sub">' + subText + '</span>' +
+  '</div></div>';
+}
+
+function paidCard(id, span, locked, title, stateCls, stateText, body, veilText){
+  return '<article class="card paid-card' + (span ? ' span-2' : '') + (locked ? ' locked' : '') + '" id="' + id + '">' +
+    '<div class="paid-head"><h3>' + title + '</h3><span class="paid-state ' + stateCls + '">' + stateText + '</span></div>' +
+    '<div class="blur-body">' + body + '</div>' +
+    (locked ? lockVeil(veilText) : '') +
+  '</article>';
+}
+
+function paypalUrlFor(tier){
+  const url = tier === 'full' ? CONFIG.PAYPAL_URL_FULL : CONFIG.PAYPAL_URL_BASIC;
+  return (typeof url === 'string') ? url.trim() : '';
+}
+function renderPaypalSlot(){
+  const url = paypalUrlFor(state.chosenTier);
+  const label = T('PayPal로 결제 (Global / USD)', 'Pay with PayPal (Global / USD)');
+  if (url){
+    return '<a class="btn btn-ghost btn-paypal" id="btnPaypal" href="' + esc(url) + '" target="_blank" rel="noopener">' + label + '</a>' +
+      '<p class="hint" style="text-align:center">' + T('새 창에서 PayPal 결제 페이지가 열립니다.', 'Opens the PayPal checkout page in a new window.') + '</p>';
+  }
+  return '<button type="button" class="btn btn-ghost btn-paypal" id="btnPaypal">' + label + '</button>' +
+    '<p class="paypal-note" id="paypalNote" role="status" hidden>' +
+      T('PayPal.me 또는 PayPal 결제 링크를 CONFIG에 연결하면 바로 실결제가 열립니다.',
+        'Connect your PayPal.me or PayPal payment link in CONFIG to enable live checkout instantly.') +
+    '</p>';
+}
+function bindPaypalSlot(){
+  const btn = $('btnPaypal');
+  if (!btn || btn.tagName === 'A') return;
+  btn.addEventListener('click', function(){
+    const note = $('paypalNote');
+    if (note) note.hidden = false;
+    toast(T('PayPal 결제 링크가 아직 연결되지 않았어요 (데모 모드)', 'PayPal checkout link is not connected yet (demo mode)'));
+  });
+}
+
+function renderPaid(){
+  const R = state.result;
+  if (!R) return;
+  const unlocked = state.unlocked;       // null | 'basic' | 'full'
+  const openBasic = !!unlocked;
+  const openFull = unlocked === 'full';
+  const t = R.cards;
+  const c0 = CARDS[t[0].i], c1 = CARDS[t[1].i], c2 = CARDS[t[2].i];
+  const o0 = activeOf(t[0]), o1 = activeOf(t[1]), o2 = activeOf(t[2]);
+  const veilSub = T('결제하면 흐릿한 내용이 선명하게 열려요', 'Unlock to reveal this blurred text clearly');
+
+  /* ---- 상단 배너 ---- */
+  let banner;
+  if (!unlocked){
+    banner = '<div class="demo-banner" id="demoBanner"><span class="dot" aria-hidden="true"></span>' +
+      '<p>' + T('<b>데모 모드</b> · 현재는 수익 구조 테스트용 데모 모드입니다. 실제 결제는 청구되지 않으며, 아래 버튼으로 유료 리딩을 즉시 미리 볼 수 있습니다.',
+        '<b>Demo mode</b> · This is a test version of the payment flow. No real charge is made — use the button below to preview the deep reading instantly.') + '</p></div>';
+  } else {
+    const tierNameTxt = unlocked === 'full' ? tierName('full') : tierName('basic');
+    banner = '<div class="demo-banner is-open" id="demoBanner"><span class="dot" aria-hidden="true"></span>' +
+      '<div class="banner-row" style="flex:1;min-width:0">' +
+        '<p>' + T('<b>잠금 해제됨 (데모)</b> · ', '<b>Unlocked (demo)</b> · ') + esc(tierNameTxt) +
+          T('가 열렸어요. 실제 결제는 청구되지 않았습니다.', ' is open. No real charge was made.') + '</p>' +
+        '<button type="button" class="btn btn-small" id="btnLockAgain">' + T('잠금 상태로 돌아가기', 'Lock it again') + '</button>' +
+      '</div></div>';
+  }
+
+  const chips = '<div class="tagline">' +
+    [t[0], t[1], t[2]].map(function(tt){
+      const c = CARDS[tt.i];
+      return '<span class="g">' + esc(c.roman + ' ' + cardName(c)) + ' · ' + orientTxt(tt.rev) + '</span>';
+    }).join('') + '</div>';
+
+  /* ---- 1. 금전·재물 ---- */
+  const wealthBody = chips +
+    '<h4>' + T('과거·뿌리 — ' + c0.ko, 'Past · Root — ' + c0.en) + '</h4><p>' + o0.wealth + '</p>' +
+    '<h4>' + T('현재·흐름 — ' + c1.ko, 'Present · Flow — ' + c1.en) + '</h4><p>' + o1.wealth + '</p>' +
+    '<h4>' + T('가까운 미래 — ' + c2.ko, 'Near future — ' + c2.en) + '</h4><p>' + o2.wealth + '</p>' +
+    '<h4>' + T('2027 재물 처방', 'Your 2027 wealth prescription') + '</h4>' +
+    '<ul class="paid-list"><li>' + o0.advice + '</li><li>' + o2.advice + '</li><li>' + o1.wealth + '</li></ul>';
+
+  /* ---- 2. 연애·속마음·인연 ---- */
+  const loveBody = chips +
+    '<h4>' + T('과거·뿌리 — ' + c0.ko, 'Past · Root — ' + c0.en) + '</h4><p>' + o0.love + '</p>' +
+    '<h4>' + T('현재·흐름 — ' + c1.ko, 'Present · Flow — ' + c1.en) + '</h4><p>' + o1.love + '</p>' +
+    '<h4>' + T('가까운 미래 — ' + c2.ko, 'Near future — ' + c2.en) + '</h4><p>' + o2.love + '</p>' +
+    '<h4>' + T('인연이 다가오는 신호', 'Signs that your person is approaching') + '</h4>' +
+    '<ul class="paid-list"><li>' + o1.advice + '</li><li>' + o2.love + '</li></ul>';
+
+  /* ---- 3. 진로·선택 ---- */
+  const careerBody = chips +
+    '<h4>' + T('과거·뿌리 — ' + c0.ko, 'Past · Root — ' + c0.en) + '</h4><p>' + o0.career + '</p>' +
+    '<h4>' + T('현재·흐름 — ' + c1.ko, 'Present · Flow — ' + c1.en) + '</h4><p>' + o1.career + '</p>' +
+    '<h4>' + T('가까운 미래 — ' + c2.ko, 'Near future — ' + c2.en) + '</h4><p>' + o2.career + '</p>' +
+    '<h4>' + T('선택의 갈림길 체크리스트', 'Fork-in-the-road checklist') + '</h4>' +
+    '<ul class="paid-list"><li>' + o0.advice + '</li><li>' + o1.advice + '</li><li>' + o2.advice + '</li></ul>';
+
+  /* ---- 4. 2027 흐름 & 숨겨진 4번째 운명 카드 (풀패키지 전용) ---- */
+  const hc = CARDS[R.hidden.i];
+  const ho = activeOf(R.hidden);
+  const monthly = buildMonthly(t);
+  const hkws = kwList(hc);
+  const worldBody =
+    '<p>' + T('세 장의 카드 뒤에 숨겨진 4번째 운명 카드가 2027년의 마지막 조각을 맞춰 줍니다. 12개월의 달마다 어떤 키워드가 흐르는지도 함께 읽어 보세요.',
+      'The hidden 4th destiny card behind your three completes the last piece of 2027. Read along through what keyword flows in each of the twelve months.') + '</p>' +
+    '<div class="world-top">' +
+      '<div class="world-art' + (R.hidden.rev ? ' is-rev' : '') + '">' +
+        '<span class="tf-num">' + hc.roman + '</span>' +
+        '<span class="tf-art">' + hc.art + '</span>' +
+      '</div>' +
+      '<div>' +
+        '<p class="world-kw">' + T('숨겨진 4번째 운명 카드', 'Hidden 4th destiny card') + ' · ' + orientTxt(R.hidden.rev) + '</p>' +
+        '<div class="world-name">' + esc(cardName(hc)) + '</div>' +
+        '<p class="world-msg">' + ho.msg + '</p>' +
+      '</div>' +
+    '</div>' +
+    '<div class="tagline" style="margin:4px 0 0">' + hkws.slice(0, 3).map(function(k){ return '<span>' + esc(k) + '</span>'; }).join('') + '</div>' +
+    '<h4>' + T('2027 월별 키워드', '2027 monthly keywords') + '</h4>' +
+    '<div class="mtable">' + monthly.map(function(m){
+      return '<div class="mrow2"><b>' + T(m.m + '월', MONTH_EN[m.m - 1]) + '</b><span><em>' + esc(m.kw) + '</em> — ' + m.line + '</span></div>';
+    }).join('') + '</div>' +
+    '<h4>' + T('숨겨진 카드의 한 줄 조언', 'One-line advice from the hidden card') + '</h4>' +
+    '<p>' + ho.advice + '</p>' +
+    '<ul class="paid-list"><li>' + ho.caution + '</li><li>' + o2.advice + '</li></ul>';
+
+  /* ---- 카드 조립 ---- */
+  const stLock = '🔒 ' + T('잠김', 'Locked');
+  const stOpen = T('열림', 'Unlocked');
+  const cardsHtml =
+    paidCard('pc-wealth', false, !openBasic, '💰 ' + T('금전·재물 심층 리딩', 'Wealth & money deep reading'),
+      openBasic ? 'open' : 'lock', openBasic ? stOpen : stLock, wealthBody, veilSub) +
+    paidCard('pc-love', false, !openBasic, '❤️ ' + T('연애·속마음·인연 리딩', 'Love, true feelings & fate reading'),
+      openBasic ? 'open' : 'lock', openBasic ? stOpen : stLock, loveBody, veilSub) +
+    paidCard('pc-career', false, !openBasic, '💼 ' + T('진로·선택 리딩', 'Career & choice reading'),
+      openBasic ? 'open' : 'lock', openBasic ? stOpen : stLock, careerBody, veilSub) +
+    paidCard('pc-world', true, !openFull, '🌙 ' + T('2027년 흐름 &amp; 숨겨진 4번째 운명 카드', '2027 flow &amp; hidden 4th destiny card'),
+      openFull ? 'open' : (openBasic ? 'plus' : 'lock'),
+      openFull ? stOpen : (openBasic ? T('2,900원 포함', 'In full package') : stLock),
+      worldBody, T('2,900원 풀패키지에 포함 — 숨겨진 4번째 운명 카드와 2027 월별 키워드가 열려요',
+        'Included in the ' + CONFIG.USD_PRICE_FULL + ' full package — the hidden 4th destiny card and 12 monthly keywords open up'));
+
+  /* ---- 결제 / 상태 영역 ---- */
+  let zone;
+  if (!unlocked){
+    const tierBasicChecked = state.chosenTier === 'basic' ? ' checked' : '';
+    const tierFullChecked = state.chosenTier === 'full' ? ' checked' : '';
+    zone = '<section class="card pay-zone" id="payZone">' +
+      '<div><h3 class="zone-title">' + T('심층 타로 리딩 선택', 'Choose your deep reading') + '</h3>' +
+      '<p class="zone-sub">' + T('한 번 결제, 구독 없음 — 커피 한 잔보다 가벼운 990원으로 세 장의 카드에 숨은 이야기를 전부 열어 보세요.',
+        'One-time payment, no subscription — under $1 opens the whole story hidden in your three cards.') + '</p></div>' +
+      '<div class="tier-grid" role="radiogroup" aria-label="' + esc(T('심층 타로 리딩 선택', 'Choose your deep reading')) + '">' +
+        '<label class="tier">' +
+          '<input type="radio" name="tier" value="basic"' + tierBasicChecked + '>' +
+          '<span class="tier-box">' +
+            '<span class="tier-top"><span class="tier-radio"></span><span class="tier-name">' + tierName('basic') + '</span>' +
+              '<span class="tier-price">' + tierPrice('basic') + '</span></span>' +
+            '<span class="tier-desc">' + T('금전·연애·진로 3장 심층 리딩 + 카드별 조언 · 1회 결제', 'Deep wealth, love &amp; career readings for all 3 cards + card-by-card advice · one-time') + '</span>' +
+          '</span>' +
+        '</label>' +
+        '<label class="tier">' +
+          '<span class="tier-badge">' + T('추천', 'Best value') + '</span>' +
+          '<input type="radio" name="tier" value="full"' + tierFullChecked + '>' +
+          '<span class="tier-box">' +
+            '<span class="tier-top"><span class="tier-radio"></span><span class="tier-name">' + tierName('full') + '</span>' +
+              '<span class="tier-price">' + tierPrice('full') + '</span></span>' +
+            '<span class="tier-desc">' + T('위 항목 전부 + 숨겨진 4번째 운명 카드 &amp; 2027 월별 키워드 12개', 'Everything above + the hidden 4th destiny card &amp; 12 monthly 2027 keywords') + '</span>' +
+          '</span>' +
+        '</label>' +
+      '</div>' +
+      '<div class="unlock-box">' +
+        '<p class="selected-line"><span>' + T('선택한 상품', 'Selected') + '</span><b id="selectedTierText">' + tierSummary(state.chosenTier) + '</b></p>' +
+        '<button type="button" class="btn btn-primary" id="btnUnlock">' + T('데모 모드로 유료 리딩 열어보기 (결제 연동 전)', 'Unlock the deep reading in demo mode (no real payment)') + '</button>' +
+        '<p class="hint" style="text-align:center">' + T('실제 결제는 청구되지 않아요. 해제 상태는 이 기기에만 저장됩니다.', 'No real charge is made. Unlock state is stored on this device only.') + '</p>' +
+        '<div class="paypal-slot" id="paypalSlot">' + renderPaypalSlot() + '</div>' +
+      '</div>' +
+    '</section>';
+  } else if (unlocked === 'basic'){
+    zone = '<section class="card pay-zone" id="payZone">' +
+      '<div class="unlocked-bar"><span>' + T('<b>990원 3장 심층 타로 리딩 열림</b> · 숨겨진 4번째 운명 카드와 2027 월별 키워드는 2,900원 풀패키지에 포함돼요.',
+        '<b>' + CONFIG.USD_PRICE_BASIC + ' 3-card deep reading unlocked</b> · The hidden 4th destiny card and 12 monthly keywords are in the ' + CONFIG.USD_PRICE_FULL + ' full package.') + '</span></div>' +
+      '<button type="button" class="btn btn-ghost" id="btnUpgrade">' + T('데모 모드로 풀패키지(2,900원)까지 열어보기', 'Unlock the full package (' + CONFIG.USD_PRICE_FULL + ') in demo mode too') + '</button>' +
+    '</section>';
+  } else {
+    zone = '<section class="card pay-zone" id="payZone">' +
+      '<div class="unlocked-bar"><span>' + T('<b>연간 12개월 + 히든 조언 풀리딩 열림</b> · 데모 결제 0원', '<b>12-Month + Hidden Advice Full Reading unlocked</b> · demo charge $0') + '</span></div>' +
+    '</section>';
+  }
+
+  const gridHtml = '<div class="paid-grid" id="paidContent">' + cardsHtml + '</div>';
+  $('panel-paid').innerHTML = unlocked ? (banner + gridHtml + zone) : (banner + zone + gridHtml);
+
+  /* ---- 이벤트 바인딩 ---- */
+  const unlockBtn = $('btnUnlock');
+  if (unlockBtn) unlockBtn.addEventListener('click', function(){ unlockTier(state.chosenTier); });
+  const lockBtn = $('btnLockAgain');
+  if (lockBtn) lockBtn.addEventListener('click', lockAgain);
+  const upBtn = $('btnUpgrade');
+  if (upBtn) upBtn.addEventListener('click', function(){ unlockTier('full'); });
+  bindPaypalSlot();
+  document.querySelectorAll('input[name="tier"]').forEach(function(r){
+    r.addEventListener('change', function(){
+      if (!r.checked) return;
+      state.chosenTier = r.value;
+      const el = $('selectedTierText');
+      if (el) el.textContent = tierSummary(state.chosenTier);
+      const slot = $('paypalSlot');
+      if (slot){ slot.innerHTML = renderPaypalSlot(); bindPaypalSlot(); }
+    });
+  });
+}
+
+function updateTabLock(){
+  const el = $('tabLock');
+  if (!el) return;
+  if (state.unlocked){
+    el.textContent = '✓';
+    el.classList.add('is-open');
+  } else {
+    el.textContent = '🔒';
+    el.classList.remove('is-open');
+  }
+}
+
+function unlockTier(tier){
+  if (tier !== 'basic' && tier !== 'full') return;
+  state.unlocked = tier;
+  state.chosenTier = tier;
+  storeSet(KEYS.tier, tier);
+  renderPaid();
+  updateTabLock();
+  toast(tier === 'full'
+    ? T('데모 모드로 풀패키지가 열렸어요 (청구 0원)', 'Full package unlocked in demo mode ($0 charged)')
+    : T('데모 모드로 990원 심층 리딩이 열렸어요 (청구 0원)', '$0.99 deep reading unlocked in demo mode ($0 charged)'));
+  scrollToPaidTop();
+}
+
+function lockAgain(){
+  state.unlocked = null;
+  storeDel(KEYS.tier);
+  state.chosenTier = 'basic';
+  renderPaid();
+  updateTabLock();
+  toast(T('잠금 상태로 되돌렸어요', 'Locked again'));
+  scrollToPaidTop();
+}
+
+function scrollToPaidTop(){
+  const el = $('panel-paid');
+  if (!el) return;
+  const y = Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 64);
+  try{ window.scrollTo({ top: y, behavior: 'smooth' }); }catch(e){ window.scrollTo(0, y); }
+}
+
+/* ============================ screen switching ============================ */
+function showScreen(name){
+  state.screen = name;
+  $('screen-input').hidden = (name !== 'input');
+  $('screen-deck').hidden = (name !== 'deck');
+  $('screen-result').hidden = (name !== 'result');
+}
+
+function switchTab(tab){
+  state.tab = tab;
+  const isFree = tab === 'free';
+  $('tabFree').classList.toggle('is-on', isFree);
+  $('tabPaid').classList.toggle('is-on', !isFree);
+  $('tabFree').setAttribute('aria-selected', String(isFree));
+  $('tabPaid').setAttribute('aria-selected', String(!isFree));
+  $('panel-free').hidden = !isFree;
+  $('panel-paid').hidden = isFree;
+}
+
+function openPaywallBasic(){
+  state.chosenTier = 'basic';
+  renderPaid();
+  switchTab('paid');
+  updateTabLock();
+  window.scrollTo(0, 0);
+  scrollToPaidTop();
+}
+
+function renderResult(opts){
+  opts = opts || {};
+  const R = state.result;
+  if (!R) return;
+  const topic = currentTopic();
+  $('resKicker').textContent = T('2027 타로 리포트 · ' + topic.ko, '2027 Tarot Report · ' + topic.en);
+  $('resTitle').textContent = T('나의 2027 타로', 'My 2027 Tarot');
+  let ups = 0, revs = 0;
+  R.cards.forEach(function(c){ if (c.rev) revs++; else ups++; });
+  let meta = topic.ico + ' ' + T(topic.ko, topic.en) + ' · ' +
+    T('정방향 ' + ups + ' · 역방향 ' + revs, 'Upright ' + ups + ' · Reversed ' + revs);
+  if (R.question) meta += T(' · 질문: “' + R.question + '”', ' · Question: “' + R.question + '”');
+  $('resMeta').textContent = meta;
+  renderFree();
+  renderPaid();
+  updateTabLock();
+  switchTab(opts.tab || state.tab || 'free');
+  showScreen('result');
+  if (opts.scrollTop) window.scrollTo(0, 0);
+}
+
+let toastTimer = null;
+function toast(msg){
+  const el = $('toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2400);
+}
+
+/* ============================ language ============================ */
+function applyLang(){
+  const en = state.lang === 'en';
+  document.documentElement.lang = en ? 'en' : 'ko';
+
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    if (el.dataset.ko === undefined) el.dataset.ko = el.textContent;
+    el.textContent = en ? el.dataset.en : el.dataset.ko;
+  });
+  document.querySelectorAll('[data-en-html]').forEach(function(el){
+    if (el.dataset.koHtml === undefined) el.dataset.koHtml = el.innerHTML;
+    el.innerHTML = en ? el.dataset.enHtml : el.dataset.koHtml;
+  });
+  document.querySelectorAll('[data-en-ph]').forEach(function(el){
+    if (el.dataset.koPh === undefined) el.dataset.koPh = el.getAttribute('placeholder') || '';
+    el.setAttribute('placeholder', en ? el.dataset.enPh : el.dataset.koPh);
+  });
+
+  const lb = $('btnLang');
+  if (lb){
+    lb.textContent = en ? '한국어' : 'EN';
+    lb.setAttribute('aria-label', en ? 'Switch to Korean' : 'Switch to English');
+    lb.setAttribute('aria-pressed', en ? 'true' : 'false');
+  }
+
+  if (state.screen === 'deck' && state.deck) renderDeck();
+  if (state.screen === 'result' && state.result) renderResult({ scrollTop: false, tab: state.tab });
+}
+
+function toggleLang(){
+  state.lang = (state.lang === 'en') ? 'ko' : 'en';
+  storeSet(KEYS.lang, state.lang);
+  applyLang();
+}
+
+/* ============================ events & init ============================ */
+function syncTopicFromUI(){
+  const r = document.querySelector('input[name="topic"]:checked');
+  if (r && TOPICS.some(function(t){ return t.key === r.value; })) state.topic = r.value;
+}
+
+function startDraw(){
+  syncTopicFromUI();
+  state.question = ($('fQuestion').value || '').slice(0, 80);
+  newDeck();
+  renderDeck();
+  showScreen('deck');
+  window.scrollTo(0, 0);
+}
+
+function redraw(){
+  state.result = null;
+  state.tab = 'free';
+  storeDel(KEYS.drawn);
+  newDeck();
+  renderDeck();
+  showScreen('deck');
+  window.scrollTo(0, 0);
+}
+
+function bindEvents(){
+  $('btnStart').addEventListener('click', startDraw);
+  $('btnLang').addEventListener('click', toggleLang);
+  $('btnDeckBack').addEventListener('click', function(){ showScreen('input'); window.scrollTo(0, 0); });
+  $('btnReveal').addEventListener('click', finishDraw);
+  $('btnAuto').addEventListener('click', autoDraw);
+  $('btnRedraw').addEventListener('click', redraw);
+  $('tabFree').addEventListener('click', function(){ switchTab('free'); });
+  $('tabPaid').addEventListener('click', function(){ switchTab('paid'); });
+  document.querySelectorAll('input[name="topic"]').forEach(function(r){
+    r.addEventListener('change', function(){
+      if (!r.checked) return;
+      state.topic = r.value;
+      storeSet(KEYS.topic, r.value);
+    });
+  });
+  $('fQuestion').addEventListener('input', function(){
+    state.question = $('fQuestion').value.slice(0, 80);
+  });
+}
+
+function init(){
+  const savedLang = storeGet(KEYS.lang);
+  if (savedLang === 'en') state.lang = 'en';
+
+  const savedTopic = storeGet(KEYS.topic);
+  if (savedTopic && TOPICS.some(function(t){ return t.key === savedTopic; })) state.topic = savedTopic;
+
+  const savedTier = storeGet(KEYS.tier);
+  if (savedTier === 'basic' || savedTier === 'full'){ state.unlocked = savedTier; state.chosenTier = savedTier; }
+
+  const drawnRaw = storeGet(KEYS.drawn);
+  if (drawnRaw){
+    try{
+      const norm = normalizeDrawn(JSON.parse(drawnRaw));
+      if (norm){
+        state.result = computeReading(norm);
+        state.topic = norm.topic;
+        state.question = norm.question;
+      }
+    }catch(e){}
+  }
+
+  const topicRadio = document.querySelector('input[name="topic"][value="' + state.topic + '"]');
+  if (topicRadio) topicRadio.checked = true;
+
+  bindEvents();
+
+  if (state.lang === 'en') applyLang();
+
+  if (state.result){
+    renderResult({ scrollTop: false, tab: 'free' });
+  } else {
+    showScreen('input');
+  }
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+else init();
+
+})();
+
+</script>
+</body>
+</html>
